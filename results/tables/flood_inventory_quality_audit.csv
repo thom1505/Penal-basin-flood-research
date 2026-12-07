@@ -1,0 +1,43 @@
+event_id,severity,issue
+F001,WARNING,Original source URL missing
+F001,WARNING,Event source not independently verified
+F001,WARNING,Reported rainfall measurement unavailable
+F002,WARNING,Original source URL missing
+F002,WARNING,Event source not independently verified
+F002,WARNING,Reported rainfall measurement unavailable
+F003,WARNING,Original source URL missing
+F003,WARNING,Event source not independently verified
+F004,WARNING,Original source URL missing
+F004,WARNING,Event source not independently verified
+F004,WARNING,Local flood attribution unresolved
+F005,WARNING,Original source URL missing
+F005,WARNING,Event source not independently verified
+F005,WARNING,Reported rainfall measurement unavailable
+F006,WARNING,Original source URL missing
+F006,WARNING,Event source not independently verified
+F006,WARNING,Reported rainfall measurement unavailable
+F007,WARNING,Original source URL missing
+F007,WARNING,Event source not independently verified
+F008,WARNING,Original source URL missing
+F008,WARNING,Event source not independently verified
+F009,WARNING,Original source URL missing
+F009,WARNING,Event source not independently verified
+F009,WARNING,Reported rainfall measurement unavailable
+F010,WARNING,Original source URL missing
+F010,WARNING,Event source not independently verified
+F010,WARNING,Reported rainfall measurement unavailable
+F011,WARNING,Original source URL missing
+F011,WARNING,Event source not independently verified
+F012,WARNING,Original source URL missing
+F012,WARNING,Event source not independently verified
+F013,WARNING,Original source URL missing
+F013,WARNING,Event source not independently verified
+F013,WARNING,Reported rainfall measurement unavailable
+F014,WARNING,Original source URL missing
+F014,WARNING,Event source not independently verified
+F014,WARNING,Reported rainfall measurement unavailable
+F015,WARNING,Original source URL missing
+F015,WARNING,Event source not independently verified
+F016,WARNING,Original source URL missing
+F016,WARNING,Event source not independently verified
+F016,WARNING,Reported rainfall measurement unavailable

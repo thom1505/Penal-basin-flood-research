@@ -1,0 +1,10 @@
+metric,value
+Total event records,16
+Exact-day records,12
+Month-level records,4
+Records with reported rainfall,7
+Records without reported rainfall,9
+Records with source URLs,0
+Verified event records,0
+Structural errors,0
+Data quality warnings,42

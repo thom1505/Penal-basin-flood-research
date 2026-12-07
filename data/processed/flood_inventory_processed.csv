@@ -1,0 +1,17 @@
+event_id,start_date,end_date,date_precision,weather_trigger,rainfall_min_mm,rainfall_max_mm,duration_hours,rainfall_coverage,flood_locations,reported_impact,verification_status,source_url,year,rainfall_report_available,exact_day_available,source_url_available
+F001,2018-10,,month,ITCZ,,,,Unknown,Penal-Debe,150000 people and 4100 households reportedly affected nationally,Pending,,2018,False,False,False
+F002,2019-09,,month,Tropical Storm Karen,,,,Unknown,Penal-Debe,Homes and agricultural lands affected,Pending,,2019,False,False,False
+F003,2019-12-10,2019-12-13,day,ITCZ,135.6,135.6,24.0,Reported Penal-Debe,Penal-Debe,22 areas flooded; depths of 1.2 m; 15 families evacuated,Pending,,2019,True,True,False
+F004,2020-08-08,2020-08-08,day,ITCZ thunderstorms,121.0,121.0,9.0,National report,Local attribution pending,Flash flooding; landslides; two homes reportedly destroyed,Pending,,2020,True,True,False
+F005,2022-10-26,2022-10-26,day,ITCZ thunderstorms,,,,Unknown,Penal Rock Road; Rochard Road; Satnarine Trace; Clarke Road,Residential and road flooding,Pending,,2022,False,True,False
+F006,2022-11,,month,Prolonged rainfall and saturated soils,,,,Unknown,South Oropouche,Prolonged flooding and elevated river levels,Pending,,2022,False,False,False
+F007,2023-06-11,2023-06-14,day,Trough and tropical wave,75.0,100.0,,Central and southern Trinidad,Penal-Debe; Batchyia,96 flood reports including 59 in Penal-Debe; isolated rainfall reportedly exceeded 150 mm,Pending,,2023,True,True,False
+F008,2024-07-17,2024-07-18,day,Low-level convergence,75.0,,,Southern Trinidad,Penal; Barrackpore; Debe,Rainfall reportedly exceeded 75 mm in 5-6 hours; water depths of 2-3 feet inside homes,Pending,,2024,True,True,False
+F009,2024-08-13,2024-08-14,day,Intense rainfall,,,,Unknown,Penal Rock Road; Goodman Trace,1000 homes and 25 businesses reportedly affected,Pending,,2024,False,True,False
+F010,2024-11-12,2024-11-14,day,Heavy showers,,,,Unknown,Batchyia; Penal Rock Road,Cemetery flooded; reported road flooding of four feet,Pending,,2024,False,True,False
+F011,2025-05-25,2025-05-25,day,Tropical Wave 1 and ITCZ,,15.0,,General regional report,Scotts Road; Penal Rock Road; Goodman Trace,Localised flooding; higher rainfall reported in south and east,Pending,,2025,True,True,False
+F012,2025-06-09,2025-06-13,day,Tropical Wave 4 and trough,75.0,300.0,,Regional report,Penal; Debe; Barrackpore; Siparia,Severe flooding; reported water depths of 1-1.5 m,Pending,,2025,True,True,False
+F013,2025-09-15,2025-09-15,day,Adverse weather alert,,,,Unknown,Penal-Debe,Reported localised flooding,Pending,,2025,False,True,False
+F014,2025-11-25,2025-11-25,day,Adverse weather alert,,,,Unknown,Penal-Debe,Street and residential flooding,Pending,,2025,False,True,False
+F015,2026-01-22,2026-01-22,day,Unseasonal trough,25.0,100.0,,Regional report,Lowkie Trace; Charlo Village; Lachoos Road; S.S. Erin Road; Clarke Road,Flooding; reported rainfall rates of 50-100 mm/hr,Pending,,2026,True,True,False
+F016,2026-07,,month,ITCZ and saturated soils,,,,Unknown,Kangawood Road,Flooding; reported river levels of 80-90 percent capacity,Pending,,2026,False,False,False
