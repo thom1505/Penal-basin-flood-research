@@ -1,47 +1,52 @@
 ﻿# Penal Basin Flood Research Framework
 
-## Overview
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![QGIS](https://img.shields.io/badge/QGIS-3.44-green)
+![GRASS GIS](https://img.shields.io/badge/GRASS_GIS-8.5-green)
+![Status](https://img.shields.io/badge/Status-Research_in_Development-orange)
 
-A reproducible hydrological and hydraulic research
-framework for investigating flooding, rainfall variability,
-drainage characteristics and infrastructure vulnerability
-in Penal and the South Oropouche region, Trinidad and Tobago.
-
-## Research Objectives
-
-- Investigate historical rainfall variability and extremes.
-- Assess relationships between rainfall and persistent flooding.
-- Delineate and validate contributing watersheds.
-- Evaluate topographic and drainage characteristics.
-- Investigate infrastructure and hydraulic constraints.
-- Assess climate and land-use scenarios.
-- Develop reproducible flood-modelling workflows.
+The Penal Basin Flood Research Framework is a
+reproducible computational research project designed
+to investigate flooding, watershed hydrology,
+rainfall variability and infrastructure vulnerability
+in Penal and the South Oropouche region,
+Trinidad and Tobago.
 
 ## Research Capabilities
 
-### Implemented
+The framework currently incorporates:
 
-- Copernicus 30 m digital elevation model processing
-- Coordinate transformation to EPSG:32620
-- D8 and MFD flow accumulation
-- Drainage direction modelling
-- Watershed delineation
-- Stream network extraction
-- Road and waterway mapping
-- Boundary uncertainty diagnostics
-- Computational domain expansion
-- Unweighted D8 flow accumulation verification
+* Digital elevation model processing
+* D8 and MFD flow accumulation
+* Drainage direction modelling
+* Watershed delineation
+* Stream network extraction
+* Road and waterway mapping
+* Catchment boundary uncertainty analysis
+* Computational domain sensitivity analysis
 
-### Planned
+Planned capabilities include:
 
-- Watershed sensitivity analysis
-- HAND flood susceptibility modelling
-- Rainfall frequency and extreme-event analysis
-- HEC-HMS rainfall-runoff modelling
-- HEC-RAS hydraulic modelling
-- Infrastructure impact assessment
-- Climate scenario simulation
-- Historical flood validation
+* HAND flood susceptibility modelling
+* Extreme rainfall frequency analysis
+* HEC-HMS rainfall-runoff modelling
+* HEC-RAS hydraulic modelling
+* Drainage infrastructure assessment
+* Climate and land-use scenario analysis
+* Historical flood validation
+
+## Research Objectives
+
+The research investigates the mechanisms responsible
+for persistent flooding in Penal and examines
+the relationships between:
+
+1. Rainfall variability and extreme rainfall events
+2. Watershed topography
+3. Surface runoff and drainage connectivity
+4. River and drainage infrastructure
+5. Downstream hydraulic and tidal conditions
+6. Land-use change and development
 
 ## Current Research Results
 
@@ -50,85 +55,114 @@ in Penal and the South Oropouche region, Trinidad and Tobago.
 | Original DEM footprint | 426.4938 km2 |
 | Expanded DEM footprint | 562.7538 km2 |
 | DEM resolution | 30 m |
-| Northern extension | 6 km |
+| Northern DEM extension | 6 km |
 | Expanded raster cells | 625282 |
 | Valid terrain coverage | 100% |
-| Overlap elevation RMSE | 0.082073 m |
-| Trial 03 catchment | 19.8081 km2 |
+| Elevation overlap RMSE | 0.082073 m |
+| Trial 03 catchment area | 19.8081 km2 |
 | Original outlet accumulation | -21885 |
 | Expanded outlet accumulation | +24079 |
-| Expected Trial 04 area | 21.6711 km2 |
+| Predicted Trial 04 area | 21.6711 km2 |
 
-Trial 04 remains pending. The physical suitability
-of the selected outlet requires verification.
+Trial 04 delineation and physical outlet validation
+remain pending.
+
+## Regional Watershed Map
+
+![Regional Watershed Map](checkpoints/2026-12-07-expanded-d8/maps/Penal_Regional_Watershed_Map.png)
+
+## Research Methodology
+
+```mermaid
+flowchart TD
+    A[Copernicus DEM] --> B[Terrain Processing]
+    B --> C[D8 and MFD Analysis]
+    C --> D[Watershed Delineation]
+    D --> E[Boundary Sensitivity Analysis]
+    E --> F[Catchment Characterization]
+    F --> G[HAND Flood Susceptibility]
+    F --> H[HEC-HMS]
+    H --> I[HEC-RAS]
+    I --> J[Historical Flood Validation]
+```
 
 ## Software Environment
 
-- QGIS 3.44.16
-- GRASS GIS 8.5.0
-- GDAL 3.13.3
-- Python 3.12.16
-- NumPy
-- Git and GitHub
-
-Planned modelling software:
-
-- HEC-HMS
-- HEC-RAS
+* Python 3.12.16
+* QGIS 3.44.16
+* GRASS GIS 8.5.0
+* GDAL 3.13.3
+* NumPy
+* Git
 
 ## Installation
 
 Clone the repository:
 
-    git clone https://github.com/thom1505/Penal-basin-flood-research.git
+```bash
+git clone https://github.com/thom1505/Penal-basin-flood-research.git
+```
 
-Open the available GIS datasets using QGIS.
-Access to the private repository requires authorization.
+The repository is currently private and requires
+authorized access.
 
-## Repository Organization
+Open the available GIS datasets in QGIS.
 
-The proposed development structure includes:
+## Organization
 
-- data: source and processed datasets
-- documentation: methodology and technical reports
-- scripts: reproducible computational workflows
-- tests: numerical verification
-- examples: demonstration models
-- maps: geographical and analytical outputs
-- models: hydrological and hydraulic models
-- results: simulations and sensitivity analysis
-- checkpoints: versioned research milestones
+Proposed repository structure:
 
-## Documentation
+| Directory | Purpose |
+|---|---|
+| documentation | Research methodology |
+| scripts | Computational workflows |
+| tests | Numerical verification |
+| examples | Demonstration models |
+| data | Research datasets |
+| maps | GIS and analytical maps |
+| models | Hydrological and hydraulic models |
+| results | Simulation results |
+| checkpoints | Research development milestones |
 
-See the checkpoints directory for research progress,
-numerical results and outstanding validation requirements.
+## Development Roadmap
 
-## Research Limitations
+- [x] Initial DEM processing
+- [x] D8 and MFD drainage modelling
+- [x] Regional watershed mapping
+- [x] Trial 03 catchment delineation
+- [x] Expanded DEM development
+- [x] Unweighted D8 model verification
+- [ ] Trial 04 delineation
+- [ ] Watershed sensitivity analysis
+- [ ] HAND modelling
+- [ ] Rainfall frequency analysis
+- [ ] HEC-HMS integration
+- [ ] HEC-RAS integration
+- [ ] Historical flood validation
 
-This framework is under active development.
+## Citing This Research
 
-The Copernicus elevation product is a digital surface
-model and is not a substitute for surveyed channel geometry.
+Provisional research citation:
 
-Positive flow accumulation does not establish complete
-watershed accuracy.
-
-The original flow weighting configuration requires verification.
-
-Historical rainfall trends and flood mechanisms remain
-research hypotheses requiring empirical validation.
+Thomas, R. (2026). Penal Basin Flood Research
+Framework. GitHub research repository.
 
 ## Author
 
 Rheal Thomas
 
-## Development Status
-
-Experimental research framework.
-Not a validated operational flood forecasting system.
-
 ## Licence
 
-Project software licensing and third-party data
-redistribution permissions are to be established.
+Software licensing and third-party data redistribution
+permissions remain to be established.
+
+## Disclaimer
+
+This project is under active research and development.
+It is not a validated operational flood forecasting
+system.
+
+The selected watershed outlet, model completeness,
+historical rainfall trends and flood mechanisms
+require further validation.
+
