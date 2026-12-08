@@ -66,41 +66,32 @@ the relationships between:
 
 Trial 04 delineation is numerically verified. Physical outlet validation remains pending.
 
-## Regional Watershed Map
+## Research Map Gallery
 
-![Regional Watershed Map](checkpoints/2026-12-07-expanded-d8/maps/Penal_Regional_Watershed_Map.png)
+### Updated Regional Watershed Analysis
 
-## Regional catchments and HAND research atlas
+This updated map shows the regional watershed framework used for the Penal flood research, including sub-basin structure, drainage connectivity, roads and settlements.
 
-**Development milestone: 7 December 2026.** Two candidate catchments have been numerically verified; D8 routes converge downstream within the model. Experimental HAND terrain screening and sensitivity analysis have been completed for these catchments.
+![Updated Regional Watershed Analysis](checkpoints/2026-12-07-hand-atlas/maps/Penal_Regional_Watershed_Analysis_Map.png)
 
-| Parameter | Result |
-|---|---:|
-| Debe Trial 04 area (km2) | 21.6711 |
-| Penal Trial 05 area (km2) | 2.1627 |
-| Combined non-overlapping area (km2) | 23.8338 |
-| HAND coverage | 100% of 26482 cells |
-| Within 2 m in both HAND scenarios (km2) | 6.6186 |
-| Negative raw HAND in either scenario (km2) | 0.5247 |
-| Mean absolute HAND difference (m) | 1.7373 |
+### Penal–Debe HAND Sensitivity Analysis
 
-![Updated regional watershed map](checkpoints/2026-12-07-hand-atlas/maps/01_Regional_Watersheds.png)
+This map presents the HAND sensitivity classification for the Penal–Debe study area and highlights areas consistently identified as low relative terrain under alternative stream initiation thresholds.
 
-![HAND sensitivity map](checkpoints/2026-12-07-hand-atlas/maps/07_HAND_Sensitivity_2m.png)
+![Penal–Debe HAND Sensitivity Analysis](checkpoints/2026-12-07-hand-atlas/maps/Penal_Debe_HAND_Research_Map.png)
 
-### Research map suite
-- [Map 1](checkpoints/2026-12-07-hand-atlas/maps/01_Regional_Watersheds.png)
-- [Map 2](checkpoints/2026-12-07-hand-atlas/maps/02_Terrain_Elevation.png)
-- [Map 3](checkpoints/2026-12-07-hand-atlas/maps/03_Terrain_Slope.png)
-- [Map 4](checkpoints/2026-12-07-hand-atlas/maps/04_Drainage_Connectivity.png)
-- [Map 5](checkpoints/2026-12-07-hand-atlas/maps/05_HAND_100.png)
-- [Map 6](checkpoints/2026-12-07-hand-atlas/maps/06_HAND_500.png)
-- [Map 7](checkpoints/2026-12-07-hand-atlas/maps/07_HAND_Sensitivity_2m.png)
-- [Map 8](checkpoints/2026-12-07-hand-atlas/maps/08_HAND_Absolute_Difference.png)
+### Additional developed maps
 
-[Methods, results, limitations and reproduction instructions](checkpoints/2026-12-07-hand-atlas/README.md) | [HAND statistics](checkpoints/2026-12-07-hand-atlas/results/HAND_Sensitivity_Statistics.csv)
+The following maps were developed as part of the current research workflow and will be progressively added to the repository gallery:
 
-These maps show modelled relative terrain height, not validated inundation or flood risk. Physical channel connectivity, regional boundary completeness, rainfall trends and hydraulic controls remain unverified.
+- Terrain elevation map
+- Terrain slope map
+- D8 drainage and connectivity map
+- HAND 100 map
+- HAND 500 map
+- HAND sensitivity classification map
+- HAND difference map
+- Catchment characterization and longest flow path maps
 
 ## Research Methodology
 
@@ -196,5 +187,6 @@ system.
 The selected watershed outlet, model completeness,
 historical rainfall trends and flood mechanisms
 require further validation.
+
 
 
