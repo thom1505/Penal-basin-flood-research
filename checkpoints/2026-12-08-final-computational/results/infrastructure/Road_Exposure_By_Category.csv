@@ -1,0 +1,71 @@
+﻿category,hand_class,classification,road_km
+living_street,0,None low,0.16437667960558647
+living_street,1,One low,0.0
+living_street,2,Two low,0.0
+living_street,3,All three low,0.0
+living_street,4,Negative in any,0.0
+motorway,0,None low,4.287394385073971
+motorway,1,One low,0.11223639968186674
+motorway,2,Two low,0.12327783620222721
+motorway,3,All three low,4.286713734707568
+motorway,4,Negative in any,0.09496714061979179
+motorway_link,0,None low,0.0
+motorway_link,1,One low,0.0
+motorway_link,2,Two low,0.0
+motorway_link,3,All three low,1.2862866813301324
+motorway_link,4,Negative in any,0.08655634246201173
+primary,0,None low,13.105925782632378
+primary,1,One low,1.262274996181161
+primary,2,Two low,0.0607832381096983
+primary,3,All three low,5.774579760328319
+primary,4,Negative in any,0.49827370133086873
+primary_link,0,None low,0.09936026917399207
+primary_link,1,One low,0.0
+primary_link,2,Two low,0.0
+primary_link,3,All three low,0.09177772981559895
+primary_link,4,Negative in any,0.0
+residential,0,None low,494.8221069373309
+residential,1,One low,47.82354277412216
+residential,2,Two low,24.2345762437645
+residential,3,All three low,162.02989090408315
+residential,4,Negative in any,25.37471689544907
+secondary,0,None low,57.66598031656317
+secondary,1,One low,8.528151847015296
+secondary,2,Two low,4.972191675296922
+secondary,3,All three low,28.858511395537832
+secondary,4,Negative in any,3.809594254684827
+secondary_link,0,None low,0.0
+secondary_link,1,One low,0.0
+secondary_link,2,Two low,0.0
+secondary_link,3,All three low,0.017072575481088408
+secondary_link,4,Negative in any,0.0
+service,0,None low,55.11891171914033
+service,1,One low,5.8162564018132485
+service,2,Two low,2.977552553336954
+service,3,All three low,23.798420841952176
+service,4,Negative in any,5.678755004842868
+tertiary,0,None low,38.851591136436305
+tertiary,1,One low,5.439879126605379
+tertiary,2,Two low,4.211036524189405
+tertiary,3,All three low,20.778416277890255
+tertiary,4,Negative in any,2.9614543074600514
+tertiary_link,0,None low,0.6427235671025204
+tertiary_link,1,One low,0.0
+tertiary_link,2,Two low,0.0
+tertiary_link,3,All three low,0.04312658237153661
+tertiary_link,4,Negative in any,0.011260634043262689
+trunk,0,None low,0.0
+trunk,1,One low,0.0
+trunk,2,Two low,0.0
+trunk,3,All three low,0.0
+trunk,4,Negative in any,0.0
+trunk_link,0,None low,0.0
+trunk_link,1,One low,0.0
+trunk_link,2,Two low,0.0
+trunk_link,3,All three low,0.0
+trunk_link,4,Negative in any,0.0
+unclassified,0,None low,88.1111162235269
+unclassified,1,One low,6.184241182775122
+unclassified,2,Two low,3.59449518864256
+unclassified,3,All three low,30.733425836734114
+unclassified,4,Negative in any,4.974863949847342

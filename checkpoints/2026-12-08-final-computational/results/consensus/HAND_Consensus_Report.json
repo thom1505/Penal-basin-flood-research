@@ -1,0 +1,959 @@
+{
+  "baseline": "V6B00",
+  "source_run": "20261208_095707_426716",
+  "regional_cells": 447210,
+  "thresholds_cells": [
+    100,
+    500,
+    1000
+  ],
+  "screening_levels_m": [
+    0.5,
+    1,
+    2,
+    3,
+    5
+  ],
+  "class_legend": {
+    "0": "None low",
+    "1": "One low",
+    "2": "Two low",
+    "3": "All three low",
+    "4": "Negative in any",
+    "255": "Outside basin"
+  },
+  "negative_policy": "Any negative raw HAND takes precedence over all low-height votes",
+  "three_way_2m_bounds_cells": [
+    77027,
+    79090
+  ],
+  "three_way_2m_cells": 78103,
+  "three_way_2m_area_km2": 70.2927,
+  "three_way_2m_pct_total": 17.464502135462087,
+  "previous_output_hashes_verified": true,
+  "prior_class_counts_reproduced": true,
+  "monotonic_consensus_verified": true,
+  "statistics": [
+    {
+      "region": "Regional",
+      "level_m": 0.5,
+      "classification": 0,
+      "label": "None low",
+      "cells": 376324,
+      "area_km2": 338.6916,
+      "pct_total": 84.14928109836542
+    },
+    {
+      "region": "Regional",
+      "level_m": 0.5,
+      "classification": 1,
+      "label": "One low",
+      "cells": 16145,
+      "area_km2": 14.5305,
+      "pct_total": 3.6101607745801747
+    },
+    {
+      "region": "Regional",
+      "level_m": 0.5,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 6035,
+      "area_km2": 5.4315,
+      "pct_total": 1.349477873929474
+    },
+    {
+      "region": "Regional",
+      "level_m": 0.5,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 31946,
+      "area_km2": 28.7514,
+      "pct_total": 7.1434001923033925
+    },
+    {
+      "region": "Regional",
+      "level_m": 0.5,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 16760,
+      "area_km2": 15.084,
+      "pct_total": 3.747680060821538
+    },
+    {
+      "region": "Debe",
+      "level_m": 0.5,
+      "classification": 0,
+      "label": "None low",
+      "cells": 19503,
+      "area_km2": 17.552699999999998,
+      "pct_total": 80.99588853357697
+    },
+    {
+      "region": "Debe",
+      "level_m": 0.5,
+      "classification": 1,
+      "label": "One low",
+      "cells": 915,
+      "area_km2": 0.8235,
+      "pct_total": 3.7999916940072263
+    },
+    {
+      "region": "Debe",
+      "level_m": 0.5,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 358,
+      "area_km2": 0.3222,
+      "pct_total": 1.4867727065077454
+    },
+    {
+      "region": "Debe",
+      "level_m": 0.5,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 2585,
+      "area_km2": 2.3265,
+      "pct_total": 10.735495660118776
+    },
+    {
+      "region": "Debe",
+      "level_m": 0.5,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 718,
+      "area_km2": 0.6462,
+      "pct_total": 2.981851405789277
+    },
+    {
+      "region": "Penal",
+      "level_m": 0.5,
+      "classification": 0,
+      "label": "None low",
+      "cells": 2070,
+      "area_km2": 1.863,
+      "pct_total": 86.14232209737828
+    },
+    {
+      "region": "Penal",
+      "level_m": 0.5,
+      "classification": 1,
+      "label": "One low",
+      "cells": 82,
+      "area_km2": 0.0738,
+      "pct_total": 3.412401165210154
+    },
+    {
+      "region": "Penal",
+      "level_m": 0.5,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 105,
+      "area_km2": 0.0945,
+      "pct_total": 4.369538077403246
+    },
+    {
+      "region": "Penal",
+      "level_m": 0.5,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 62,
+      "area_km2": 0.055799999999999995,
+      "pct_total": 2.580108198085726
+    },
+    {
+      "region": "Penal",
+      "level_m": 0.5,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 84,
+      "area_km2": 0.0756,
+      "pct_total": 3.495630461922597
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 0.5,
+      "classification": 0,
+      "label": "None low",
+      "cells": 354751,
+      "area_km2": 319.2759,
+      "pct_total": 84.31837196478484
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 0.5,
+      "classification": 1,
+      "label": "One low",
+      "cells": 15148,
+      "area_km2": 13.6332,
+      "pct_total": 3.600425928390789
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 0.5,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 5572,
+      "area_km2": 5.0148,
+      "pct_total": 1.3243710901104753
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 0.5,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 29299,
+      "area_km2": 26.3691,
+      "pct_total": 6.9638816527542735
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 0.5,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 15958,
+      "area_km2": 14.3622,
+      "pct_total": 3.792949363959613
+    },
+    {
+      "region": "Regional",
+      "level_m": 1,
+      "classification": 0,
+      "label": "None low",
+      "cells": 352517,
+      "area_km2": 317.26529999999997,
+      "pct_total": 78.82583126495382
+    },
+    {
+      "region": "Regional",
+      "level_m": 1,
+      "classification": 1,
+      "label": "One low",
+      "cells": 19314,
+      "area_km2": 17.3826,
+      "pct_total": 4.318776413765345
+    },
+    {
+      "region": "Regional",
+      "level_m": 1,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 7740,
+      "area_km2": 6.966,
+      "pct_total": 1.7307305292815456
+    },
+    {
+      "region": "Regional",
+      "level_m": 1,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 50879,
+      "area_km2": 45.7911,
+      "pct_total": 11.376981731177747
+    },
+    {
+      "region": "Regional",
+      "level_m": 1,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 16760,
+      "area_km2": 15.084,
+      "pct_total": 3.747680060821538
+    },
+    {
+      "region": "Debe",
+      "level_m": 1,
+      "classification": 0,
+      "label": "None low",
+      "cells": 17656,
+      "area_km2": 15.8904,
+      "pct_total": 73.32530420698534
+    },
+    {
+      "region": "Debe",
+      "level_m": 1,
+      "classification": 1,
+      "label": "One low",
+      "cells": 996,
+      "area_km2": 0.8964,
+      "pct_total": 4.136384401345571
+    },
+    {
+      "region": "Debe",
+      "level_m": 1,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 472,
+      "area_km2": 0.4248,
+      "pct_total": 1.9602142946135637
+    },
+    {
+      "region": "Debe",
+      "level_m": 1,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 4237,
+      "area_km2": 3.8133,
+      "pct_total": 17.596245691266247
+    },
+    {
+      "region": "Debe",
+      "level_m": 1,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 718,
+      "area_km2": 0.6462,
+      "pct_total": 2.981851405789277
+    },
+    {
+      "region": "Penal",
+      "level_m": 1,
+      "classification": 0,
+      "label": "None low",
+      "cells": 1907,
+      "area_km2": 1.7163,
+      "pct_total": 79.35913441531419
+    },
+    {
+      "region": "Penal",
+      "level_m": 1,
+      "classification": 1,
+      "label": "One low",
+      "cells": 96,
+      "area_km2": 0.0864,
+      "pct_total": 3.9950062421972534
+    },
+    {
+      "region": "Penal",
+      "level_m": 1,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 156,
+      "area_km2": 0.1404,
+      "pct_total": 6.491885143570537
+    },
+    {
+      "region": "Penal",
+      "level_m": 1,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 160,
+      "area_km2": 0.144,
+      "pct_total": 6.658343736995422
+    },
+    {
+      "region": "Penal",
+      "level_m": 1,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 84,
+      "area_km2": 0.0756,
+      "pct_total": 3.495630461922597
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 1,
+      "classification": 0,
+      "label": "None low",
+      "cells": 332954,
+      "area_km2": 299.6586,
+      "pct_total": 79.13759008195319
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 1,
+      "classification": 1,
+      "label": "One low",
+      "cells": 18222,
+      "area_km2": 16.3998,
+      "pct_total": 4.331064250537164
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 1,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 7112,
+      "area_km2": 6.4008,
+      "pct_total": 1.6904033009450286
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 1,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 46482,
+      "area_km2": 41.8338,
+      "pct_total": 11.047993002605008
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 1,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 15958,
+      "area_km2": 14.3622,
+      "pct_total": 3.792949363959613
+    },
+    {
+      "region": "Regional",
+      "level_m": 2,
+      "classification": 0,
+      "label": "None low",
+      "cells": 317176,
+      "area_km2": 285.4584,
+      "pct_total": 70.923279890879
+    },
+    {
+      "region": "Regional",
+      "level_m": 2,
+      "classification": 1,
+      "label": "One low",
+      "cells": 24751,
+      "area_km2": 22.2759,
+      "pct_total": 5.534536347577201
+    },
+    {
+      "region": "Regional",
+      "level_m": 2,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 10420,
+      "area_km2": 9.378,
+      "pct_total": 2.3300015652601687
+    },
+    {
+      "region": "Regional",
+      "level_m": 2,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 78103,
+      "area_km2": 70.2927,
+      "pct_total": 17.464502135462087
+    },
+    {
+      "region": "Regional",
+      "level_m": 2,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 16760,
+      "area_km2": 15.084,
+      "pct_total": 3.747680060821538
+    },
+    {
+      "region": "Debe",
+      "level_m": 2,
+      "classification": 0,
+      "label": "None low",
+      "cells": 15458,
+      "area_km2": 13.9122,
+      "pct_total": 64.19701814859421
+    },
+    {
+      "region": "Debe",
+      "level_m": 2,
+      "classification": 1,
+      "label": "One low",
+      "cells": 1283,
+      "area_km2": 1.1547,
+      "pct_total": 5.328294364383903
+    },
+    {
+      "region": "Debe",
+      "level_m": 2,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 582,
+      "area_km2": 0.5237999999999999,
+      "pct_total": 2.4170438971718093
+    },
+    {
+      "region": "Debe",
+      "level_m": 2,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 6038,
+      "area_km2": 5.4342,
+      "pct_total": 25.0757921840608
+    },
+    {
+      "region": "Debe",
+      "level_m": 2,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 718,
+      "area_km2": 0.6462,
+      "pct_total": 2.981851405789277
+    },
+    {
+      "region": "Penal",
+      "level_m": 2,
+      "classification": 0,
+      "label": "None low",
+      "cells": 1634,
+      "area_km2": 1.4706,
+      "pct_total": 67.99833541406575
+    },
+    {
+      "region": "Penal",
+      "level_m": 2,
+      "classification": 1,
+      "label": "One low",
+      "cells": 135,
+      "area_km2": 0.1215,
+      "pct_total": 5.617977528089888
+    },
+    {
+      "region": "Penal",
+      "level_m": 2,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 234,
+      "area_km2": 0.21059999999999998,
+      "pct_total": 9.737827715355806
+    },
+    {
+      "region": "Penal",
+      "level_m": 2,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 316,
+      "area_km2": 0.2844,
+      "pct_total": 13.15022888056596
+    },
+    {
+      "region": "Penal",
+      "level_m": 2,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 84,
+      "area_km2": 0.0756,
+      "pct_total": 3.495630461922597
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 2,
+      "classification": 0,
+      "label": "None low",
+      "cells": 300084,
+      "area_km2": 270.0756,
+      "pct_total": 71.32494152991957
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 2,
+      "classification": 1,
+      "label": "One low",
+      "cells": 23333,
+      "area_km2": 20.9997,
+      "pct_total": 5.545863360651062
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 2,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 9604,
+      "area_km2": 8.6436,
+      "pct_total": 2.282709969386397
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 2,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 71749,
+      "area_km2": 64.5741,
+      "pct_total": 17.05353577608336
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 2,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 15958,
+      "area_km2": 14.3622,
+      "pct_total": 3.792949363959613
+    },
+    {
+      "region": "Regional",
+      "level_m": 3,
+      "classification": 0,
+      "label": "None low",
+      "cells": 289063,
+      "area_km2": 260.1567,
+      "pct_total": 64.63697144518235
+    },
+    {
+      "region": "Regional",
+      "level_m": 3,
+      "classification": 1,
+      "label": "One low",
+      "cells": 29378,
+      "area_km2": 26.4402,
+      "pct_total": 6.569173319022383
+    },
+    {
+      "region": "Regional",
+      "level_m": 3,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 12274,
+      "area_km2": 11.0466,
+      "pct_total": 2.7445719013438876
+    },
+    {
+      "region": "Regional",
+      "level_m": 3,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 99735,
+      "area_km2": 89.7615,
+      "pct_total": 22.301603273629837
+    },
+    {
+      "region": "Regional",
+      "level_m": 3,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 16760,
+      "area_km2": 15.084,
+      "pct_total": 3.747680060821538
+    },
+    {
+      "region": "Debe",
+      "level_m": 3,
+      "classification": 0,
+      "label": "None low",
+      "cells": 14013,
+      "area_km2": 12.611699999999999,
+      "pct_total": 58.19593836953362
+    },
+    {
+      "region": "Debe",
+      "level_m": 3,
+      "classification": 1,
+      "label": "One low",
+      "cells": 1368,
+      "area_km2": 1.2312,
+      "pct_total": 5.68129905726982
+    },
+    {
+      "region": "Debe",
+      "level_m": 3,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 623,
+      "area_km2": 0.5607,
+      "pct_total": 2.587316749034428
+    },
+    {
+      "region": "Debe",
+      "level_m": 3,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 7357,
+      "area_km2": 6.6213,
+      "pct_total": 30.553594418372857
+    },
+    {
+      "region": "Debe",
+      "level_m": 3,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 718,
+      "area_km2": 0.6462,
+      "pct_total": 2.981851405789277
+    },
+    {
+      "region": "Penal",
+      "level_m": 3,
+      "classification": 0,
+      "label": "None low",
+      "cells": 1411,
+      "area_km2": 1.2699,
+      "pct_total": 58.71826883062838
+    },
+    {
+      "region": "Penal",
+      "level_m": 3,
+      "classification": 1,
+      "label": "One low",
+      "cells": 178,
+      "area_km2": 0.1602,
+      "pct_total": 7.407407407407407
+    },
+    {
+      "region": "Penal",
+      "level_m": 3,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 246,
+      "area_km2": 0.22139999999999999,
+      "pct_total": 10.237203495630462
+    },
+    {
+      "region": "Penal",
+      "level_m": 3,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 484,
+      "area_km2": 0.4356,
+      "pct_total": 20.14148980441115
+    },
+    {
+      "region": "Penal",
+      "level_m": 3,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 84,
+      "area_km2": 0.0756,
+      "pct_total": 3.495630461922597
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 3,
+      "classification": 0,
+      "label": "None low",
+      "cells": 273639,
+      "area_km2": 246.27509999999998,
+      "pct_total": 65.03940788347816
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 3,
+      "classification": 1,
+      "label": "One low",
+      "cells": 27832,
+      "area_km2": 25.0488,
+      "pct_total": 6.615200319446293
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 3,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 11405,
+      "area_km2": 10.2645,
+      "pct_total": 2.7107775094597937
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 3,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 91894,
+      "area_km2": 82.7046,
+      "pct_total": 21.84166492365614
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 3,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 15958,
+      "area_km2": 14.3622,
+      "pct_total": 3.792949363959613
+    },
+    {
+      "region": "Regional",
+      "level_m": 5,
+      "classification": 0,
+      "label": "None low",
+      "cells": 242864,
+      "area_km2": 218.5776,
+      "pct_total": 54.306477941012055
+    },
+    {
+      "region": "Regional",
+      "level_m": 5,
+      "classification": 1,
+      "label": "One low",
+      "cells": 35881,
+      "area_km2": 32.292899999999996,
+      "pct_total": 8.023300015652602
+    },
+    {
+      "region": "Regional",
+      "level_m": 5,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 15640,
+      "area_km2": 14.075999999999999,
+      "pct_total": 3.4972384338453972
+    },
+    {
+      "region": "Regional",
+      "level_m": 5,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 136065,
+      "area_km2": 122.4585,
+      "pct_total": 30.42530354866841
+    },
+    {
+      "region": "Regional",
+      "level_m": 5,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 16760,
+      "area_km2": 15.084,
+      "pct_total": 3.747680060821538
+    },
+    {
+      "region": "Debe",
+      "level_m": 5,
+      "classification": 0,
+      "label": "None low",
+      "cells": 11816,
+      "area_km2": 10.6344,
+      "pct_total": 49.07180530752938
+    },
+    {
+      "region": "Debe",
+      "level_m": 5,
+      "classification": 1,
+      "label": "One low",
+      "cells": 1477,
+      "area_km2": 1.3293,
+      "pct_total": 6.133975663441173
+    },
+    {
+      "region": "Debe",
+      "level_m": 5,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 747,
+      "area_km2": 0.6723,
+      "pct_total": 3.102288301009178
+    },
+    {
+      "region": "Debe",
+      "level_m": 5,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 9321,
+      "area_km2": 8.3889,
+      "pct_total": 38.71007932223099
+    },
+    {
+      "region": "Debe",
+      "level_m": 5,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 718,
+      "area_km2": 0.6462,
+      "pct_total": 2.981851405789277
+    },
+    {
+      "region": "Penal",
+      "level_m": 5,
+      "classification": 0,
+      "label": "None low",
+      "cells": 1131,
+      "area_km2": 1.0179,
+      "pct_total": 47.06616729088639
+    },
+    {
+      "region": "Penal",
+      "level_m": 5,
+      "classification": 1,
+      "label": "One low",
+      "cells": 182,
+      "area_km2": 0.1638,
+      "pct_total": 7.573866000832293
+    },
+    {
+      "region": "Penal",
+      "level_m": 5,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 242,
+      "area_km2": 0.2178,
+      "pct_total": 10.070744902205575
+    },
+    {
+      "region": "Penal",
+      "level_m": 5,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 764,
+      "area_km2": 0.6876,
+      "pct_total": 31.793591344153143
+    },
+    {
+      "region": "Penal",
+      "level_m": 5,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 84,
+      "area_km2": 0.0756,
+      "pct_total": 3.495630461922597
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 5,
+      "classification": 0,
+      "label": "None low",
+      "cells": 229917,
+      "area_km2": 206.9253,
+      "pct_total": 54.64742066132988
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 5,
+      "classification": 1,
+      "label": "One low",
+      "cells": 34222,
+      "area_km2": 30.799799999999998,
+      "pct_total": 8.1339963111559
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 5,
+      "classification": 2,
+      "label": "Two low",
+      "cells": 14651,
+      "area_km2": 13.1859,
+      "pct_total": 3.4822973512578197
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 5,
+      "classification": 3,
+      "label": "All three low",
+      "cells": 125980,
+      "area_km2": 113.38199999999999,
+      "pct_total": 29.94333631229678
+    },
+    {
+      "region": "Other_regional",
+      "level_m": 5,
+      "classification": 4,
+      "label": "Negative in any",
+      "cells": 15958,
+      "area_km2": 14.3622,
+      "pct_total": 3.792949363959613
+    }
+  ],
+  "input_sha256": {
+    "Regional": "764e3442329d27f76b57718ea896a5e9cf55eb79ffe99ae2baf2f2236b5b8102",
+    "Debe": "f4461bd3c386d7d2bb9c2c31d5fe9351eaf172efa22ab4b7a1d89aff7c5e922f",
+    "Penal": "da544578dc61b21b63598ec2e7a0861470604e63ffd89b26c9f6fb213d115349",
+    "Regional_HAND_100_Raw.tif": "bf6dce016f0bf809a8024965903ef04b88f8deb82fcd61564b396e2302e91e9c",
+    "Regional_HAND_500_Raw.tif": "faf9edce846170593a8be2a786a34563f77c53b50ed27f3eee85afa566db4e5e",
+    "Regional_HAND_1000_Raw.tif": "4d9b73c2763b28db3b64442eee2f73500a906ffa149eb5b89003e1f63e71bb1d"
+  },
+  "output_sha256": {
+    "HAND_Consensus_0.5m.tif": "2155bc69ce6e5c9263612c6f70e312c44c7f011d3b59f7b1d937b2927348a266",
+    "HAND_Consensus_1m.tif": "f2b6c74bffe69df5a5f44fadfe55247949e1c1e8d335863e509a9b1b1092f558",
+    "HAND_Consensus_2m.tif": "049edcd58c98f0b8f4d60f2f7574ab92c0cda766f1583fc489967df67879aaee",
+    "HAND_Consensus_3m.tif": "28e5ad4eb320e7424daed0ff866a8bc9d9ba3a969e4843d15c956a833ca63f6b",
+    "HAND_Consensus_5m.tif": "966a0170372d6037d8d18a115a09ac738d00c4505214e24fb68bd754c424eb18",
+    "HAND_Consensus_Statistics.csv": "09788a34f1a05dfdc91c1fc5e98045f030d4920860b5a56980d44c12a10bda0d",
+    "maps/18_Regional_HAND_Thresholds.png": "aea3c390c588ae19e8d850e5f83e04c8ab7db7d792bba7e6df8f8f57fc299973",
+    "maps/19_Regional_HAND_Consensus_2m.png": "f1261e3442d1ee89200be41a9089dcff2751fd9ef1559fcd37951dfc673e6065",
+    "maps/20_Regional_HAND_Consensus_Sensitivity.png": "3a7ff572d024db036e5ab8e139e8d4db95509176dbbe34bc2d4bc3f5b0cd6dad"
+  },
+  "physical_validation_completed": false,
+  "flood_depth_estimated": false
+}

@@ -1,0 +1,128 @@
+{
+  "baseline": "V6B00",
+  "source_consensus_run": "20261208_100425_626442",
+  "regional_area_km2": 402.489,
+  "source": "OpenStreetMap contributors",
+  "license": "ODbL",
+  "attribution": "https://www.openstreetmap.org/copyright",
+  "source_extract_url": "https://download.openstreetmap.fr/extracts/central-america/trinidad_and_tobago-latest.osm.pbf",
+  "osm_metadata": {
+    "source": "country PBF extract",
+    "source_manifest": {
+      "url": "https://download.openstreetmap.fr/extracts/central-america/trinidad_and_tobago-latest.osm.pbf",
+      "http_last_modified": "Sat, 05 Dec 2026 01:06:29 GMT",
+      "retrieved_utc": "2026-12-08T14:18:11.800968+00:00",
+      "sha256": "62a4f68cf01d0788c4f671633fbaea7e064b9703ddb27f579fb2ac7c7123c0dc",
+      "bytes": 17609865,
+      "gdal_source_metadata": {},
+      "selected_counts": {
+        "lines": 11047,
+        "points": 66
+      },
+      "selection_bbox": "10.02417,-61.61898,10.34455,-61.15130",
+      "source_pbf_name": "trinidad_and_tobago-latest.osm.pbf",
+      "conversion": "GDAL OSM lines and points; no pre-conversion spatial filtering",
+      "coverage_verified": false
+    },
+    "copyright": "OpenStreetMap contributors, ODbL"
+  },
+  "retrieved_utc": "2026-12-08T14:20:17.996686+00:00",
+  "query_bbox": "10.02417,-61.61898,10.34455,-61.15130",
+  "road_categories": [
+    "motorway",
+    "trunk",
+    "primary",
+    "secondary",
+    "tertiary",
+    "unclassified",
+    "residential",
+    "living_street",
+    "service",
+    "motorway_link",
+    "trunk_link",
+    "primary_link",
+    "secondary_link",
+    "tertiary_link",
+    "road"
+  ],
+  "settlement_categories": [
+    "city",
+    "town",
+    "village",
+    "hamlet",
+    "suburb",
+    "neighbourhood",
+    "locality",
+    "isolated_dwelling"
+  ],
+  "road_ways_acquired": 11047,
+  "settlement_nodes_acquired": 66,
+  "road_ways_intersecting_basin": 3266,
+  "road_length_inside_basin_km": 1189.3986475552945,
+  "settlement_nodes_inside_basin": 11,
+  "class_statistics": [
+    {
+      "hand_class": 0,
+      "classification": "None low",
+      "road_km": 752.8694870165862,
+      "road_pct_inside": 63.29833051046795,
+      "settlement_nodes": 9
+    },
+    {
+      "hand_class": 1,
+      "classification": "One low",
+      "road_km": 75.16658272819423,
+      "road_pct_inside": 6.319713149387938,
+      "settlement_nodes": 1
+    },
+    {
+      "hand_class": 2,
+      "classification": "Two low",
+      "road_km": 40.17391325954226,
+      "road_pct_inside": 3.3776659610397446,
+      "settlement_nodes": 0
+    },
+    {
+      "hand_class": 3,
+      "classification": "All three low",
+      "road_km": 277.69822232023176,
+      "road_pct_inside": 23.347783595602397,
+      "settlement_nodes": 1
+    },
+    {
+      "hand_class": 4,
+      "classification": "Negative in any",
+      "road_km": 43.49044223074009,
+      "road_pct_inside": 3.6565067835019756,
+      "settlement_nodes": 0
+    }
+  ],
+  "method": "Exact projected straight-segment split at raster grid boundaries; half-open cells; unique OSM way IDs, not geometrically deduplicated centreline network; settlement nodes only",
+  "limitations": [
+    "Road lengths are mapped way lengths, not lane lengths or unique road capacity; overlapping distinct ways may double count.",
+    "Bridge and elevated roads may not share ground elevation; road level not measured.",
+    "Settlement nodes are representative map points, not settlement polygons, buildings or population.",
+    "Coverage, road condition, flood depths and actual exposure not validated.",
+    "Single country extract; OSM snapshot timestamp may be unavailable. Only line-classified highway ways and place nodes are selected; mapped coverage is not proven exhaustive."
+  ],
+  "input_sha256": {
+    "HAND_Consensus_2m.tif": "049edcd58c98f0b8f4d60f2f7574ab92c0cda766f1583fc489967df67879aaee",
+    "HAND_Consensus_Report.json": "b56e4692840f87632884c1ad11cbe3502d9b18db0e5a0deebe7c6c3c5c65e527",
+    "OSM_selected_features.json": "3226db47d80d3bd07c1f08eba02f200964f625c5c741c976a9c89588f48fee6c",
+    "OSM_source_manifest.json": "880961d8f3a5c697a43aca011ddff09cc55dde495898d8082f27d8a5773baf53"
+  },
+  "output_sha256": {
+    "21_Regional_Infrastructure_Screening.png": "52f335675a0fb0c80c7117845c22b45339683f6569915c2c6bcbac2562dc1966",
+    "22_Road_HAND_Class_Length.png": "4ec500b2d849a30739ae718937b07b9c33a97fb7b120a1e7925250163c418013",
+    "Exposure_By_HAND_Class.csv": "c8b18fd9298a6b6ee3179ea967ae2ded58ccfaa4e316dada367f88c84228cda1",
+    "Infrastructure_Screening.gpkg": "900874b0fde256a532b89d893afb65f614413b0369f7f799b183f26756262d25",
+    "OSM_country_lines_points.gpkg": "dbd63d61d04204611c3ce9210e14e01f119ba1e401e72dcece4106cbdb3def06",
+    "OSM_selected_features.json": "3226db47d80d3bd07c1f08eba02f200964f625c5c741c976a9c89588f48fee6c",
+    "OSM_source_manifest.json": "880961d8f3a5c697a43aca011ddff09cc55dde495898d8082f27d8a5773baf53",
+    "Road_Exposure_By_Category.csv": "45b7568aaec79f21be57a1dd0c3424e5077675cdbd7f5f6dabfacdba8be05ce4",
+    "Road_Way_Screening.csv": "11ea78d87fa2f8fd16f9bcc80cb9d3ba85e522ef1c1d2be7f593340a6ec2b99e",
+    "Settlement_Node_Screening.csv": "9130337a92dca0d6c75fd4fbf4169c4f8971ccfb9ad5f5de8937e1caf0a736dc"
+  },
+  "physical_validation_completed": false,
+  "flood_risk_estimated": false
+}

@@ -1,0 +1,21 @@
+{
+  "observations": 11,
+  "grid_source": "https://cdn.proj.org/us_nga_egm08_25.tif",
+  "grid_metadata": {
+    "TIFFTAG_IMAGEDESCRIPTION": "WGS 84 (EPSG:4979) to EGM2008 height (EPSG:3855). Converted from egm08_25.gtx (last modified at 2018/10/08)",
+    "TIFFTAG_DATETIME": "2019:12:27 00:00:00",
+    "TIFFTAG_COPYRIGHT": "Derived from work by NGA. Public Domain",
+    "area_of_use": "World",
+    "target_crs_epsg_code": "3855",
+    "TYPE": "VERTICAL_OFFSET_GEOGRAPHIC_TO_VERTICAL",
+    "AREA_OR_POINT": "Point"
+  },
+  "difference_min_m": 0.1123527418054735,
+  "difference_max_m": 0.11424645851445803,
+  "difference_mean_m": 0.1129600024063309,
+  "difference_std_m": 0.0005193913417796451,
+  "original_wse_preserved": true,
+  "conditional_sensitivity_only": true,
+  "vertical_datum_reconciled": false,
+  "physical_validation_completed": false
+}

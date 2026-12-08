@@ -1,0 +1,60 @@
+{
+  "scenario": "V6B30",
+  "depth_m": 3,
+  "watersheds": {
+    "Regional": {
+      "cells": 12194,
+      "area_km2": 10.9746,
+      "signed_accumulation": 12194.0,
+      "negative_accumulation_cells": 0,
+      "grid_edge_cells": 0,
+      "added_cells": 35,
+      "removed_cells": 435051,
+      "jaccard_pct": 2.7186441435902022
+    },
+    "Debe": {
+      "cells": 1,
+      "area_km2": 0.0009,
+      "signed_accumulation": 1.0,
+      "negative_accumulation_cells": 0,
+      "grid_edge_cells": 0,
+      "added_cells": 0,
+      "removed_cells": 24078,
+      "jaccard_pct": 0.004152996386893143
+    },
+    "Penal": {
+      "cells": 2403,
+      "area_km2": 2.1627,
+      "signed_accumulation": 2403.0,
+      "negative_accumulation_cells": 0,
+      "grid_edge_cells": 0,
+      "added_cells": 0,
+      "removed_cells": 0,
+      "jaccard_pct": 100.0
+    }
+  },
+  "route_cells": 200,
+  "route_length_m": 7175.361466505698,
+  "terminal_code": -3,
+  "endpoint_xy": [
+    661653.2329324678,
+    1131718.2912847572
+  ],
+  "endpoint_ocean_adjacent": true,
+  "endpoint_displacement_m": 30.0,
+  "route_cell_jaccard_pct": 56.626506024096386,
+  "river_proximity_pct": {
+    "30": 57.37786211591595,
+    "60": 60.186876902754626,
+    "120": 66.18147354955403
+  },
+  "pilot_overlap_cells": 0,
+  "pilot_outside_regional_cells": {
+    "Debe": 1,
+    "Penal": 2403
+  },
+  "pilot_connects_to_junction": {
+    "Debe": false,
+    "Penal": false
+  }
+}

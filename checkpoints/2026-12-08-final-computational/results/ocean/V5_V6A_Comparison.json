@@ -1,0 +1,147 @@
+{
+  "scope": "Controlled ocean exclusion using Copernicus WBM; no channel burning; not independent coastline or physical outlet validation",
+  "input_sha256": {
+    "dem": "ee11b7014cc07d9d6097d62b8af5f66ca1c10af6691098f85f30043bdff4be8f",
+    "direction": "9e02ba9fb40011059b4e57eb6a4e9afa2f99db59e3a193a5fe98a91f514c47fc",
+    "acc": "77b241d0b0d02e5529f2633e18b16fb71b269094e00dffff31f291b6f33517c1",
+    "basin": "6c7b129a8d39c8b8a9947f9049542d82596f68e5701b1cfd86ab019d6c5a5588",
+    "partition": "c76271f14f11c686a519ce43c72abcac13b66870a3b324755e220218b197dc80",
+    "wbm": "f97de20cbded29b2eec35808d61e46dc520e69197a5392a585a655650cbe2657"
+  },
+  "masked_cells": 320417,
+  "masked_area_km2": 288.3753,
+  "retained_cells": 1277065,
+  "retained_elevations_exact": true,
+  "physical_outlet_validated": false,
+  "basins": {
+    "Regional": {
+      "V5_cells": 447210,
+      "V6A_cells": 447210,
+      "V5_area_km2": 402.489,
+      "V6A_area_km2": 402.489,
+      "area_change_percent": 0.0,
+      "Jaccard_percent": 100.0,
+      "added_cells": 0,
+      "removed_cells": 0,
+      "V5_ocean_cells": 0,
+      "V6A_ocean_cells": 0,
+      "signed_accumulation": 447210.0,
+      "cell_count_minus_absolute_accumulation": 0.0,
+      "negative_accumulation_cells": 0,
+      "outer_edge_cells_unique": 0,
+      "ocean_adjacent_cells": 0,
+      "retained_direction_changes": 0
+    },
+    "Debe": {
+      "V5_cells": 24079,
+      "V6A_cells": 24079,
+      "V5_area_km2": 21.6711,
+      "V6A_area_km2": 21.6711,
+      "area_change_percent": 0.0,
+      "Jaccard_percent": 100.0,
+      "added_cells": 0,
+      "removed_cells": 0,
+      "V5_ocean_cells": 0,
+      "V6A_ocean_cells": 0,
+      "signed_accumulation": 24079.0,
+      "cell_count_minus_absolute_accumulation": 0.0,
+      "negative_accumulation_cells": 0,
+      "outer_edge_cells_unique": 0,
+      "ocean_adjacent_cells": 0,
+      "retained_direction_changes": 0
+    },
+    "Penal": {
+      "V5_cells": 2403,
+      "V6A_cells": 2403,
+      "V5_area_km2": 2.1627,
+      "V6A_area_km2": 2.1627,
+      "area_change_percent": 0.0,
+      "Jaccard_percent": 100.0,
+      "added_cells": 0,
+      "removed_cells": 0,
+      "V5_ocean_cells": 0,
+      "V6A_ocean_cells": 0,
+      "signed_accumulation": 2403.0,
+      "cell_count_minus_absolute_accumulation": 0.0,
+      "negative_accumulation_cells": 0,
+      "outer_edge_cells_unique": 0,
+      "ocean_adjacent_cells": 0,
+      "retained_direction_changes": 0
+    }
+  },
+  "routes": {
+    "Regional": {
+      "cells": 190,
+      "length_m": 6962.346314604057,
+      "termination": "terminal_code",
+      "terminal_direction": -2,
+      "terminal_coordinates": [
+        661653.2329324678,
+        1131748.2912847572
+      ],
+      "terminal_WBM_class": 3,
+      "terminal_adjacent_to_ocean": true,
+      "terminal_elevation_m": 0.0,
+      "ocean_vertices": 0
+    },
+    "Debe": {
+      "cells": 292,
+      "length_m": 10656.093065034893,
+      "termination": "terminal_code",
+      "terminal_direction": -2,
+      "terminal_coordinates": [
+        661653.2329324678,
+        1131748.2912847572
+      ],
+      "terminal_WBM_class": 3,
+      "terminal_adjacent_to_ocean": true,
+      "terminal_elevation_m": 0.0,
+      "ocean_vertices": 0
+    },
+    "Penal": {
+      "cells": 493,
+      "length_m": 17754.76405595748,
+      "termination": "terminal_code",
+      "terminal_direction": -2,
+      "terminal_coordinates": [
+        661653.2329324678,
+        1131748.2912847572
+      ],
+      "terminal_WBM_class": 3,
+      "terminal_adjacent_to_ocean": true,
+      "terminal_elevation_m": 0.0,
+      "ocean_vertices": 0
+    }
+  },
+  "route_comparison": {
+    "V5_full_length_m": 18417.476169826128,
+    "V5_pre_ocean_length_m": 6962.346314604057,
+    "V6A_length_m": 6962.346314604057,
+    "V5_pre_ocean_cells": 190,
+    "V6A_cells": 190,
+    "shared_cells_with_V5_pre_ocean": 190,
+    "Jaccard_percent": 100.0,
+    "V5_last_non_ocean_coordinates": [
+      661653.2329324678,
+      1131748.2912847572
+    ],
+    "V6A_terminal_distance_from_V5_last_non_ocean_m": 0.0
+  },
+  "connectivity": {
+    "pilot_overlap_cells": 0,
+    "pilot_cells_outside_regional": 0,
+    "regional_junction_on_both_pilot_routes": true
+  },
+  "diagnostic_checks": {
+    "no_ocean_in_new_catchments": true,
+    "no_ocean_in_new_routes": true,
+    "no_detected_route_cycles": true,
+    "no_positive_link_to_mask_or_outside": true,
+    "exact_absolute_accumulation_counts": true,
+    "regional_ends_next_to_ocean": true
+  },
+  "waterway_proximity": {
+    "status": "not calculated",
+    "reason": "Expected exactly one loaded Penal_Waterway_Network layer"
+  }
+}

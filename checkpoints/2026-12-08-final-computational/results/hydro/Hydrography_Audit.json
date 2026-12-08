@@ -1,0 +1,24 @@
+{
+  "source": "OpenStreetMap contributors",
+  "license": "ODbL",
+  "api": "https://overpass-api.de/api/interpreter",
+  "osm_metadata": {
+    "timestamp_osm_base": "2026-12-08T13:34:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "query_bbox": "10.02417,-61.61898,10.34455,-61.1513",
+  "feature_counts": {
+    "coastline": 15,
+    "river": 52,
+    "canal": 8,
+    "stream": 118,
+    "drain": 6
+  },
+  "geometry_error_ids": [],
+  "candidate_endpoint_epsg": 32620,
+  "nearest_osm_coastline_m": 7.9463771652325805,
+  "nearest_osm_waterway_m": 15.654074073457346,
+  "response_sha256": "873a7ac9abb34931ed3f2a0b980328d7f98a7d10841f4037ba851ac53e467f96",
+  "network_completeness_verified": false,
+  "physical_outlet_validated": false
+}

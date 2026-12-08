@@ -416,3 +416,26 @@ accuracy. No flood-depth estimation or satellite
 data assimilation has yet been performed.
 
 <!-- RESEARCH_UPDATE_20261208_END -->
+
+
+<!-- FINAL_COMPUTATIONAL_20261208_START -->
+## Final computational checkpoint — 8 December 2026
+
+See [the final computational checkpoint](checkpoints/2026-12-08-final-computational/README.md) for reports, verification records, figures and source code. The V6B00 ocean-excluded, unburned terrain is the retained numerical baseline; no physical validation or flood-risk estimate is claimed.
+
+| Result | Value |
+|---|---:|
+| Regional contributing area | 402.489 km² |
+| Debe / Penal pilot areas | 21.6711 / 2.1627 km² |
+| Pre-ocean downstream route | 6.962346 km |
+| Consistent nonnegative HAND ≤ 2 m across all three thresholds | 70.2927 km² (17.4645%) |
+| Negative HAND in any threshold | 15.084 km² |
+| Mapped road-way length within the regional area | 1,189.398648 km |
+| Mapped road-way length in the three-threshold low class | 277.698222 km (23.3478%) |
+| Relative road density in that class | 1.336871 times regional average |
+| HAND assignments independently checked | 1,341,630 |
+| Exported road segments reconciled | 74,011 |
+
+The seven-check final audit passed. Accumulation and raw HAND reconstruction residuals were zero. Numerical reproducibility does not establish actual terrain, water-level or flood accuracy.
+
+<!-- FINAL_COMPUTATIONAL_20261208_END -->

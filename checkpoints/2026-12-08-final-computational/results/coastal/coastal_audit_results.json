@@ -1,0 +1,275 @@
+{
+  "scope": "Copernicus WBM diagnostic; same product family as DEM, not independent physical validation",
+  "v5_run": "20261207_223242_732889",
+  "source_tile": "Copernicus_DSM_COG_10_N10_00_W062_00_WBM.tif",
+  "physical_outlet_validated": false,
+  "terrain_modified": false,
+  "water_classes_by_region": {
+    "domain": {
+      "no_water_classified": {
+        "cells": 1275884,
+        "area_km2": 1148.2956,
+        "percent": 79.86844296211163
+      },
+      "ocean": {
+        "cells": 320417,
+        "area_km2": 288.3753,
+        "percent": 20.057628192367737
+      },
+      "lake": {
+        "cells": 699,
+        "area_km2": 0.6291,
+        "percent": 0.043756361574027125
+      },
+      "river": {
+        "cells": 482,
+        "area_km2": 0.4338,
+        "percent": 0.03017248394661098
+      },
+      "unknown": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      }
+    },
+    "regional": {
+      "no_water_classified": {
+        "cells": 446955,
+        "area_km2": 402.2595,
+        "percent": 99.94297980814383
+      },
+      "ocean": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      },
+      "lake": {
+        "cells": 255,
+        "area_km2": 0.2295,
+        "percent": 0.05702019185617495
+      },
+      "river": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      },
+      "unknown": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      }
+    },
+    "Debe": {
+      "no_water_classified": {
+        "cells": 24079,
+        "area_km2": 21.6711,
+        "percent": 100.0
+      },
+      "ocean": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      },
+      "lake": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      },
+      "river": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      },
+      "unknown": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      }
+    },
+    "Penal": {
+      "no_water_classified": {
+        "cells": 2403,
+        "area_km2": 2.1627,
+        "percent": 100.0
+      },
+      "ocean": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      },
+      "lake": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      },
+      "river": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      },
+      "unknown": {
+        "cells": 0,
+        "area_km2": 0.0,
+        "percent": 0.0
+      }
+    }
+  },
+  "route": {
+    "route_cells": 460,
+    "route_length_m": 18417.476169826088,
+    "route_cell_counts": {
+      "no_water_classified": 121,
+      "ocean": 270,
+      "lake": 0,
+      "river": 69,
+      "unknown": 0
+    },
+    "route_length_by_class_m": {
+      "no_water_classified": 4348.158005400373,
+      "ocean": 11433.916651786443,
+      "lake": 0.0,
+      "river": 2635.401512639269,
+      "unknown": 0.0
+    },
+    "route_length_by_class_percent": {
+      "no_water_classified": 23.608869995575684,
+      "ocean": 62.081886499296665,
+      "lake": 0.0,
+      "river": 14.309243505127634,
+      "unknown": 0.0
+    },
+    "first_ocean_cell": {
+      "index": 190,
+      "row": 328,
+      "col": 269,
+      "easting": 661623.2329324678,
+      "northing": 1131778.2912847572,
+      "distance_m": 7004.772721475239,
+      "elevation_m": 0.0,
+      "water_class": 1,
+      "classification": "ocean",
+      "direction": 3
+    },
+    "preceding_non_ocean_candidate": {
+      "index": 189,
+      "row": 329,
+      "col": 270,
+      "easting": 661653.2329324678,
+      "northing": 1131748.2912847572,
+      "distance_m": 6962.346314604047,
+      "elevation_m": 0.0,
+      "water_class": 3,
+      "classification": "river",
+      "direction": 3
+    },
+    "route_distance_after_first_ocean_m": 11412.703448350849,
+    "non_ocean_cells_after_first_entry": 0,
+    "unknown_cells_after_first_entry": 0,
+    "class_transitions": [
+      {
+        "index": 108,
+        "distance_m": 3911.02597104441,
+        "from_class": "no_water_classified",
+        "to_class": "river"
+      },
+      {
+        "index": 128,
+        "distance_m": 4684.995667241108,
+        "from_class": "river",
+        "to_class": "no_water_classified"
+      },
+      {
+        "index": 129,
+        "distance_m": 4727.422074112301,
+        "from_class": "no_water_classified",
+        "to_class": "river"
+      },
+      {
+        "index": 136,
+        "distance_m": 4962.274887854686,
+        "from_class": "river",
+        "to_class": "no_water_classified"
+      },
+      {
+        "index": 138,
+        "distance_m": 5034.701294725879,
+        "from_class": "no_water_classified",
+        "to_class": "river"
+      },
+      {
+        "index": 139,
+        "distance_m": 5064.701294725879,
+        "from_class": "river",
+        "to_class": "no_water_classified"
+      },
+      {
+        "index": 142,
+        "distance_m": 5167.127701597072,
+        "from_class": "no_water_classified",
+        "to_class": "river"
+      },
+      {
+        "index": 146,
+        "distance_m": 5299.5541084682645,
+        "from_class": "river",
+        "to_class": "no_water_classified"
+      },
+      {
+        "index": 150,
+        "distance_m": 5431.980515339457,
+        "from_class": "no_water_classified",
+        "to_class": "river"
+      },
+      {
+        "index": 153,
+        "distance_m": 5534.40692221065,
+        "from_class": "river",
+        "to_class": "no_water_classified"
+      },
+      {
+        "index": 155,
+        "distance_m": 5606.833329081843,
+        "from_class": "no_water_classified",
+        "to_class": "river"
+      },
+      {
+        "index": 156,
+        "distance_m": 5649.2597359530355,
+        "from_class": "river",
+        "to_class": "no_water_classified"
+      },
+      {
+        "index": 157,
+        "distance_m": 5679.2597359530355,
+        "from_class": "no_water_classified",
+        "to_class": "river"
+      },
+      {
+        "index": 190,
+        "distance_m": 7004.772721475239,
+        "from_class": "river",
+        "to_class": "ocean"
+      }
+    ],
+    "terminal_cell": {
+      "index": 459,
+      "row": 59,
+      "col": 0,
+      "easting": 653553.2329324678,
+      "northing": 1139848.2912847572,
+      "distance_m": 18417.476169826088,
+      "elevation_m": 0.0,
+      "water_class": 1,
+      "classification": "ocean",
+      "direction": -4
+    }
+  },
+  "length_method": "Half of each centre-to-centre link length assigned to each endpoint class; approximate, not surveyed.",
+  "input_sha256": {
+    "dem": "ee11b7014cc07d9d6097d62b8af5f66ca1c10af6691098f85f30043bdff4be8f",
+    "direction": "9e02ba9fb40011059b4e57eb6a4e9afa2f99db59e3a193a5fe98a91f514c47fc",
+    "basin": "6c7b129a8d39c8b8a9947f9049542d82596f68e5701b1cfd86ab019d6c5a5588",
+    "partition": "c76271f14f11c686a519ce43c72abcac13b66870a3b324755e220218b197dc80",
+    "wbm": "f97de20cbded29b2eec35808d61e46dc520e69197a5392a585a655650cbe2657"
+  }
+}

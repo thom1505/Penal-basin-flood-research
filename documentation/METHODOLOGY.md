@@ -1697,3 +1697,18 @@ pp. 441-452.
 https://doi.org/10.47412/CHIF9112
 
 <!-- RESEARCH_UPDATE_20261208_END -->
+
+
+<!-- FINAL_COMPUTATIONAL_20261208_START -->
+## Final integrated terrain and infrastructure screening (8 December 2026)
+
+See [final checkpoint](../checkpoints/2026-12-08-final-computational/README.md) for exact run reports and limitations.
+
+- Coastal exclusion: preserve land DSM values, mask WBM ocean class 1, and rerun unweighted GRASS D8. The V5 pre-ocean route has 190 cells and length 6,962.346 m; the end is 7.946 m from OSM coastline and 15.654 m from the nearest mapped Godineau River line. These are planar proximity metrics, not a surveyed outlet. CRS equivalence, exact dimensions and pixel geometry were required; permitted origin discrepancy was 1 mm (observed 0.035868 mm); no resampling in the alignment audit.
+- Independent geographic alignment: union planar buffers of mapped lines at 30, 60, 120 m before intersecting the route; all-waterway alignment 53.6201%, 58.8594%, 66.8324%. OSM completeness and lineage are not established.
+- Channel conditioning: lower selected OSM river cells by 0, 0.5, 1, 2 and 3 m on the same grid and ocean mask; 3,469 river cells selected. Recompute fixed-outlet catchments and route metrics. Nonzero scenarios fail to preserve Debe and/or regional contributing areas. At 0.5 m, the fixed Debe contributing area falls to one cell. Alternative outlets within 30, 60 and 120 m are diagnostic only, ranked by Jaccard similarity; at 0.5 m the best Debe alternative is 108.17 m away and recovers 80.52% of control cells. Retain V6B00. Lowering is hypothetical, not bathymetry; reuse of conditioning lines for alignment is not independent validation.
+- Regional HAND: first downstream threshold cell, including self, on the D8 graph clipped at the fixed regional junction. Thresholds 100/500/1000 cells equal 0.09/0.45/0.90 km². Retain raw elevation differences; negative values take precedence over low-HAND votes and remain separately flagged. Evaluate 0.5/1/2/3/5 m. The 2 m consensus contains 78,103 all-three-low cells, 10,420 two-low, 24,751 one-low, 317,176 none-low and 16,760 negative-in-any cells. No prediction of flood depth, probability or inundation extent.
+- Infrastructure: single archived OSM country PBF, source URL and SHA-256 recorded. Convert with GDAL OSM lines and points; select specified highway and place types. Split projected straight road segments at raster boundaries, use half-open cell membership, sum mapped way lengths by class/category. Distinct overlapping ways may double count; bridges may be elevated; place nodes are not population or settlement footprints. Source coverage unverified.
+- Final audit: verify original PBF, HAND, consensus and infrastructure hashes; check all 15 catchment masks and Jaccard results, ocean exclusion and pilot partition; verify every regional D8 edge and local accumulation conservation; independently check 1,341,630 reference assignments and elevations; reconstruct all five consensus rasters; reconcile 74,011 exported road segments and place locations. No fresh GRASS simulation, independent PBF re-extraction or independent geoid recomputation in this final audit. Visual map review, source completeness, vertical datum reconciliation and physical flood validation remain outstanding.
+
+<!-- FINAL_COMPUTATIONAL_20261208_END -->

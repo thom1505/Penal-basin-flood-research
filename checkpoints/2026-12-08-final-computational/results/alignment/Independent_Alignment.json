@@ -1,0 +1,212 @@
+{
+  "experiment": "V6A independent geographic alignment",
+  "route_cells": 190,
+  "route_length_m": 6962.346314604047,
+  "route_source": "V5 pre-ocean prefix matching V6A",
+  "route_termination": "first_ocean_cell",
+  "coordinate_reference_system": "EPSG:32620",
+  "network_source": "OpenStreetMap contributors",
+  "network_license": "ODbL",
+  "network_features": 184,
+  "coastline_features": 15,
+  "geometry_errors": [],
+  "spatial_checks": {
+    "equivalent_crs": true,
+    "expected_crs": true,
+    "aligned_grid": true,
+    "same_dimensions": true,
+    "same_pixel_geometry": true,
+    "origin_displacement_m": 3.586787029430472e-05,
+    "origin_displacement_mm": 0.03586787029430472,
+    "grid_tolerance_m": 0.001,
+    "resampling_performed": false,
+    "coordinate_reference_grid": "WBM"
+  },
+  "alignment": {
+    "all_waterways": {
+      "feature_count": 184,
+      "proximity": {
+        "30": {
+          "matched_length_m": 3733.215262884041,
+          "unmatched_length_m": 3229.131051720006,
+          "matched_pct": 53.620074242117774
+        },
+        "60": {
+          "matched_length_m": 4097.99636429147,
+          "unmatched_length_m": 2864.3499503125768,
+          "matched_pct": 58.85941576470583
+        },
+        "120": {
+          "matched_length_m": 4653.100408261644,
+          "unmatched_length_m": 2309.245906342403,
+          "matched_pct": 66.83236078764733
+        }
+      }
+    },
+    "rivers_only": {
+      "feature_count": 52,
+      "proximity": {
+        "30": {
+          "matched_length_m": 3711.7186842701203,
+          "unmatched_length_m": 3250.6276303339264,
+          "matched_pct": 53.31131943960487
+        },
+        "60": {
+          "matched_length_m": 4005.8662334116266,
+          "unmatched_length_m": 2956.48008119242,
+          "matched_pct": 57.536153078295165
+        },
+        "120": {
+          "matched_length_m": 4496.145038567832,
+          "unmatched_length_m": 2466.201276036215,
+          "matched_pct": 64.57801487318763
+        }
+      }
+    },
+    "streams_only": {
+      "feature_count": 118,
+      "proximity": {
+        "30": {
+          "matched_length_m": 21.496578613920168,
+          "unmatched_length_m": 6940.849735990127,
+          "matched_pct": 0.30875480251290394
+        },
+        "60": {
+          "matched_length_m": 243.90624511653164,
+          "unmatched_length_m": 6718.440069487515,
+          "matched_pct": 3.503219088727602
+        },
+        "120": {
+          "matched_length_m": 536.9501410489618,
+          "unmatched_length_m": 6425.396173555085,
+          "matched_pct": 7.712200984927571
+        }
+      }
+    },
+    "canals_only": {
+      "feature_count": 8,
+      "proximity": {
+        "30": {
+          "matched_length_m": 63.784982006108436,
+          "unmatched_length_m": 6898.561332597938,
+          "matched_pct": 0.9161420464292996
+        },
+        "60": {
+          "matched_length_m": 126.12618377942957,
+          "unmatched_length_m": 6836.220130824617,
+          "matched_pct": 1.8115471147258273
+        },
+        "120": {
+          "matched_length_m": 274.6576168393903,
+          "unmatched_length_m": 6687.688697764656,
+          "matched_pct": 3.9449002452416826
+        }
+      }
+    },
+    "drains_only": {
+      "feature_count": 6,
+      "proximity": {
+        "30": {
+          "matched_length_m": 0.0,
+          "unmatched_length_m": 6962.346314604047,
+          "matched_pct": 0.0
+        },
+        "60": {
+          "matched_length_m": 0.0,
+          "unmatched_length_m": 6962.346314604047,
+          "matched_pct": 0.0
+        },
+        "120": {
+          "matched_length_m": 0.0,
+          "unmatched_length_m": 6962.346314604047,
+          "matched_pct": 0.0
+        }
+      }
+    },
+    "Godineau": {
+      "feature_count": 19,
+      "proximity": {
+        "30": {
+          "matched_length_m": 3374.550943663556,
+          "unmatched_length_m": 3587.7953709404906,
+          "matched_pct": 48.46858790383899
+        },
+        "60": {
+          "matched_length_m": 3495.329799907752,
+          "unmatched_length_m": 3467.0165146962945,
+          "matched_pct": 50.203331491512195
+        },
+        "120": {
+          "matched_length_m": 3782.087071289578,
+          "unmatched_length_m": 3180.2592433144687,
+          "matched_pct": 54.322018761927495
+        }
+      }
+    },
+    "South_Oropouche": {
+      "feature_count": 1,
+      "proximity": {
+        "30": {
+          "matched_length_m": 67.65944285925082,
+          "unmatched_length_m": 6894.686871744796,
+          "matched_pct": 0.971790827430259
+        },
+        "60": {
+          "matched_length_m": 131.29710086711833,
+          "unmatched_length_m": 6831.049213736928,
+          "matched_pct": 1.8858168630841123
+        },
+        "120": {
+          "matched_length_m": 270.9126130315365,
+          "unmatched_length_m": 6691.4337015725105,
+          "matched_pct": 3.8911108524331355
+        }
+      }
+    }
+  },
+  "vertex_proximity": {
+    "30": {
+      "count": 100,
+      "percentage": 52.63157894736842
+    },
+    "60": {
+      "count": 110,
+      "percentage": 57.89473684210526
+    },
+    "120": {
+      "count": 126,
+      "percentage": 66.3157894736842
+    }
+  },
+  "vertex_distance_statistics_m": {
+    "minimum": 0.12946227560530457,
+    "median": 22.966506197162317,
+    "mean": 107.99583759957561,
+    "maximum": 441.15801650625275
+  },
+  "endpoint": {
+    "vertex": 189,
+    "chainage_m": 6962.346314604047,
+    "easting": 661653.2329324678,
+    "northing": 1131748.2912847572,
+    "nearest_waterway_m": 15.654074073457346,
+    "osm_id": 99354482,
+    "waterway_name": "Godineau River",
+    "waterway_category": "river"
+  },
+  "endpoint_coastline_distance_m": 7.9463771652325805,
+  "endpoint_waterway_distance_m": 15.654074073457346,
+  "endpoint_waterway_name": "Godineau River",
+  "endpoint_waterway_category": "river",
+  "endpoint_waterway_osm_id": 99354482,
+  "previous_endpoint_distances_reproduced": true,
+  "input_sha256": {
+    "direction": "9e02ba9fb40011059b4e57eb6a4e9afa2f99db59e3a193a5fe98a91f514c47fc",
+    "wbm": "f97de20cbded29b2eec35808d61e46dc520e69197a5392a585a655650cbe2657",
+    "hydrography": "e765a8a04837f585c1c195ee6765247eef24788485efc2b8fb736c963dec368c"
+  },
+  "buffer_method": "Planar intersection with unioned waterway buffers, 16 segments per quadrant",
+  "network_completeness_verified": false,
+  "physical_outlet_validated": false,
+  "hydraulic_validation_completed": false
+}

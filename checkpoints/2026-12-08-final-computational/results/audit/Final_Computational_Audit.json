@@ -1,0 +1,133 @@
+{
+  "baseline": "V6B00",
+  "status": "passed",
+  "checks": [
+    "HAND, consensus, infrastructure and original PBF SHA-256 chains",
+    "Alignment and conditioning source hashes; scenario, outlet and geoid report consistency (not independent geoid recomputation)",
+    "Ocean exclusion, pilot partition, all 15 scenario catchment masks and Jaccard values",
+    "Every regional D8 edge verified; increasing accumulation excludes cycles; local conservation holds",
+    "All 1,341,630 HAND reference assignments and elevations independently checked",
+    "All five consensus rasters reconstructed cell by cell; all regional and pilot counts reconciled",
+    "Every exported road segment geometry, per-way/class/category totals and settlement locations reconciled"
+  ],
+  "verified_sha256": {
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B00\\Terrain.tif": "048882230cdf01982228889f5b225e01f25d69b4d26624a33cc931dd72797b9f",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B00\\Direction.tif": "3552dc808e0101d4b0514dff0b6e2be8212bdf2c9fe824c23cf95956cd2013bf",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B00\\Accumulation.tif": "64329408ec40ca2f8e22c491d7d5997a840c0805d89709ca8453a8527919926c",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B00\\Regional_Catchment.tif": "764e3442329d27f76b57718ea896a5e9cf55eb79ffe99ae2baf2f2236b5b8102",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B00\\Debe_Catchment.tif": "f4461bd3c386d7d2bb9c2c31d5fe9351eaf172efa22ab4b7a1d89aff7c5e922f",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B00\\Penal_Catchment.tif": "da544578dc61b21b63598ec2e7a0861470604e63ffd89b26c9f6fb213d115349",
+    "Penal_V5_Water_Body_Mask.tif": "f97de20cbded29b2eec35808d61e46dc520e69197a5392a585a655650cbe2657",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_100_Raw.tif": "bf6dce016f0bf809a8024965903ef04b88f8deb82fcd61564b396e2302e91e9c",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_100.tif": "6822216c5aa7a8bb34868407d8a17871a47b6d0c0b05528ce0a164de28c28b6a",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_100_NegativeFlag.tif": "1eeb44364041948bed1de6cfa08904df5f568cd1d2569d77c40480e71c832e75",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_Drainage_100.tif": "5f9f5895e013e4d9685e4ee21ea46cdde4093381714ba2307ab97bfee5cd6d8e",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_100_ReferenceID.tif": "ef21e9ebdcea7ab1779d663b18eaa9ac6458e1ad7358f98f28f55f97b4c6cc0a",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_500_Raw.tif": "faf9edce846170593a8be2a786a34563f77c53b50ed27f3eee85afa566db4e5e",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_500.tif": "00273a5962c1caeb24adab2a6e985936396071d7121c2cb5e80adcfba4fe4221",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_500_NegativeFlag.tif": "25c6480c4c065a655e8b12d09a88d797f3985e11df1ff2d3f19cd5be6d9a95d0",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_Drainage_500.tif": "30ebbd36dee37c44aa94aa8982e272d6660da2d08a64f9be6a4ad26bc1846d5d",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_500_ReferenceID.tif": "ddea57037d538c4224a1e82c8c1e10325a734e31ea1fe6f39dbda4e2b3c08c0d",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_1000_Raw.tif": "4d9b73c2763b28db3b64442eee2f73500a906ffa149eb5b89003e1f63e71bb1d",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_1000.tif": "c6bab6ddbce674bd58e8a641e837de6639ea8581c9dfd18ef3612cd79e92f4b1",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_1000_NegativeFlag.tif": "751f8f3fcbc94163035ad1e12d61939f61493ad7442ed59240608d632c479dde",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_Drainage_1000.tif": "859a795cefa78b2faa7e0c43733b0b43aecedc2b91f9f6c706226b195c9eb057",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_1000_ReferenceID.tif": "a0905f9ddfa109fe38f296033b8803825c0a15f0e9997641100c2a52f89e3030",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_100_500_Sensitivity_2m.tif": "69325b3a8ee542664ce7db635a42239271c421a77a172a4345abaa9b94484cc1",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_100_500_Raw_Difference.tif": "8a5bb26fa331ef3cd95fdde36d30e5af08ae4f044e65fafd1c8697228053fed3",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_500_1000_Sensitivity_2m.tif": "e9d3ba610261e376127f5f33d48c3394e466c39a6587f12ef3be1b1fedf7410d",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_500_1000_Raw_Difference.tif": "18284a0b56ad8310275cc51b1f6576b7b071520c339a921b971a572ed8823d46",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_100_1000_Sensitivity_2m.tif": "5a3c2bd1be920c5fe01101e105c25d24c49c0e280ce95d02cda5c89fbdbd4136",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_100_1000_Raw_Difference.tif": "17fa67d334235668dfb3f87fcd8a9481a1575f69032e84680a000bedaeee4711",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_Statistics.csv": "8ecdf3604187e948cc6287e0ccdf50f0a81ddcde07eb12b3e6f2725f0d8ca90d",
+    "Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_Sensitivity.csv": "3dfd2f6d4847a628f67b0c878bfa55e99dae004b239594d005a1ecfa3b027019",
+    "Penal_HAND_Consensus\\20261208_100425_626442\\HAND_Consensus_0.5m.tif": "2155bc69ce6e5c9263612c6f70e312c44c7f011d3b59f7b1d937b2927348a266",
+    "Penal_HAND_Consensus\\20261208_100425_626442\\HAND_Consensus_1m.tif": "f2b6c74bffe69df5a5f44fadfe55247949e1c1e8d335863e509a9b1b1092f558",
+    "Penal_HAND_Consensus\\20261208_100425_626442\\HAND_Consensus_2m.tif": "049edcd58c98f0b8f4d60f2f7574ab92c0cda766f1583fc489967df67879aaee",
+    "Penal_HAND_Consensus\\20261208_100425_626442\\HAND_Consensus_3m.tif": "28e5ad4eb320e7424daed0ff866a8bc9d9ba3a969e4843d15c956a833ca63f6b",
+    "Penal_HAND_Consensus\\20261208_100425_626442\\HAND_Consensus_5m.tif": "966a0170372d6037d8d18a115a09ac738d00c4505214e24fb68bd754c424eb18",
+    "Penal_HAND_Consensus\\20261208_100425_626442\\HAND_Consensus_Statistics.csv": "09788a34f1a05dfdc91c1fc5e98045f030d4920860b5a56980d44c12a10bda0d",
+    "Penal_HAND_Consensus\\20261208_100425_626442\\maps\\18_Regional_HAND_Thresholds.png": "aea3c390c588ae19e8d850e5f83e04c8ab7db7d792bba7e6df8f8f57fc299973",
+    "Penal_HAND_Consensus\\20261208_100425_626442\\maps\\19_Regional_HAND_Consensus_2m.png": "f1261e3442d1ee89200be41a9089dcff2751fd9ef1559fcd37951dfc673e6065",
+    "Penal_HAND_Consensus\\20261208_100425_626442\\maps\\20_Regional_HAND_Consensus_Sensitivity.png": "3a7ff572d024db036e5ab8e139e8d4db95509176dbbe34bc2d4bc3f5b0cd6dad",
+    "Penal_Infrastructure_Exposure_Offline\\20261208_101810_656767\\21_Regional_Infrastructure_Screening.png": "52f335675a0fb0c80c7117845c22b45339683f6569915c2c6bcbac2562dc1966",
+    "Penal_Infrastructure_Exposure_Offline\\20261208_101810_656767\\22_Road_HAND_Class_Length.png": "4ec500b2d849a30739ae718937b07b9c33a97fb7b120a1e7925250163c418013",
+    "Penal_Infrastructure_Exposure_Offline\\20261208_101810_656767\\Exposure_By_HAND_Class.csv": "c8b18fd9298a6b6ee3179ea967ae2ded58ccfaa4e316dada367f88c84228cda1",
+    "Penal_Infrastructure_Exposure_Offline\\20261208_101810_656767\\Infrastructure_Screening.gpkg": "900874b0fde256a532b89d893afb65f614413b0369f7f799b183f26756262d25",
+    "Penal_Infrastructure_Exposure_Offline\\20261208_101810_656767\\OSM_country_lines_points.gpkg": "dbd63d61d04204611c3ce9210e14e01f119ba1e401e72dcece4106cbdb3def06",
+    "Penal_Infrastructure_Exposure_Offline\\20261208_101810_656767\\OSM_selected_features.json": "3226db47d80d3bd07c1f08eba02f200964f625c5c741c976a9c89588f48fee6c",
+    "Penal_Infrastructure_Exposure_Offline\\20261208_101810_656767\\OSM_source_manifest.json": "880961d8f3a5c697a43aca011ddff09cc55dde495898d8082f27d8a5773baf53",
+    "Penal_Infrastructure_Exposure_Offline\\20261208_101810_656767\\Road_Exposure_By_Category.csv": "45b7568aaec79f21be57a1dd0c3424e5077675cdbd7f5f6dabfacdba8be05ce4",
+    "Penal_Infrastructure_Exposure_Offline\\20261208_101810_656767\\Road_Way_Screening.csv": "11ea78d87fa2f8fd16f9bcc80cb9d3ba85e522ef1c1d2be7f593340a6ec2b99e",
+    "Penal_Infrastructure_Exposure_Offline\\20261208_101810_656767\\Settlement_Node_Screening.csv": "9130337a92dca0d6c75fd4fbf4169c4f8971ccfb9ad5f5de8937e1caf0a736dc",
+    "Penal_HAND_Consensus\\20261208_100425_626442\\HAND_Consensus_Report.json": "b56e4692840f87632884c1ad11cbe3502d9b18db0e5a0deebe7c6c3c5c65e527",
+    "Penal_Infrastructure_Offline_Source\\trinidad_and_tobago-latest.osm.pbf": "62a4f68cf01d0788c4f671633fbaea7e064b9703ddb27f579fb2ac7c7123c0dc",
+    "Penal_V5_Convergence\\20261207_223242_732889\\Penal_Expanded_V5_Direction_D8_Unweighted.tif": "9e02ba9fb40011059b4e57eb6a4e9afa2f99db59e3a193a5fe98a91f514c47fc",
+    "Penal_Independent_Hydrography\\20261208_093504\\Penal_OSM_Hydrography.gpkg": "e765a8a04837f585c1c195ee6765247eef24788485efc2b8fb736c963dec368c",
+    "Penal_V5_Convergence\\20261207_223242_732889\\Penal_Expanded_V5_DEM_UTM20N.tif": "ee11b7014cc07d9d6097d62b8af5f66ca1c10af6691098f85f30043bdff4be8f",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B05\\Direction.tif": "2fe3b6ec97fb578f5db63dcbbc43885a6eeed85e9c34ccf7f6da1d21220b550b",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B05\\Accumulation.tif": "483be36fc60c168d7f5e00253222976516774f525d93e38d90e637d1df34caf8",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B10\\Direction.tif": "b82ca447f199b81de8e282f1523bcbc1df4039cfec8d4ec95941161f66c1362f",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B10\\Accumulation.tif": "079017cf65bb82b35257e6434a8774105b1e4424c0c6597102a82dbe5be839c4",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B20\\Direction.tif": "1a873fc8e9ac3a312a4350b99e573b0077611c6dcdf15c3daf805e4f27c0805e",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B20\\Accumulation.tif": "414e21a48a6a4cc30353f11d51e68e70470fa39fc90944aabe9e7d7f77dbd5d8",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B30\\Direction.tif": "b7c2ab39546d5aea00bfa0a29a95d89fcf851ce207279e56e79ab733ee8a8767",
+    "Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B30\\Accumulation.tif": "5168200f0f2d19ee5b48ca2f2e2c7cea53329c5327f0e32476f7292876148141"
+  },
+  "physical_validation_completed": false,
+  "flood_risk_estimated": false,
+  "maximum_accumulation_residual_cells": 0.0,
+  "reference_checks": {
+    "100": {
+      "cells": 447210,
+      "maximum_raw_hand_residual_m": 0.0
+    },
+    "500": {
+      "cells": 447210,
+      "maximum_raw_hand_residual_m": 0.0
+    },
+    "1000": {
+      "cells": 447210,
+      "maximum_raw_hand_residual_m": 0.0
+    }
+  },
+  "infrastructure": {
+    "road_segments_checked": 74011,
+    "boundary_rounding_cases": 0,
+    "max_segment_length_residual_m": 1.4625101130150142e-10,
+    "road_km_by_class": [
+      752.8694870165881,
+      75.16658272819342,
+      40.173913259542275,
+      277.69822232023233,
+      43.49044223074002
+    ],
+    "settlements_by_class": [
+      9,
+      1,
+      0,
+      1,
+      0
+    ],
+    "consistent_low_road_km": 277.69822232023233,
+    "consistent_low_road_pct": 23.347783595602408,
+    "density_ratio": 1.336870837456865
+  },
+  "regional_cells": 447210,
+  "regional_area_km2": 402.489,
+  "consensus_2m_cells_by_class": [
+    317176,
+    24751,
+    10420,
+    78103,
+    16760
+  ],
+  "consistent_low_area_km2": 70.2927,
+  "limitations": [
+    "No independent survey or flood observations used to validate model.",
+    "No fresh GRASS simulation or independent PBF re-extraction; source coverage and completeness unverified.",
+    "Road geometry audit reconciles exported pieces, not missing source roads or overlapping distinct OSM ways.",
+    "Geoid comparison reviewed as a recorded diagnostic only; no vertical datum reconciliation.",
+    "Figure hashes checked, visual cartographic review still required."
+  ]
+}
