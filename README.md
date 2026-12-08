@@ -68,30 +68,100 @@ Trial 04 delineation is numerically verified. Physical outlet validation remains
 
 ## Research Map Gallery
 
-### Updated Regional Watershed Analysis
+The Penal Basin Flood Research Framework incorporates
+an eight-map computational research atlas generated
+directly from GIS datasets using QGIS, GRASS GIS,
+GDAL and Python.
 
-This updated map shows the regional watershed framework used for the Penal flood research, including sub-basin structure, drainage connectivity, roads and settlements.
+### Research Summary
 
-![Updated Regional Watershed Analysis](checkpoints/2026-12-07-hand-atlas/maps/Penal_Regional_Watershed_Analysis_Map.png)
+| Research parameter | Result |
+|---|---:|
+| Expanded terrain domain | 562.7538 km2 |
+| Terrain resolution | 30 m |
+| Debe Trial 04 catchment | 21.6711 km2 |
+| Penal Trial 05 catchment | 2.1627 km2 |
+| Combined candidate catchment area | 23.8338 km2 |
+| Catchment overlap | 0% |
+| HAND computational coverage | 100% |
+| Shared downstream drainage cells | 230 |
+| Consistent low-relative-height terrain | 6.6186 km2 |
+| Flagged HAND uncertainty | 0.5247 km2 |
+| Mean absolute HAND difference | 1.7373 m |
 
-### Penal–Debe HAND Sensitivity Analysis
+### Figure 01 - Regional Watershed Analysis
 
-This map presents the HAND sensitivity classification for the Penal–Debe study area and highlights areas consistently identified as low relative terrain under alternative stream initiation thresholds.
+Regional D8 sub-basins, drainage networks, roads, settlements and verified candidate catchment boundaries.
 
-![Penal–Debe HAND Sensitivity Analysis](checkpoints/2026-12-07-hand-atlas/maps/Penal_Debe_HAND_Research_Map.png)
+![Regional Watershed Analysis](checkpoints/2026-12-07-hand-atlas/maps/01_Regional_Watersheds.png)
 
-### Additional developed maps
 
-The following maps were developed as part of the current research workflow and will be progressively added to the repository gallery:
+### Figure 02 - Regional Terrain Elevation
 
-- Terrain elevation map
-- Terrain slope map
-- D8 drainage and connectivity map
-- HAND 100 map
-- HAND 500 map
-- HAND sensitivity classification map
-- HAND difference map
-- Catchment characterization and longest flow path maps
+Expanded 30 m Copernicus surface elevation model used to investigate regional topographic controls.
+
+![Regional Terrain Elevation](checkpoints/2026-12-07-hand-atlas/maps/02_Terrain_Elevation.png)
+
+
+### Figure 03 - Catchment Terrain Slope
+
+Terrain gradient distribution and identification of low-gradient areas within the candidate catchments.
+
+![Catchment Terrain Slope](checkpoints/2026-12-07-hand-atlas/maps/03_Terrain_Slope.png)
+
+
+### Figure 04 - Hydrological Drainage Connectivity
+
+Candidate outlets, longest upstream flow paths and modelled shared downstream drainage routes.
+
+![Hydrological Drainage Connectivity](checkpoints/2026-12-07-hand-atlas/maps/04_Drainage_Connectivity.png)
+
+
+### Figure 05 - HAND 100 Terrain Screening
+
+Relative terrain elevation using a stream initiation threshold of 100 cells or 0.09 km2.
+
+![HAND 100 Terrain Screening](checkpoints/2026-12-07-hand-atlas/maps/05_HAND_100.png)
+
+
+### Figure 06 - HAND 500 Terrain Screening
+
+Relative terrain elevation using a stream initiation threshold of 500 cells or 0.45 km2.
+
+![HAND 500 Terrain Screening](checkpoints/2026-12-07-hand-atlas/maps/06_HAND_500.png)
+
+
+### Figure 07 - HAND Sensitivity and Uncertainty
+
+Identification of 6.6186 km2 of consistent low-relative-height terrain and 0.5247 km2 of flagged elevation uncertainty.
+
+![HAND Sensitivity and Uncertainty](checkpoints/2026-12-07-hand-atlas/maps/07_HAND_Sensitivity_2m.png)
+
+
+### Figure 08 - HAND Model Sensitivity Magnitude
+
+Spatial distribution of absolute differences between the HAND 100 and HAND 500 scenarios.
+
+![HAND Model Sensitivity Magnitude](checkpoints/2026-12-07-hand-atlas/maps/08_HAND_Absolute_Difference.png)
+
+
+### Scientific limitations
+
+The catchments have been numerically verified but
+require independent physical validation.
+
+The HAND maps represent experimental relative terrain
+height screening, not validated flood depths, flood
+probabilities or inundation extents.
+
+The regional watershed backdrop uses the original
+D8 domain. Candidate catchment boundaries use the
+expanded V2 model.
+
+Further research will incorporate historical rainfall,
+observed flood extents, drainage infrastructure,
+HEC-HMS and HEC-RAS.
+
 
 ## Research Methodology
 
@@ -187,6 +257,7 @@ system.
 The selected watershed outlet, model completeness,
 historical rainfall trends and flood mechanisms
 require further validation.
+
 
 
 
