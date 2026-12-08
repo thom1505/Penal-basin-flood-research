@@ -1,0 +1,183 @@
+{
+  "dataset": "SWOT_L2_HR_Raster_100m_UTM20P_N_x_x_x_001_423_086F_20230805T075252_20230805T075313_PGD0_01.nc",
+  "dataset_doi": "https://doi.org/10.5067/SWOT-RASTER-D",
+  "acquisition_utc": "2023-08-05T07:52:52Z to 07:53:13Z",
+  "native_spacing_m": 100,
+  "V5_run": "20261207_223242_732889",
+  "V5_prefix_cells": 190,
+  "V5_prefix_length_m": 6962.346314604056,
+  "screening": "Nominal WSE quality=0, finite nonnegative reported uncertainty, n_wse_pix>0. Water area uses separate quality=0. Centre membership only. No resampling of SWOT values.",
+  "vertical_reference": "WSE retained as supplied; datum/tidal correction reconciliation pending; no DEM subtraction.",
+  "regions": {
+    "domain": {
+      "native_centers": 59511,
+      "finite_wse": 49842,
+      "quality_counts_with_finite_wse": {
+        "0": 0,
+        "1": 35035,
+        "2": 14807,
+        "3": 0
+      },
+      "nominal_wse_candidates": 0,
+      "nominal_wse_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      },
+      "nominal_water_area_candidates": 0
+    },
+    "ocean_center": {
+      "native_centers": 26956,
+      "finite_wse": 26943,
+      "quality_counts_with_finite_wse": {
+        "0": 0,
+        "1": 23442,
+        "2": 3501,
+        "3": 0
+      },
+      "nominal_wse_candidates": 0,
+      "nominal_wse_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      },
+      "nominal_water_area_candidates": 0
+    },
+    "non_ocean_center": {
+      "native_centers": 32555,
+      "finite_wse": 22899,
+      "quality_counts_with_finite_wse": {
+        "0": 0,
+        "1": 11593,
+        "2": 11306,
+        "3": 0
+      },
+      "nominal_wse_candidates": 0,
+      "nominal_wse_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      },
+      "nominal_water_area_candidates": 0
+    },
+    "V5_upstream_center": {
+      "native_centers": 14347,
+      "finite_wse": 10173,
+      "quality_counts_with_finite_wse": {
+        "0": 0,
+        "1": 6131,
+        "2": 4042,
+        "3": 0
+      },
+      "nominal_wse_candidates": 0,
+      "nominal_wse_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      },
+      "nominal_water_area_candidates": 0
+    },
+    "Debe_center": {
+      "native_centers": 1091,
+      "finite_wse": 809,
+      "quality_counts_with_finite_wse": {
+        "0": 0,
+        "1": 470,
+        "2": 339,
+        "3": 0
+      },
+      "nominal_wse_candidates": 0,
+      "nominal_wse_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      },
+      "nominal_water_area_candidates": 0
+    },
+    "Penal_center": {
+      "native_centers": 145,
+      "finite_wse": 125,
+      "quality_counts_with_finite_wse": {
+        "0": 0,
+        "1": 80,
+        "2": 45,
+        "3": 0
+      },
+      "nominal_wse_candidates": 0,
+      "nominal_wse_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      },
+      "nominal_water_area_candidates": 0
+    },
+    "within_120m_pre_ocean_route_center": {
+      "native_centers": 90,
+      "finite_wse": 85,
+      "quality_counts_with_finite_wse": {
+        "0": 0,
+        "1": 80,
+        "2": 5,
+        "3": 0
+      },
+      "nominal_wse_candidates": 0,
+      "nominal_wse_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      },
+      "nominal_water_area_candidates": 0
+    }
+  },
+  "physical_validation_completed": false,
+  "assimilation_performed": false,
+  "input_sha256": {
+    "swot": "cc251fa4ab39a09d0d4f47d4c82ed5922ffb277453c02d0b6ee2e36ca2fed883",
+    "wbm": "f97de20cbded29b2eec35808d61e46dc520e69197a5392a585a655650cbe2657",
+    "dem": "ee11b7014cc07d9d6097d62b8af5f66ca1c10af6691098f85f30043bdff4be8f",
+    "direction": "9e02ba9fb40011059b4e57eb6a4e9afa2f99db59e3a193a5fe98a91f514c47fc",
+    "partition": "c76271f14f11c686a519ce43c72abcac13b66870a3b324755e220218b197dc80"
+  }
+}

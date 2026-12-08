@@ -1,0 +1,21 @@
+{
+  "dataset": "SWOT_L2_HR_Raster_100m_UTM20P_N_x_x_x_003_242_069F_20230909T140524_20230909T140545_PGD0_01.nc",
+  "route_length_m": 6962.346314604056,
+  "nominal_corridor_observations": 29,
+  "any_ocean_footprint_overlap": 2,
+  "any_river_footprint_overlap": 15,
+  "strict_exploratory_candidates": 11,
+  "joint_nominal_wse_and_water_area": 0,
+  "strict_screen": "No WBM ocean overlap; full footprint within domain; some WBM river overlap; reported WSE uncertainty <=0.25 m. Not validation. WBM is static and not contemporaneous.",
+  "chainage_method": "Nearest point on fixed V6-A route (reproduced from V5 pre-ocean prefix); may misassign nearby branches.",
+  "vertical_datum_reconciled": false,
+  "physical_validation_completed": false,
+  "input_sha256": {
+    "swot": "65ca6fd3579ab3eb9c508294fedc681340955f5ea9d54cea8bc8fd08d70819a3",
+    "wbm": "f97de20cbded29b2eec35808d61e46dc520e69197a5392a585a655650cbe2657",
+    "dem": "ee11b7014cc07d9d6097d62b8af5f66ca1c10af6691098f85f30043bdff4be8f",
+    "direction": "9e02ba9fb40011059b4e57eb6a4e9afa2f99db59e3a193a5fe98a91f514c47fc",
+    "partition": "c76271f14f11c686a519ce43c72abcac13b66870a3b324755e220218b197dc80",
+    "audit_csv": "93346dcc33cb5b05e622e93b46a84c97ebbae60b1d66dcd861261893d0ab7fa8"
+  }
+}

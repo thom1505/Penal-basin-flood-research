@@ -1,0 +1,244 @@
+{
+  "dataset": "SWOT_L2_HR_Raster_100m_UTM20P_N_x_x_x_003_242_069F_20230909T140524_20230909T140545_PGD0_01.nc",
+  "dataset_doi": "https://doi.org/10.5067/SWOT-RASTER-D",
+  "acquisition_utc": "2023-09-09T14:05:24Z to 2023-09-09T14:05:45Z",
+  "native_spacing_m": 100,
+  "native_shape_rows_cols": [
+    1464,
+    1464
+  ],
+  "native_geotransform": [
+    641450.0,
+    100.0,
+    0.0,
+    1149750.0,
+    0.0,
+    -100.0
+  ],
+  "native_crs_wkt": "PROJCS[\"WGS 84 / UTM zone 20N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-63],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32620\"]]",
+  "V5_run": "20261207_223242_732889",
+  "V5_prefix_cells": 190,
+  "V5_prefix_length_m": 6962.346314604056,
+  "screening": "Nominal WSE quality=0, finite nonnegative reported uncertainty, n_wse_pix>0. Water area uses separate quality=0. Centre membership only. No resampling of SWOT values.",
+  "vertical_reference": "WSE retained as supplied; datum/tidal correction reconciliation pending; no DEM subtraction.",
+  "regions": {
+    "domain": {
+      "native_centers": 41878,
+      "finite_wse": 34652,
+      "quality_counts_with_finite_wse": {
+        "0": 16335,
+        "1": 12593,
+        "2": 5724,
+        "3": 0
+      },
+      "nominal_wse_candidates": 16335,
+      "nominal_wse_m": {
+        "count": 16335,
+        "min": -0.6661514639854431,
+        "median": 0.12605558335781097,
+        "max": 31.653717041015625,
+        "mean": 0.168210608818848
+      },
+      "nominal_uncertainty_m": {
+        "count": 16335,
+        "min": 0.04750736057758331,
+        "median": 0.10466529428958893,
+        "max": 0.6623934507369995,
+        "mean": 0.10866354971709039
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 16270,
+        "0.5": 16328,
+        "1.0": 16335
+      },
+      "nominal_water_area_candidates": 14777
+    },
+    "ocean_center": {
+      "native_centers": 16421,
+      "finite_wse": 16421,
+      "quality_counts_with_finite_wse": {
+        "0": 15853,
+        "1": 568,
+        "2": 0,
+        "3": 0
+      },
+      "nominal_wse_candidates": 15853,
+      "nominal_wse_m": {
+        "count": 15853,
+        "min": -0.4702836573123932,
+        "median": 0.12575861811637878,
+        "max": 0.5132873058319092,
+        "mean": 0.11670603809479987
+      },
+      "nominal_uncertainty_m": {
+        "count": 15853,
+        "min": 0.049327753484249115,
+        "median": 0.10439375787973404,
+        "max": 0.2630346119403839,
+        "mean": 0.10688663713997308
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 15852,
+        "0.5": 15853,
+        "1.0": 15853
+      },
+      "nominal_water_area_candidates": 14759
+    },
+    "non_ocean_center": {
+      "native_centers": 25457,
+      "finite_wse": 18231,
+      "quality_counts_with_finite_wse": {
+        "0": 482,
+        "1": 12025,
+        "2": 5724,
+        "3": 0
+      },
+      "nominal_wse_candidates": 482,
+      "nominal_wse_m": {
+        "count": 482,
+        "min": -0.6661514639854431,
+        "median": 0.1455705538392067,
+        "max": 31.653717041015625,
+        "mean": 1.862198077051908
+      },
+      "nominal_uncertainty_m": {
+        "count": 482,
+        "min": 0.04750736057758331,
+        "median": 0.13912572711706161,
+        "max": 0.6623934507369995,
+        "mean": 0.1671062781092908
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 418,
+        "0.5": 475,
+        "1.0": 482
+      },
+      "nominal_water_area_candidates": 18
+    },
+    "V5_upstream_center": {
+      "native_centers": 13787,
+      "finite_wse": 10126,
+      "quality_counts_with_finite_wse": {
+        "0": 116,
+        "1": 7177,
+        "2": 2833,
+        "3": 0
+      },
+      "nominal_wse_candidates": 116,
+      "nominal_wse_m": {
+        "count": 116,
+        "min": -0.6661514639854431,
+        "median": 0.49580585956573486,
+        "max": 24.934839248657227,
+        "mean": 5.585749770199543
+      },
+      "nominal_uncertainty_m": {
+        "count": 116,
+        "min": 0.05081576853990555,
+        "median": 0.11889581754803658,
+        "max": 0.5782966613769531,
+        "mean": 0.1476873833493426
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 104,
+        "0.5": 115,
+        "1.0": 116
+      },
+      "nominal_water_area_candidates": 2
+    },
+    "Debe_center": {
+      "native_centers": 1032,
+      "finite_wse": 798,
+      "quality_counts_with_finite_wse": {
+        "0": 3,
+        "1": 605,
+        "2": 190,
+        "3": 0
+      },
+      "nominal_wse_candidates": 3,
+      "nominal_wse_m": {
+        "count": 3,
+        "min": 2.513723373413086,
+        "median": 2.889263153076172,
+        "max": 5.351447105407715,
+        "mean": 3.584811210632324
+      },
+      "nominal_uncertainty_m": {
+        "count": 3,
+        "min": 0.1379719227552414,
+        "median": 0.16073547303676605,
+        "max": 0.3242964744567871,
+        "mean": 0.20766795674959818
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 2,
+        "0.5": 3,
+        "1.0": 3
+      },
+      "nominal_water_area_candidates": 0
+    },
+    "Penal_center": {
+      "native_centers": 137,
+      "finite_wse": 106,
+      "quality_counts_with_finite_wse": {
+        "0": 0,
+        "1": 81,
+        "2": 25,
+        "3": 0
+      },
+      "nominal_wse_candidates": 0,
+      "nominal_wse_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_m": {
+        "count": 0
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      },
+      "nominal_water_area_candidates": 0
+    },
+    "within_120m_pre_ocean_route_center": {
+      "native_centers": 127,
+      "finite_wse": 106,
+      "quality_counts_with_finite_wse": {
+        "0": 29,
+        "1": 71,
+        "2": 6,
+        "3": 0
+      },
+      "nominal_wse_candidates": 29,
+      "nominal_wse_m": {
+        "count": 29,
+        "min": -0.34879589080810547,
+        "median": -0.03477846458554268,
+        "max": 0.7479605078697205,
+        "mean": 0.0116416674492688
+      },
+      "nominal_uncertainty_m": {
+        "count": 29,
+        "min": 0.06408681720495224,
+        "median": 0.1142280325293541,
+        "max": 0.36980414390563965,
+        "mean": 0.1336104687431763
+      },
+      "nominal_uncertainty_at_most_m": {
+        "0.25": 27,
+        "0.5": 29,
+        "1.0": 29
+      },
+      "nominal_water_area_candidates": 0
+    }
+  },
+  "physical_validation_completed": false,
+  "assimilation_performed": false,
+  "input_sha256": {
+    "swot": "65ca6fd3579ab3eb9c508294fedc681340955f5ea9d54cea8bc8fd08d70819a3",
+    "wbm": "f97de20cbded29b2eec35808d61e46dc520e69197a5392a585a655650cbe2657",
+    "dem": "ee11b7014cc07d9d6097d62b8af5f66ca1c10af6691098f85f30043bdff4be8f",
+    "direction": "9e02ba9fb40011059b4e57eb6a4e9afa2f99db59e3a193a5fe98a91f514c47fc",
+    "partition": "c76271f14f11c686a519ce43c72abcac13b66870a3b324755e220218b197dc80"
+  }
+}
