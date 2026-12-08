@@ -1,8 +1,8 @@
-\# CHAPTER 3 — RESEARCH METHODOLOGY
+RESEARCH METHODOLOGY
 
 
 
-\## An Integrated Computational Framework for Investigating Flooding in the Penal–South Oropouche Region, Trinidad and Tobago
+An Integrated Computational Framework for Investigating Flooding in the Penal–South Oropouche Region, Trinidad and Tobago
 
 
 
@@ -12,23 +12,17 @@
 
 
 
-\## 3.1 Introduction
+**Introduction**
 
 
 
 This research adopts an integrated geospatial, hydrological and hydraulic modelling methodology to investigate the mechanisms contributing to persistent flooding in Penal and the wider South Oropouche region of southern Trinidad.
 
-
-
 The research is motivated by the need to understand the interactions between rainfall variability, catchment characteristics, surface runoff, drainage connectivity, land-use changes, infrastructure limitations and downstream hydraulic conditions.
 
 
 
-Rather than attributing flooding solely to rainfall magnitude, the study considers flooding as the outcome of multiple interacting processes occurring across a connected watershed system.
-
-
-
-The methodology integrates digital elevation modelling, geographic information systems, computational watershed delineation, drainage-network analysis, Height Above the Nearest Drainage (HAND) modelling, rainfall frequency analysis, rainfall-runoff simulation and hydraulic flood modelling.
+Rather than attributing flooding solely to rainfall magnitude, the study considers flooding as the outcome of multiple interacting processes occurring across a connected watershed system. The methodology integrates digital elevation modelling, geographic information systems, computational watershed delineation, drainage-network analysis, Height Above the Nearest Drainage (HAND) modelling, rainfall frequency analysis, rainfall-runoff simulation and hydraulic flood modelling.
 
 
 
@@ -36,15 +30,11 @@ A central feature of the research is the implementation of a computational verif
 
 
 
-\## 3.2 Research Design
+\##  **Research Design**
 
 
 
-The study adopts a quantitative, computational and spatially distributed research design.
-
-
-
-The research is organized into the following interconnected phases:
+The study adopts a quantitative, computational and spatially distributed research design. The research is organized into the following interconnected phases:
 
 
 
@@ -80,7 +70,7 @@ The methodology is iterative. Findings from later stages may require revisions t
 
 
 
-\## 3.3 Research Hypotheses
+\## **Research Hypotheses**
 
 
 
@@ -106,11 +96,11 @@ The research will investigate the following hypotheses:
 
 
 
-These hypotheses are to be evaluated independently and collectively. No assumption is made that annual rainfall has declined or that any single mechanism is the dominant cause of flooding.
 
 
 
-\## 3.4 Description of the Study Area
+
+\## **Description of the Study Area**
 
 
 
@@ -140,19 +130,15 @@ Two pilot catchments were initially established to investigate localized hydrolo
 
 
 
-The regional contributing area represents the computationally delineated watershed upstream of a selected common drainage junction. It is not yet established as the complete physical South Oropouche River Basin.
-
-
-
 A study-area location map incorporates terrain elevations, catchment boundaries, roads, streets, waterways, settlements and the spatial relationship between the pilot catchments and regional contributing terrain.
 
 
 
-\*\*Figure 3.1: Study-area location and regional watershed context.\*\*
+\*\* Study-area location and regional watershed context.\*\*
 
 
 
-\## 3.5 Data Acquisition
+\## **Data Acquisition**
 
 
 
@@ -192,11 +178,11 @@ The research utilizes remotely sensed terrain information, geospatial datasets, 
 
 
 
-Existing OpenStreetMap-derived context layers will be assessed for coverage, positional accuracy, acquisition date and licensing before being used for independent drainage validation.
+Existing OpenStreetMap-derived context layers will be assessed for coverage, positional accuracy and acquisition  before being used for independent drainage validation.
 
 
 
-\## 3.6 Software and Computational Environment
+\## **Software and Computational Environment**
 
 
 
@@ -226,15 +212,11 @@ The framework integrates open-source geospatial software, scientific programming
 
 
 
-Python and PyQGIS are used to automate data processing, numerical verification, research map generation and structured result reporting.
+Python and PyQGIS are used to automate data processing, numerical verification, research map generation and structured result reporting. The computational framework is maintained through a version-controlled GitHub repository.
 
 
 
-The computational framework is maintained through a version-controlled GitHub repository.
-
-
-
-\## 3.7 Coordinate Reference System and Raster Standardization
+\## Coordinate Reference System and Raster Standardization
 
 
 
