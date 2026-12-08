@@ -6,13 +6,11 @@ An Integrated Computational Framework for Investigating Flooding in the Penal–
 
 
 
-\*\*Researcher:\*\* Rheal Thomas  
-
-\*\*Development status:\*\* December 2026
+Researcher Rheal Thomas   December 2026
 
 
 
-##Introduction
+Introduction
 
 This research adopts an integrated geospatial, hydrological and hydraulic modelling methodology to investigate the mechanisms contributing to persistent flooding in Penal and the wider South Oropouche region of southern Trinidad.
 
@@ -26,7 +24,8 @@ A central feature of the research is the implementation of a computational verif
 
 
 
-##Research Design
+
+Research Design
 
 The study adopts a quantitative, computational and spatially distributed research design. The research is organized into the following interconnected phases:
 
@@ -61,7 +60,7 @@ The study adopts a quantitative, computational and spatially distributed researc
 
 
 
-##Research Hypotheses
+Research Hypotheses
 
 
 The research will investigate the following hypotheses:
@@ -81,98 +80,83 @@ H6  Watershed delineation and terrain-based screening are sensitive to computati
 
 
 
-##Description of the Study Area
+Description of the Study Area
 
 
 The study focuses on Penal, Debe and surrounding communities within the wider South Oropouche region of Trinidad.
+The research area includes residential communities, transportation infrastructure, agricultural areas, river networks, low-lying terrain and surrounding upland contributing areas. Two pilot catchments were initially established to investigate localized hydrological characteristics and develop the computational methodology.
 
 
 
-The research area includes residential communities, transportation infrastructure, agricultural areas, river networks, low-lying terrain and surrounding upland contributing areas.
+ Catchment | Area (km²)|
+
+
+ Debe — Trial 04 | 21.6711 
+
+ Penal — Trial 05 | 2.1627 
+
+ Combined pilot area | 23.8338 
+
+ Regional contributing area — Trial 09 | 402.4890 
 
 
 
-Two pilot catchments were initially established to investigate localized hydrological characteristics and develop the computational methodology.
+The study-area location map incorporates terrain elevations, catchment boundaries, roads, streets, waterways, settlements and the spatial relationship between the pilot catchments and regional contributing terrain.
 
 
 
-| Catchment | Area (km²) |
 
-|---|---:|
 
-| Debe — Trial 04 | 21.6711 |
-
-| Penal — Trial 05 | 2.1627 |
-
-| Combined pilot area | 23.8338 |
-
-| Regional contributing area — Trial 09 | 402.4890 |
+Study-area location and regional watershed context.
 
 
 
-A study-area location map incorporates terrain elevations, catchment boundaries, roads, streets, waterways, settlements and the spatial relationship between the pilot catchments and regional contributing terrain.
-
-
-
-\*\* Study-area location and regional watershed context.\*\*
-
-
-
-\## **Data Acquisition**
-
-
+Data Acquisition
 
 The research utilizes remotely sensed terrain information, geospatial datasets, meteorological observations and engineering infrastructure information.
 
 
 
-| Dataset | Purpose | Status |
+Dataset | Purpose | Status |
 
-|---|---|---|
 
-| Copernicus GLO-30 elevation model | Terrain and watershed modelling | Acquired |
+Copernicus GLO-30 elevation model | Terrain and watershed modelling | Acquired 
 
-| Road and street network | Infrastructure context | Acquired; coverage review required |
+Road and street network | Infrastructure context | Acquired; coverage review required 
 
-| River and waterway network | Drainage comparison | Acquired; validation required |
+River and waterway network | Drainage comparison | Acquired; validation required 
 
-| Settlement locations | Geographic reference | Acquired |
+Settlement locations | Geographic reference | Acquired 
 
-| Coastline and water-body mask | Marine and terrestrial separation | Required |
+Coastline and water-body mask | Marine and terrestrial separation | Required 
 
-| Historical rainfall observations | Trend and frequency analysis | Required |
+Historical rainfall observations | Trend and frequency analysis | Required 
 
-| River discharge observations | Hydrological calibration | Required |
+River discharge observations | Hydrological calibration | Required 
 
-| Historical flood extents | Independent flood validation | Required |
+Historical flood extents | Independent flood validation | Required 
 
-| Soil characteristics | Infiltration and runoff estimation | Required |
+Soil characteristics | Infiltration and runoff estimation | Required 
 
-| Land-use and land-cover datasets | Runoff and roughness parameters | Required |
+Land-use and land-cover datasets | Runoff and roughness parameters | Required 
 
-| Bridge and culvert geometry | Hydraulic restrictions | Required |
+Bridge and culvert geometry | Hydraulic restrictions | Required 
 
-| River cross-sections and bathymetry | Hydraulic model development | Required |
+River cross-sections and bathymetry | Hydraulic model development | Required 
 
-| Coastal water-level observations | Downstream boundary conditions | Required |
-
+Coastal water-level observations | Downstream boundary conditions | Required 
 
 
 Existing OpenStreetMap-derived context layers will be assessed for coverage, positional accuracy and acquisition  before being used for independent drainage validation.
 
 
 
-\## **Software and Computational Environment**
 
-
+Software and Computational Environment
 
 The framework integrates open-source geospatial software, scientific programming libraries and established hydrological and hydraulic modelling applications.
 
-
-
-| Software | Application |
-
-|---|---|
+Software | Application 
 
 | QGIS 3.44.16 | Spatial analysis, visualization and cartography |
 
@@ -191,116 +175,60 @@ The framework integrates open-source geospatial software, scientific programming
 | HEC-RAS | Planned hydraulic and inundation modelling |
 
 
-
-Python and PyQGIS are used to automate data processing, numerical verification, research map generation and structured result reporting. The computational framework is maintained through a version-controlled GitHub repository.
-
-
-
-\## Coordinate Reference System and Raster Standardization
+Python and PyQGIS were used to automate data processing, numerical verification, research map generation and structured result reporting. The computational framework is maintained through a version-controlled GitHub repository.
 
 
 
-All terrain and hydrological datasets are standardized using the WGS 84 / UTM Zone 20N projected coordinate reference system, EPSG:32620.
 
+Coordinate Reference System and Raster Standardization
 
-
-The projected coordinate system enables distances, catchment areas and drainage lengths to be calculated in metric units.
-
-
-
-The terrain model uses a standardized horizontal grid spacing of 30 m.
-
-
-
-The area represented by each raster cell is:
-
+All terrain and hydrological datasets are standardized using the WGS 84 / UTM Zone 20N projected coordinate reference system, EPSG:32620. The projected coordinate system enables distances, catchment areas and drainage lengths to be calculated in metric units. The terrain model uses a standardized horizontal grid spacing of 30 m. The area represented by each raster cell is:
 
 
 A\_cell = Δx × Δy
 
-
-
 Where:
-
-
 
 \- Δx = 30 m
 
 \- Δy = 30 m
 
 
-
 Therefore:
-
-
-
 A\_cell = 900 m² = 0.0009 km²
-
-
-
 Catchment area is calculated from the number of contributing raster cells:
-
-
-
 A\_c = N × A\_cell
-
-
-
 Where N is the total number of cells draining to the selected outlet.
-
-
 
 Raster datasets are checked for consistent coordinate reference systems, grid alignment, dimensions, valid-data masks and spatial extents before analysis.
 
 
+Digital Elevation Model Development
+Terrain preprocessing
 
-\## 3.8 Digital Elevation Model Development
-
-
-
-\### 3.8.1 Terrain preprocessing
-
-
-
-The Copernicus 30 m elevation dataset was acquired and reprojected using GDAL.
-
-
-
-Bilinear interpolation was applied during reprojection of the continuous elevation surface.
-
-
+The Copernicus 30 m elevation dataset was acquired and reprojected using GDAL. Bilinear interpolation was applied during reprojection of the continuous elevation surface.
 
 Preprocessing included:
 
+Coordinate reference system transformation.
 
+Raster clipping and spatial extent definition.
 
-\- Coordinate reference system transformation.
+Resolution standardization.
 
-\- Raster clipping and spatial extent definition.
+NoData identification.
 
-\- Resolution standardization.
+Raster alignment verification.
 
-\- NoData identification.
+Elevation statistics.
 
-\- Raster alignment verification.
+Computational domain expansion.
 
-\- Elevation statistics.
-
-\- Computational domain expansion.
-
-
-
-The Copernicus dataset represents a digital surface model rather than a surveyed bare-earth terrain model. Consequently, elevations may contain contributions from vegetation, buildings and infrastructure.
+The Copernicus dataset represents a digital surface model rather than a surveyed bare-earth terrain model. Consequently, elevations may contain contributions from vegetation, buildings and infrastructure. This limitation is particularly relevant to low-gradient floodplains and narrow river channels.
 
 
 
-This limitation is particularly relevant to low-gradient floodplains and narrow river channels.
-
-
-
-\### 3.8.2 Controlled terrain expansion
-
-
+Controlled terrain expansion
 
 Initial watershed stress tests revealed that the computational boundaries influenced the delineated contributing area.
 
@@ -311,8 +239,6 @@ A systematic domain expansion experiment was therefore implemented.
 
 
 | Model | Columns | Rows | Domain area (km²) |
-
-|---|---:|---:|---:|
 
 | V1 | 757 | 626 | 426.4938 |
 
@@ -326,93 +252,52 @@ A systematic domain expansion experiment was therefore implemented.
 
 
 
-The computational footprint includes all valid raster cells and should not be interpreted as terrestrial watershed area.
+The computational footprint includes all valid raster cells and should not be interpreted as terrestrial watershed area. The expansion sequence comprised:
 
-
-
-The expansion sequence comprised:
-
-
-
-\- V2: 6 km northward expansion.
-
-\- V3: 6 km expansion eastwards and westwards.
-
-\- V4: 3 km expansion in all four directions.
-
-\- V5: targeted 6 km eastern expansion.
-
-
+V2: 6 km northward expansion.
+V3: 6 km expansion eastwards and westwards.
+V4: 3 km expansion in all four directions.
+V5: targeted 6 km eastern expansion.
 
 For the controlled comparisons from V2 onwards, existing overlapping terrain elevations were preserved exactly.
-
-
-
 Elevation agreement was evaluated using root mean square error:
+RMSE = √\[Σ(z\_new − z\_old)² / N]. A zero overlap RMSE was obtained for the V2–V3, V3–V4 and V4–V5 controlled expansion experiments. This procedure isolates computational domain effects from changes in existing elevation values. Zero overlap RMSE demonstrates identical overlapping data; it does not establish absolute terrain accuracy.
 
 
 
-RMSE = √\[Σ(z\_new − z\_old)² / N]
+Surface Drainage and Flow Accumulation Modelling
+Single-flow direction algorithm
 
 
 
-A zero overlap RMSE was obtained for the V2–V3, V3–V4 and V4–V5 controlled expansion experiments.
+Surface drainage was evaluated using the single-flow direction D8 methodology implemented through GRASS GIS r.watershed. Each nonterminal raster cell is assigned one downstream flow direction among its eight neighboring cells.
 
+GRASS direction code | Direction |
 
+1 | Northeast |
 
-This procedure isolates computational domain effects from changes in existing elevation values. Zero overlap RMSE demonstrates identical overlapping data; it does not establish absolute terrain accuracy.
+2 | North |
 
+3 | Northwest |
 
+4 | West |
 
-\## 3.9 Surface Drainage and Flow Accumulation Modelling
+5 | Southwest |
 
+6 | South |
 
+7 | Southeast |
 
-\### 3.9.1 Single-flow direction algorithm
-
-
-
-Surface drainage was evaluated using the single-flow direction D8 methodology implemented through GRASS GIS `r.watershed`.
-
-
-
-Each nonterminal raster cell is assigned one downstream flow direction among its eight neighboring cells.
-
-
-
-| GRASS direction code | Direction |
-
-|---:|---|
-
-| 1 | Northeast |
-
-| 2 | North |
-
-| 3 | Northwest |
-
-| 4 | West |
-
-| 5 | Southwest |
-
-| 6 | South |
-
-| 7 | Southeast |
-
-| 8 | East |
+8 | East |
 
 
 
 Orthogonal cell-centre distances are 30 m, while diagonal distances are approximately 42.426 m.
-
-
-
 The controlled experiments utilized the following settings:
 
 
 
 | Parameter | Setting |
-
-|---|---|
 
 | Flow direction | Single-flow direction, D8 |
 
@@ -433,54 +318,28 @@ The controlled experiments utilized the following settings:
 | Basin threshold | Not applied to accumulation and direction generation |
 
 
-
-The convergence parameter was retained consistently across experiments, although it relates to multiple-flow direction modelling rather than controlling the selected D8 routing.
-
-
-
-Negative accumulation values were preserved because they provide information about potentially underestimated contributing areas associated with computational boundary effects.
+The convergence parameter was retained consistently across experiments, although it relates to multiple-flow direction modelling rather than controlling the selected D8 routing. Negative accumulation values were preserved because they provide information about potentially underestimated contributing areas associated with computational boundary effects.
 
 
 
-\### 3.9.2 Flow accumulation
-
-
+Flow accumulation
 
 For a complete, unweighted, acyclic D8 drainage network, the graph-based accumulation associated with cell i can be expressed as:
 
-
-
 F(i) = 1 + Σ F(j)
 
-
-
-Where j represents all cells draining directly into cell i.
-
-
-
-The theoretical accumulation represents the cell itself and all upstream contributing cells.
+Where j represents all cells draining directly into cell i. The theoretical accumulation represents the cell itself and all upstream contributing cells. Independent graph-based traversal was subsequently used to verify the accumulation outputs and investigate discrepancies.
 
 
 
-Independent graph-based traversal was subsequently used to verify the accumulation outputs and investigate discrepancies.
+
+Watershed Delineation and Outlet Selection
 
 
 
-\## 3.10 Watershed Delineation and Outlet Selection
-
-
-
-Initial catchment delineation was performed using GRASS GIS `r.water.outlet`.
-
-
-
-The selected pilot outlets and subsequently identified regional junction are located at the following projected coordinates:
-
-
+Initial catchment delineation was performed using GRASS GIS r.water.outlet. The selected pilot outlets and subsequently identified regional junction are located at the following projected coordinates:
 
 | Location | Easting (m) | Northing (m) |
-
-|---|---:|---:|
 
 | Debe pilot outlet | 667113.2329 | 1127608.2913 |
 
@@ -491,40 +350,27 @@ The selected pilot outlets and subsequently identified regional junction are loc
 
 
 The pilot outlets were selected through computational drainage analysis and examination of the spatial study area.
-
-
-
 Independent upstream traversal was implemented in Python using a reverse D8 graph-search algorithm.
-
-
-
 The procedure:
 
+1. Identifies the raster cell corresponding to the outlet coordinates.
+
+2. Examines neighboring cells.
+
+3. Identifies cells whose drainage direction leads to the current cell.
+
+4. Adds previously unvisited contributing cells to a processing queue.
+
+5. Repeats the procedure until no further upstream cells can be identified.
+
+6. Calculates the total contributing area.
 
 
-1\. Identifies the raster cell corresponding to the outlet coordinates.
-
-2\. Examines neighboring cells.
-
-3\. Identifies cells whose drainage direction leads to the current cell.
-
-4\. Adds previously unvisited contributing cells to a processing queue.
-
-5\. Repeats the procedure until no further upstream cells can be identified.
-
-6\. Calculates the total contributing area.
-
-
-
-Raster-derived catchments were compared against independently reconstructed catchments to verify spatial and numerical agreement.
+Raster-derived catchments were compared against independently reconstructed catchments to verify spatial and numerical agreement. The selected outlets remain candidate hydrological reference points pending independent physical verification.
 
 
 
-The selected outlets remain candidate hydrological reference points pending independent physical verification.
-
-
-
-\## 3.11 Catchment Physical Characterization
+Catchment Physical Characterization
 
 
 
