@@ -777,45 +777,37 @@ Validation establishes the degree to which model outputs represent observed phys
 
 
 
-Historical flood events will be selected using available rainfall records, river observations, satellite imagery, flood reports, high-water marks and field evidence.
-
-
-
-Calibration and validation datasets will be separated wherever practicable.
+Historical flood events will be selected using available rainfall records, river observations, satellite imagery, flood reports, high-water marks and field evidence.Calibration and validation datasets will be separated wherever practicable.
 
 
 
 Proposed hydrological evaluation metrics include:
 
+Nash–Sutcliffe efficiency.
 
+Kling–Gupta efficiency.
 
-\- Nash–Sutcliffe efficiency.
+Root mean square error.
 
-\- Kling–Gupta efficiency.
+Peak discharge error.
 
-\- Root mean square error.
+Peak timing error.
 
-\- Peak discharge error.
-
-\- Peak timing error.
-
-\- Runoff volume bias.
+Runoff volume bias.
 
 
 
 Spatial flood validation will include:
 
+Critical Success Index.
 
+Probability of detection.
 
-\- Critical Success Index.
+False alarm ratio.
 
-\- Probability of detection.
+Observed versus simulated flood extent.
 
-\- False alarm ratio.
-
-\- Observed versus simulated flood extent.
-
-\- Water-depth and water-level errors where observations exist.
+Water-depth and water-level errors where observations exist.
 
 
 
@@ -823,21 +815,14 @@ Observational uncertainty, satellite detection limitations and differences in fl
 
 
 
-\## 3.19 Flood Mitigation and Infrastructure Scenarios — Planned
+Flood Mitigation and Infrastructure Scenarios — Planned
 
 
-
-Following calibration and validation, the modelling framework will be applied to alternative engineering and land-management scenarios.
-
-
-
-Proposed scenarios include:
+Following calibration and validation, the modelling framework will be applied to alternative engineering and land-management scenarios.Proposed scenarios include:
 
 
 
 | Scenario | Investigation |
-
-|---|---|
 
 | Existing infrastructure | Baseline flood behavior |
 
@@ -861,89 +846,49 @@ Proposed scenarios include:
 
 
 
-Scenario performance will be evaluated using changes in flood depth, inundation extent, flood duration, affected infrastructure and residual flood risk.
+Scenario performance will be evaluated using changes in flood depth, inundation extent, flood duration, affected infrastructure and residual flood risk. Where suitable cost information becomes available, the analysis may support prioritization of capital improvement projects.
 
 
 
-Where suitable cost information becomes available, the analysis may support prioritization of capital improvement projects.
+Research Reproducibility and Version Control
 
-
-
-\## 3.20 Research Reproducibility and Version Control
-
-
-
-The research framework is maintained using Git and GitHub.
-
-
-
-The repository incorporates computational algorithms, research maps, documentation, numerical results and historical checkpoints.
+The research framework is maintained using Git and GitHub.The repository incorporates computational algorithms, research maps, documentation, numerical results and historical checkpoints.
 
 
 
 Reproducibility procedures include:
 
+Preservation of original terrain inputs.
 
+Versioned model domains.
 
-\- Preservation of original terrain inputs.
+Documented processing parameters.
 
-\- Versioned model domains.
+Independent numerical verification.
 
-\- Documented processing parameters.
+Automated computational tests.
 
-\- Independent numerical verification.
+Structured JSON and CSV results.
 
-\- Automated computational tests.
+File-integrity checks using SHA-256.
 
-\- Structured JSON and CSV results.
+Version-controlled scripts.
 
-\- File-integrity checks using SHA-256.
+Consistent cartographic outputs.
 
-\- Version-controlled scripts.
-
-\- Consistent cartographic outputs.
-
-\- Explicit documentation of model failures and corrective actions.
-
-
-
-Raw data redistribution remains subject to relevant licensing and access permissions.
+Explicit documentation of model failures and corrective actions.
 
 
 
-The repository is intended to support transparent scientific development and progressive verification of the modelling framework.
+Raw data redistribution remains subject to relevant licensing and access permissions. The repository is intended to support transparent scientific development and progressive verification of the modelling framework.
 
 
 
 Methodological Limitations
 
+The principal limitations identified at the current research stage are: The use of a 30 m digital surface model rather than high-resolution surveyed bare-earth terrain. Unverified physical drainage connectivity and coastal outlet locations. Incomplete representation of small drains, culverts and other hydraulic structures. Potential sensitivity to terrain conditioning and drainage initiation thresholds. Absence of independently validated regional flood extents. Outstanding rainfall, discharge and downstream water-level observations. Uncalibrated HAND screening thresholds.
 
-
-The principal limitations identified at the current research stage are:
-
-
-
-The use of a 30 m digital surface model rather than high-resolution surveyed bare-earth terrain.
-
-Unverified physical drainage connectivity and coastal outlet locations.
-
-Incomplete representation of small drains, culverts and other hydraulic structures.
-
-\- Potential sensitivity to terrain conditioning and drainage initiation thresholds.
-
-\- Absence of independently validated regional flood extents.
-
-\- Outstanding rainfall, discharge and downstream water-level observations.
-
-\- Uncalibrated HAND screening thresholds.
-
-
-
-The numerical convergence of the selected regional watershed does not independently establish its physical accuracy or suitability for operational flood forecasting.
-
-
-
-These limitations will be addressed progressively through independent data acquisition, physical validation and sensitivity analysis.
+The numerical convergence of the selected regional watershed does not independently establish its physical accuracy or suitability for operational flood forecasting.These limitations will be addressed progressively through independent data acquisition, physical validation and sensitivity analysis.
 
 
 
