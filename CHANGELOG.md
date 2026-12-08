@@ -36,3 +36,11 @@ will be documented in this file.
 - Physical outlet verification
 - Hydrological and hydraulic calibration
 - Historical flood validation
+
+## 2026-12-07 â€” Regional HAND research atlas
+
+- Numerically verified Trial 04 and Trial 05 (23.8338 km2 combined).
+- Added D8 drainage connectivity, catchment physical characterization and drainage-density sensitivity results.
+- Added HAND 100/500, negative-height uncertainty and 2 m agreement analysis.
+- Added eight native QGIS map exports, statistics and reproducible HAND/atlas scripts.
+- Preserved research limitations: physical channel alignment, regional completeness and historical flood validation remain pending.

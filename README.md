@@ -25,9 +25,9 @@ The framework currently incorporates:
 * Catchment boundary uncertainty analysis
 * Computational domain sensitivity analysis
 
-Planned capabilities include:
+* HAND terrain screening (implemented on two candidate catchments)
 
-* HAND flood susceptibility modelling
+Planned capabilities include:
 * Extreme rainfall frequency analysis
 * HEC-HMS rainfall-runoff modelling
 * HEC-RAS hydraulic modelling
@@ -62,14 +62,45 @@ the relationships between:
 | Trial 03 catchment area | 19.8081 km2 |
 | Original outlet accumulation | -21885 |
 | Expanded outlet accumulation | +24079 |
-| Predicted Trial 04 area | 21.6711 km2 |
+| Verified Trial 04 area | 21.6711 km2 |
 
-Trial 04 delineation and physical outlet validation
-remain pending.
+Trial 04 delineation is numerically verified. Physical outlet validation remains pending.
 
 ## Regional Watershed Map
 
 ![Regional Watershed Map](checkpoints/2026-12-07-expanded-d8/maps/Penal_Regional_Watershed_Map.png)
+
+## Regional catchments and HAND research atlas
+
+**Development milestone: 7 December 2026.** Two candidate catchments have been numerically verified; D8 routes converge downstream within the model. Experimental HAND terrain screening and sensitivity analysis have been completed for these catchments.
+
+| Parameter | Result |
+|---|---:|
+| Debe Trial 04 area (km2) | 21.6711 |
+| Penal Trial 05 area (km2) | 2.1627 |
+| Combined non-overlapping area (km2) | 23.8338 |
+| HAND coverage | 100% of 26482 cells |
+| Within 2 m in both HAND scenarios (km2) | 6.6186 |
+| Negative raw HAND in either scenario (km2) | 0.5247 |
+| Mean absolute HAND difference (m) | 1.7373 |
+
+![Updated regional watershed map](checkpoints/2026-12-07-hand-atlas/maps/01_Regional_Watersheds.png)
+
+![HAND sensitivity map](checkpoints/2026-12-07-hand-atlas/maps/07_HAND_Sensitivity_2m.png)
+
+### Research map suite
+- [Map 1](checkpoints/2026-12-07-hand-atlas/maps/01_Regional_Watersheds.png)
+- [Map 2](checkpoints/2026-12-07-hand-atlas/maps/02_Terrain_Elevation.png)
+- [Map 3](checkpoints/2026-12-07-hand-atlas/maps/03_Terrain_Slope.png)
+- [Map 4](checkpoints/2026-12-07-hand-atlas/maps/04_Drainage_Connectivity.png)
+- [Map 5](checkpoints/2026-12-07-hand-atlas/maps/05_HAND_100.png)
+- [Map 6](checkpoints/2026-12-07-hand-atlas/maps/06_HAND_500.png)
+- [Map 7](checkpoints/2026-12-07-hand-atlas/maps/07_HAND_Sensitivity_2m.png)
+- [Map 8](checkpoints/2026-12-07-hand-atlas/maps/08_HAND_Absolute_Difference.png)
+
+[Methods, results, limitations and reproduction instructions](checkpoints/2026-12-07-hand-atlas/README.md) | [HAND statistics](checkpoints/2026-12-07-hand-atlas/results/HAND_Sensitivity_Statistics.csv)
+
+These maps show modelled relative terrain height, not validated inundation or flood risk. Physical channel connectivity, regional boundary completeness, rainfall trends and hydraulic controls remain unverified.
 
 ## Research Methodology
 
@@ -132,9 +163,9 @@ Proposed repository structure:
 - [x] Trial 03 catchment delineation
 - [x] Expanded DEM development
 - [x] Unweighted D8 model verification
-- [ ] Trial 04 delineation
+- [x] Trial 04 delineation
 - [ ] Watershed sensitivity analysis
-- [ ] HAND modelling
+- [x] Experimental HAND modelling (two candidate catchments)
 - [ ] Rainfall frequency analysis
 - [ ] HEC-HMS integration
 - [ ] HEC-RAS integration
@@ -165,4 +196,5 @@ system.
 The selected watershed outlet, model completeness,
 historical rainfall trends and flood mechanisms
 require further validation.
+
 

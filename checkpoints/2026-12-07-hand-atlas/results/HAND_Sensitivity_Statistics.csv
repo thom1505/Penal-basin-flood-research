@@ -1,0 +1,16 @@
+Catchment,Class,Description,Cells,Area_km2,Percentage
+Debe,0,Above 2 m in both,15483,13.9347,64.300843
+Debe,1,Within 2 m in both,6805,6.1245,28.261140
+Debe,2,Within 2 m: HAND 100 only,1270,1.1430,5.274305
+Debe,3,Within 2 m: HAND 500 only,19,0.0171,0.078907
+Debe,4,Negative in either scenario,502,0.4518,2.084804
+Penal,0,Above 2 m in both,1634,1.4706,67.998335
+Penal,1,Within 2 m in both,549,0.4941,22.846442
+Penal,2,Within 2 m: HAND 100 only,129,0.1161,5.368290
+Penal,3,Within 2 m: HAND 500 only,10,0.0090,0.416146
+Penal,4,Negative in either scenario,81,0.0729,3.370787
+Combined,0,Above 2 m in both,17117,15.4053,64.636357
+Combined,1,Within 2 m in both,7354,6.6186,27.769806
+Combined,2,Within 2 m: HAND 100 only,1399,1.2591,5.282834
+Combined,3,Within 2 m: HAND 500 only,29,0.0261,0.109508
+Combined,4,Negative in either scenario,583,0.5247,2.201495

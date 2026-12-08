@@ -1,0 +1,9 @@
+map,relative_file,dpi
+1,maps/01_Regional_Watersheds.png,300
+2,maps/02_Terrain_Elevation.png,300
+3,maps/03_Terrain_Slope.png,300
+4,maps/04_Drainage_Connectivity.png,300
+5,maps/05_HAND_100.png,300
+6,maps/06_HAND_500.png,300
+7,maps/07_HAND_Sensitivity_2m.png,300
+8,maps/08_HAND_Absolute_Difference.png,300
