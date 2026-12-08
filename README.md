@@ -68,100 +68,76 @@ Trial 04 delineation is numerically verified. Physical outlet validation remains
 
 ## Research Map Gallery
 
-The Penal Basin Flood Research Framework incorporates
-an eight-map computational research atlas generated
-directly from GIS datasets using QGIS, GRASS GIS,
-GDAL and Python.
+### Latest milestone: V5 regional numerical convergence
 
-### Research Summary
+At the fixed upstream junction, Trial 09 delineates **402.4890 km2**. All 11 numerical acceptance tests passed for V4-V5; only one cell was added (0.000224% area variation, 99.999776% Jaccard agreement). The pilot catchments retained 100% spatial agreement. This is not physical validation of the entire South Oropouche watershed or its coastal outlet.
 
-| Research parameter | Result |
+| Version | Regional contributing area (km2) |
 |---|---:|
-| Expanded terrain domain | 562.7538 km2 |
-| Terrain resolution | 30 m |
-| Debe Trial 04 catchment | 21.6711 km2 |
-| Penal Trial 05 catchment | 2.1627 km2 |
-| Combined candidate catchment area | 23.8338 km2 |
-| Catchment overlap | 0% |
-| HAND computational coverage | 100% |
-| Shared downstream drainage cells | 230 |
-| Consistent low-relative-height terrain | 6.6186 km2 |
-| Flagged HAND uncertainty | 0.5247 km2 |
-| Mean absolute HAND difference | 1.7373 m |
+| V2 | 350.8704 |
+| V3 | 398.0376 |
+| V4 | 402.4881 |
+| V5 | 402.4890 |
 
-### Figure 01 - Regional Watershed Analysis
+[Regional methods, results and limitations](checkpoints/2026-12-07-v5-convergence/README.md) | [V4-V5 numerical results](checkpoints/2026-12-07-v5-convergence/results/V4_V5_Comparison.json) | [Pilot HAND results](checkpoints/2026-12-07-v5-convergence/PILOT_HAND_RESULTS.md)
 
-Regional D8 sub-basins, drainage networks, roads, settlements and verified candidate catchment boundaries.
+### Figure 09 - Trial 09 regional watershed partition
 
-![Regional Watershed Analysis](checkpoints/2026-12-07-hand-atlas/maps/01_Regional_Watersheds.png)
+![Trial 09 regional watershed partition](checkpoints/2026-12-07-v5-convergence/maps/09_Trial09_Regional_Partition.png)
 
 
-### Figure 02 - Regional Terrain Elevation
+### Figure 10 - V2-V5 cumulative convergence
 
-Expanded 30 m Copernicus surface elevation model used to investigate regional topographic controls.
-
-![Regional Terrain Elevation](checkpoints/2026-12-07-hand-atlas/maps/02_Terrain_Elevation.png)
+![V2-V5 cumulative convergence](checkpoints/2026-12-07-v5-convergence/maps/10_V2_V5_Domain_Convergence.png)
 
 
-### Figure 03 - Catchment Terrain Slope
+### Figure 11 - Downstream route elevation audit
 
-Terrain gradient distribution and identification of low-gradient areas within the candidate catchments.
-
-![Catchment Terrain Slope](checkpoints/2026-12-07-hand-atlas/maps/03_Terrain_Slope.png)
+![Downstream route elevation audit](checkpoints/2026-12-07-v5-convergence/maps/11_Coastal_Route_Elevation_Audit.png)
 
 
-### Figure 04 - Hydrological Drainage Connectivity
+### Figure 01 - Pilot regional watershed analysis
 
-Candidate outlets, longest upstream flow paths and modelled shared downstream drainage routes.
+Historical pilot atlas (figures 01-08), based on earlier domains; not the final regional delineation.
 
-![Hydrological Drainage Connectivity](checkpoints/2026-12-07-hand-atlas/maps/04_Drainage_Connectivity.png)
-
-
-### Figure 05 - HAND 100 Terrain Screening
-
-Relative terrain elevation using a stream initiation threshold of 100 cells or 0.09 km2.
-
-![HAND 100 Terrain Screening](checkpoints/2026-12-07-hand-atlas/maps/05_HAND_100.png)
+![Pilot regional watershed analysis](checkpoints/2026-12-07-v5-convergence/maps/01_Regional_Watersheds.png)
 
 
-### Figure 06 - HAND 500 Terrain Screening
+### Figure 02 - Regional terrain elevation
 
-Relative terrain elevation using a stream initiation threshold of 500 cells or 0.45 km2.
-
-![HAND 500 Terrain Screening](checkpoints/2026-12-07-hand-atlas/maps/06_HAND_500.png)
+![Regional terrain elevation](checkpoints/2026-12-07-v5-convergence/maps/02_Terrain_Elevation.png)
 
 
-### Figure 07 - HAND Sensitivity and Uncertainty
+### Figure 03 - Terrain slope
 
-Identification of 6.6186 km2 of consistent low-relative-height terrain and 0.5247 km2 of flagged elevation uncertainty.
-
-![HAND Sensitivity and Uncertainty](checkpoints/2026-12-07-hand-atlas/maps/07_HAND_Sensitivity_2m.png)
+![Terrain slope](checkpoints/2026-12-07-v5-convergence/maps/03_Terrain_Slope.png)
 
 
-### Figure 08 - HAND Model Sensitivity Magnitude
+### Figure 04 - Pilot drainage connectivity
 
-Spatial distribution of absolute differences between the HAND 100 and HAND 500 scenarios.
-
-![HAND Model Sensitivity Magnitude](checkpoints/2026-12-07-hand-atlas/maps/08_HAND_Absolute_Difference.png)
+![Pilot drainage connectivity](checkpoints/2026-12-07-v5-convergence/maps/04_Drainage_Connectivity.png)
 
 
-### Scientific limitations
+### Figure 05 - HAND 100 screening
 
-The catchments have been numerically verified but
-require independent physical validation.
+![HAND 100 screening](checkpoints/2026-12-07-v5-convergence/maps/05_HAND_100.png)
 
-The HAND maps represent experimental relative terrain
-height screening, not validated flood depths, flood
-probabilities or inundation extents.
 
-The regional watershed backdrop uses the original
-D8 domain. Candidate catchment boundaries use the
-expanded V2 model.
+### Figure 06 - HAND 500 screening
 
-Further research will incorporate historical rainfall,
-observed flood extents, drainage infrastructure,
-HEC-HMS and HEC-RAS.
+![HAND 500 screening](checkpoints/2026-12-07-v5-convergence/maps/06_HAND_500.png)
 
+
+### Figure 07 - HAND sensitivity
+
+![HAND sensitivity](checkpoints/2026-12-07-v5-convergence/maps/07_HAND_Sensitivity_2m.png)
+
+
+### Figure 08 - HAND absolute difference
+
+![HAND absolute difference](checkpoints/2026-12-07-v5-convergence/maps/08_HAND_Absolute_Difference.png)
+
+The downstream route still ends at a computational grid exit. Independent coastline, mapped channels, outlet and flood validation remain outstanding. HAND maps are terrain screening, not flood depths or probabilities.
 
 ## Research Methodology
 
@@ -225,7 +201,7 @@ Proposed repository structure:
 - [x] Expanded DEM development
 - [x] Unweighted D8 model verification
 - [x] Trial 04 delineation
-- [ ] Watershed sensitivity analysis
+- [x] Fixed-junction computational domain sensitivity (V2-V5; physical validation pending)
 - [x] Experimental HAND modelling (two candidate catchments)
 - [ ] Rainfall frequency analysis
 - [ ] HEC-HMS integration
@@ -257,6 +233,7 @@ system.
 The selected watershed outlet, model completeness,
 historical rainfall trends and flood mechanisms
 require further validation.
+
 
 
 

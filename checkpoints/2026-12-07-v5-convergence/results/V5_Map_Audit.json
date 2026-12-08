@@ -1,0 +1,14 @@
+{
+  "source_v5_run": "20261207_223242_732889",
+  "numerical_criteria_passed": true,
+  "cumulative_class_cells": [
+    389856,
+    52408,
+    4945,
+    1
+  ],
+  "route_cells": 460,
+  "route_nonpositive_cells": 281,
+  "route_length_km": 18.417476169826127,
+  "physical_outlet_validated": false
+}

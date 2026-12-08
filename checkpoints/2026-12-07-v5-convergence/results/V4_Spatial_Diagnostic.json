@@ -1,0 +1,59 @@
+{
+  "all_added_terrain": {
+    "cells": 4945,
+    "area_km2": 4.4505,
+    "minimum_elevation_m": 37.45124435424805,
+    "maximum_elevation_m": 91.80680847167969,
+    "mean_elevation_m": 60.850189208984375,
+    "cells_at_or_below_zero": 0,
+    "cells_below_2m": 0
+  },
+  "added_inside_V3": {
+    "cells": 605,
+    "area_km2": 0.5445,
+    "minimum_elevation_m": 37.699317932128906,
+    "maximum_elevation_m": 73.99488067626953,
+    "mean_elevation_m": 56.6028938293457,
+    "cells_at_or_below_zero": 0,
+    "cells_below_2m": 0
+  },
+  "added_outside_V3": {
+    "cells": 4340,
+    "area_km2": 3.9059999999999997,
+    "minimum_elevation_m": 37.45124435424805,
+    "maximum_elevation_m": 91.80680847167969,
+    "mean_elevation_m": 61.44226837158203,
+    "cells_at_or_below_zero": 0,
+    "cells_below_2m": 0
+  },
+  "retained_direction_changes": {
+    "cells": 0,
+    "area_km2": 0.0
+  },
+  "added_inside_direction_changes": {
+    "cells": 49,
+    "area_km2": 0.0441,
+    "minimum_elevation_m": 37.699317932128906,
+    "maximum_elevation_m": 58.80025863647461,
+    "mean_elevation_m": 47.35356903076172,
+    "cells_at_or_below_zero": 0,
+    "cells_below_2m": 0
+  },
+  "boundary_clearance_m": {
+    "north": 5340,
+    "south": 4290,
+    "west": 5790,
+    "east": 60
+  },
+  "downstream_route": {
+    "cells": 460,
+    "length_km": 18.417476169826088,
+    "terminal_coordinates": [
+      653553.2329324678,
+      1139848.2912847572
+    ],
+    "termination": "Terminal code -4",
+    "cells_at_or_below_zero": 281,
+    "terminal_elevation_m": 0.0
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "area_per_cell_km2": 0.0009,
+  "grid_shape": [
+    826,
+    757
+  ],
+  "tests": {
+    "Debe basin matches saved raster": true,
+    "Debe cell count and signed accumulation": true,
+    "Debe no downstream cycle": true,
+    "Penal basin matches saved raster": true,
+    "Penal cell count and signed accumulation": true,
+    "Penal no downstream cycle": true,
+    "Pilot catchments do not overlap": true,
+    "Previously reported junction reproduced": true,
+    "Shared path count reproduced": true,
+    "Both pilots fully contained at junction": true,
+    "Regional count equals accumulation magnitude": false,
+    "Regional accumulation unflagged": false,
+    "No outer edge intersections": false,
+    "No adjacency to internal invalid terrain": true,
+    "HAND 100 raw mask and values reproduced": true,
+    "HAND 500 raw mask and values reproduced": true
+  },
+  "pilots": {
+    "Debe": {
+      "cells": 24079,
+      "outlet_xy": [
+        667113.2329,
+        1127608.2913
+      ],
+      "end": "terminal code -4",
+      "path_cells": 332
+    },
+    "Penal": {
+      "cells": 2403,
+      "outlet_xy": [
+        669363.2329,
+        1124728.2913
+      ],
+      "end": "terminal code -4",
+      "path_cells": 533
+    }
+  },
+  "scenarios": [
+    {
+      "name": "junction",
+      "xy": [
+        665043.2329,
+        1128448.2913
+      ],
+      "cells": 389856,
+      "area_km2": 350.8704,
+      "signed_accumulation": -389728.0,
+      "pilot_cells_excluded": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 37,
+        "east": 83
+      }
+    },
+    {
+      "name": "downstream_1",
+      "xy": [
+        665013.2329,
+        1128478.2913
+      ],
+      "cells": 389866,
+      "area_km2": 350.8794,
+      "signed_accumulation": -389738.0,
+      "pilot_cells_excluded": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 37,
+        "east": 83
+      }
+    },
+    {
+      "name": "downstream_5",
+      "xy": [
+        664983.2329,
+        1128598.2913
+      ],
+      "cells": 389888,
+      "area_km2": 350.8992,
+      "signed_accumulation": -389760.0,
+      "pilot_cells_excluded": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 37,
+        "east": 83
+      }
+    },
+    {
+      "name": "Debe_upstream_1",
+      "xy": [
+        665073.2329,
+        1128448.2913
+      ],
+      "cells": 40358,
+      "area_km2": 36.3222,
+      "signed_accumulation": 40358.0,
+      "pilot_cells_excluded": 2403,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      }
+    },
+    {
+      "name": "Penal_upstream_1",
+      "xy": [
+        665043.2329,
+        1128418.2913
+      ],
+      "cells": 349496,
+      "area_km2": 314.5464,
+      "signed_accumulation": -349368.0,
+      "pilot_cells_excluded": 24079,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 37,
+        "east": 83
+      }
+    }
+  ],
+  "junction_xy": [
+    665043.2329,
+    1128448.2913
+  ],
+  "shared_cells": 230,
+  "regional": {
+    "cells": 389856,
+    "area_km2": 350.8704,
+    "signed_accumulation": -389728.0,
+    "negative_accumulation_cells": 2693,
+    "edge_cells": {
+      "north": 0,
+      "south": 0,
+      "west": 37,
+      "east": 83
+    },
+    "internal_invalid_adjacent_cells": 0,
+    "pilot_cells_inside": 26482,
+    "pilot_cells_outside": 0,
+    "other_contributing_cells": 363374,
+    "other_contributing_area_km2": 327.0366
+  },
+  "hand": {
+    "100": {
+      "comparison_cells": 26482,
+      "mismatch_cells_1e-5m": 0,
+      "max_abs_difference_m": 9.5367431640625e-07,
+      "negative_raw_cells": 487,
+      "negative_below_minus_1m": 11
+    },
+    "500": {
+      "comparison_cells": 26482,
+      "mismatch_cells_1e-5m": 0,
+      "max_abs_difference_m": 1.9073486328125e-06,
+      "negative_raw_cells": 469,
+      "negative_below_minus_1m": 27
+    }
+  },
+  "regional_ready_for_calibration": false,
+  "reason": "Physical channel/outlet and observed flood validation remain outstanding; boundary flags must be resolved."
+}

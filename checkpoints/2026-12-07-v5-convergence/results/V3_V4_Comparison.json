@@ -1,0 +1,144 @@
+{
+  "3": {
+    "Regional": {
+      "cells": 442264,
+      "area_km2": 398.0376,
+      "signed_accumulation": 442264.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      }
+    },
+    "Debe": {
+      "cells": 24079,
+      "area_km2": 21.6711,
+      "signed_accumulation": 24079.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      }
+    },
+    "Penal": {
+      "cells": 2403,
+      "area_km2": 2.1627,
+      "signed_accumulation": 2403.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      }
+    },
+    "connectivity": {
+      "pilot_overlap_cells": 0,
+      "pilot_cells_outside_regional": 0,
+      "shared_downstream_cells": 360,
+      "original_junction_retained": true,
+      "Debe_termination": "Terminal code -4",
+      "Penal_termination": "Terminal code -4"
+    }
+  },
+  "4": {
+    "Regional": {
+      "cells": 447209,
+      "area_km2": 402.4881,
+      "signed_accumulation": 447209.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      }
+    },
+    "Debe": {
+      "cells": 24079,
+      "area_km2": 21.6711,
+      "signed_accumulation": 24079.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      }
+    },
+    "Penal": {
+      "cells": 2403,
+      "area_km2": 2.1627,
+      "signed_accumulation": 2403.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      }
+    },
+    "connectivity": {
+      "pilot_overlap_cells": 0,
+      "pilot_cells_outside_regional": 0,
+      "shared_downstream_cells": 460,
+      "original_junction_retained": true,
+      "Debe_termination": "Terminal code -4",
+      "Penal_termination": "Terminal code -4"
+    }
+  },
+  "comparison": {
+    "Regional": {
+      "V3_area_km2": 398.0376,
+      "V4_area_km2": 402.4881,
+      "area_change_percent": 1.11811,
+      "Jaccard_percent": 98.894253,
+      "added_cells": 4945,
+      "removed_cells": 0,
+      "area_tolerance_pass": false,
+      "geometry_tolerance_pass": false
+    },
+    "Debe": {
+      "V3_area_km2": 21.6711,
+      "V4_area_km2": 21.6711,
+      "area_change_percent": 0.0,
+      "Jaccard_percent": 100.0,
+      "added_cells": 0,
+      "removed_cells": 0,
+      "area_tolerance_pass": true,
+      "geometry_tolerance_pass": true
+    },
+    "Penal": {
+      "V3_area_km2": 2.1627,
+      "V4_area_km2": 2.1627,
+      "area_change_percent": 0.0,
+      "Jaccard_percent": 100.0,
+      "added_cells": 0,
+      "removed_cells": 0,
+      "area_tolerance_pass": true,
+      "geometry_tolerance_pass": true
+    }
+  },
+  "acceptance": {
+    "positive_accumulation": true,
+    "exact_accumulation_agreement": true,
+    "no_negative_accumulation": true,
+    "no_boundary_intersections": true,
+    "area_convergence": false,
+    "geometry_convergence": false,
+    "pilot_containment": true,
+    "pilot_nonoverlap": true,
+    "junction_retained": true,
+    "no_detected_downstream_cycle": true
+  }
+}

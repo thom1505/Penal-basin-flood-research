@@ -1,0 +1,273 @@
+{
+  "scope": "Fixed upstream junction; unmasked surface terrain, numerical diagnostic only.",
+  "V5_domain_cells": 1597482,
+  "V5_domain_area_km2": 1437.7338,
+  "overlap_RMSE_m": 0.0,
+  "V4": {
+    "Regional": {
+      "cells": 447209,
+      "area_km2": 402.4881,
+      "signed_accumulation": 447209.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      },
+      "edge_clearance_cell_steps_m": {
+        "north": 5340,
+        "south": 4290,
+        "west": 5790,
+        "east": 60
+      },
+      "downstream_route": {
+        "cells": 460,
+        "length_km": 18.417476169826127,
+        "terminal_coordinates": [
+          653553.2329324678,
+          1139848.2912847572
+        ],
+        "termination": "Terminal code -4",
+        "cells_at_or_below_zero": 281,
+        "terminal_elevation_m": 0.0,
+        "interpretation": "Low or zero surface elevation is not an ocean classification; terminal grid exit is not a verified river mouth."
+      }
+    },
+    "Debe": {
+      "cells": 24079,
+      "area_km2": 21.6711,
+      "signed_accumulation": 24079.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      },
+      "edge_clearance_cell_steps_m": {
+        "north": 8340,
+        "south": 16260,
+        "west": 13440,
+        "east": 21270
+      },
+      "downstream_route": {
+        "cells": 562,
+        "length_km": 22.11122292025696,
+        "terminal_coordinates": [
+          653553.2329324678,
+          1139848.2912847572
+        ],
+        "termination": "Terminal code -4",
+        "cells_at_or_below_zero": 281,
+        "terminal_elevation_m": 0.0,
+        "interpretation": "Low or zero surface elevation is not an ocean classification; terminal grid exit is not a verified river mouth."
+      }
+    },
+    "Penal": {
+      "cells": 2403,
+      "area_km2": 2.1627,
+      "signed_accumulation": 2403.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      },
+      "edge_clearance_cell_steps_m": {
+        "north": 16410,
+        "south": 11760,
+        "west": 15090,
+        "east": 23820
+      },
+      "downstream_route": {
+        "cells": 763,
+        "length_km": 29.20989391117955,
+        "terminal_coordinates": [
+          653553.2329324678,
+          1139848.2912847572
+        ],
+        "termination": "Terminal code -4",
+        "cells_at_or_below_zero": 281,
+        "terminal_elevation_m": 0.0,
+        "interpretation": "Low or zero surface elevation is not an ocean classification; terminal grid exit is not a verified river mouth."
+      }
+    },
+    "connectivity": {
+      "pilot_overlap_cells": 0,
+      "pilot_cells_outside_regional": 0,
+      "shared_downstream_cells": 460,
+      "first_shared_junction": [
+        665043.2329324678,
+        1128448.2912847572
+      ],
+      "original_junction_retained": true
+    }
+  },
+  "V5": {
+    "Regional": {
+      "cells": 447210,
+      "area_km2": 402.489,
+      "signed_accumulation": 447210.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      },
+      "edge_clearance_cell_steps_m": {
+        "north": 5340,
+        "south": 4290,
+        "west": 5790,
+        "east": 6060
+      },
+      "downstream_route": {
+        "cells": 460,
+        "length_km": 18.417476169826127,
+        "terminal_coordinates": [
+          653553.2329324678,
+          1139848.2912847572
+        ],
+        "termination": "Terminal code -4",
+        "cells_at_or_below_zero": 281,
+        "terminal_elevation_m": 0.0,
+        "interpretation": "Low or zero surface elevation is not an ocean classification; terminal grid exit is not a verified river mouth."
+      }
+    },
+    "Debe": {
+      "cells": 24079,
+      "area_km2": 21.6711,
+      "signed_accumulation": 24079.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      },
+      "edge_clearance_cell_steps_m": {
+        "north": 8340,
+        "south": 16260,
+        "west": 13440,
+        "east": 27270
+      },
+      "downstream_route": {
+        "cells": 562,
+        "length_km": 22.11122292025696,
+        "terminal_coordinates": [
+          653553.2329324678,
+          1139848.2912847572
+        ],
+        "termination": "Terminal code -4",
+        "cells_at_or_below_zero": 281,
+        "terminal_elevation_m": 0.0,
+        "interpretation": "Low or zero surface elevation is not an ocean classification; terminal grid exit is not a verified river mouth."
+      }
+    },
+    "Penal": {
+      "cells": 2403,
+      "area_km2": 2.1627,
+      "signed_accumulation": 2403.0,
+      "count_discrepancy": 0.0,
+      "negative_cells": 0,
+      "edge_cells": {
+        "north": 0,
+        "south": 0,
+        "west": 0,
+        "east": 0
+      },
+      "edge_clearance_cell_steps_m": {
+        "north": 16410,
+        "south": 11760,
+        "west": 15090,
+        "east": 29820
+      },
+      "downstream_route": {
+        "cells": 763,
+        "length_km": 29.20989391117955,
+        "terminal_coordinates": [
+          653553.2329324678,
+          1139848.2912847572
+        ],
+        "termination": "Terminal code -4",
+        "cells_at_or_below_zero": 281,
+        "terminal_elevation_m": 0.0,
+        "interpretation": "Low or zero surface elevation is not an ocean classification; terminal grid exit is not a verified river mouth."
+      }
+    },
+    "connectivity": {
+      "pilot_overlap_cells": 0,
+      "pilot_cells_outside_regional": 0,
+      "shared_downstream_cells": 460,
+      "first_shared_junction": [
+        665043.2329324678,
+        1128448.2912847572
+      ],
+      "original_junction_retained": true
+    }
+  },
+  "comparison": {
+    "Regional": {
+      "V4_cells": 447209,
+      "V5_cells": 447210,
+      "V4_area_km2": 402.4881,
+      "V5_area_km2": 402.489,
+      "area_change_percent": 0.00022360909552356954,
+      "Jaccard_percent": 99.99977639140448,
+      "added_cells": 1,
+      "removed_cells": 0
+    },
+    "Debe": {
+      "V4_cells": 24079,
+      "V5_cells": 24079,
+      "V4_area_km2": 21.6711,
+      "V5_area_km2": 21.6711,
+      "area_change_percent": 0.0,
+      "Jaccard_percent": 100.0,
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "Penal": {
+      "V4_cells": 2403,
+      "V5_cells": 2403,
+      "V4_area_km2": 2.1627,
+      "V5_area_km2": 2.1627,
+      "area_change_percent": 0.0,
+      "Jaccard_percent": 100.0,
+      "added_cells": 0,
+      "removed_cells": 0
+    }
+  },
+  "spatial_diagnostic": {
+    "added_inside_V4_cells": 1,
+    "added_outside_V4_cells": 0,
+    "retained_direction_changes": 0
+  },
+  "downstream_comparison": {
+    "shared_route_cells": 460,
+    "V4_route_cells": 460,
+    "V5_route_cells": 460,
+    "physical_outlet_validated": false
+  },
+  "acceptance": {
+    "positive_accumulation": true,
+    "exact_accumulation_agreement": true,
+    "no_negative_accumulation": true,
+    "no_boundary_intersections": true,
+    "area_convergence": true,
+    "geometry_convergence": true,
+    "pilot_containment": true,
+    "pilot_nonoverlap": true,
+    "junction_retained": true,
+    "no_detected_downstream_cycles": true,
+    "pilot_geometry_stable": true
+  },
+  "numerical_criteria_passed": true
+}

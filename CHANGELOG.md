@@ -44,3 +44,10 @@ will be documented in this file.
 - Added HAND 100/500, negative-height uncertainty and 2 m agreement analysis.
 - Added eight native QGIS map exports, statistics and reproducible HAND/atlas scripts.
 - Preserved research limitations: physical channel alignment, regional completeness and historical flood validation remain pending.
+
+## 2026-12-07 - V5 fixed-junction convergence
+
+- Preserved original pilot catchments and HAND numerical reproducibility results.
+- Documented regional growth from 350.8704 to 402.4890 km2 and the 11/11 V4-V5 numerical acceptance results.
+- Added 11-map gallery, source scripts, available diagnostic results and SHA-256 input manifests.
+- Coastal outlet, independent physical watershed and flood validation remain outstanding.
