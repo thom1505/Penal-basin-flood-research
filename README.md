@@ -66,6 +66,30 @@ the relationships between:
 
 Trial 04 delineation is numerically verified. Physical outlet validation remains pending.
 
+## Detailed Research Methodology
+
+The research adopts an integrated computational framework
+combining geospatial analysis, watershed delineation,
+numerical stress testing, HAND terrain screening,
+rainfall-runoff modelling and hydraulic simulation.
+
+[Read the complete research methodology](documentation/METHODOLOGY.md)
+
+The methodology documents:
+
+- Research design and hypotheses
+- Terrain preprocessing and DEM development
+- D8 drainage modelling
+- Catchment physical characterization
+- Computational domain convergence
+- Numerical verification and stress testing
+- HAND modelling and sensitivity analysis
+- Planned physical drainage validation
+- Planned HEC-HMS and HEC-RAS implementation
+- Calibration and independent flood validation
+- Infrastructure and flood mitigation scenarios
+- Research reproducibility and limitations
+
 ## Research Map Gallery
 
 ### Figure 00 - Study area location: Penal and Debe
@@ -244,6 +268,7 @@ system.
 The selected watershed outlet, model completeness,
 historical rainfall trends and flood mechanisms
 require further validation.
+
 
 
 
