@@ -12,96 +12,76 @@ An Integrated Computational Framework for Investigating Flooding in the Penal–
 
 
 
-**Introduction**
-
-
+##Introduction
 
 This research adopts an integrated geospatial, hydrological and hydraulic modelling methodology to investigate the mechanisms contributing to persistent flooding in Penal and the wider South Oropouche region of southern Trinidad.
 
 The research is motivated by the need to understand the interactions between rainfall variability, catchment characteristics, surface runoff, drainage connectivity, land-use changes, infrastructure limitations and downstream hydraulic conditions.
 
 
-
 Rather than attributing flooding solely to rainfall magnitude, the study considers flooding as the outcome of multiple interacting processes occurring across a connected watershed system. The methodology integrates digital elevation modelling, geographic information systems, computational watershed delineation, drainage-network analysis, Height Above the Nearest Drainage (HAND) modelling, rainfall frequency analysis, rainfall-runoff simulation and hydraulic flood modelling.
-
 
 
 A central feature of the research is the implementation of a computational verification and stress-testing framework. This framework evaluates the sensitivity of watershed delineation to model boundaries, terrain representation, drainage assumptions and parameter selection before proceeding to more complex hydrological and hydraulic simulations.
 
 
 
-\##  **Research Design**
-
-
+##Research Design
 
 The study adopts a quantitative, computational and spatially distributed research design. The research is organized into the following interconnected phases:
 
 
 
-1\. Geospatial data acquisition and preprocessing.
+1. Geospatial data acquisition and preprocessing.
 
-2\. Digital elevation model development.
+2. Digital elevation model development.
 
-3\. Surface drainage and flow accumulation modelling.
+3. Surface drainage and flow accumulation modelling.
 
-4\. Pilot catchment delineation.
+4. Pilot catchment delineation.
 
-5\. Catchment physical characterization.
+5. Catchment physical characterization.
 
-6\. Computational stress testing and domain convergence.
+6. Computational stress testing and domain convergence.
 
-7\. Terrain-based flood susceptibility screening using HAND.
+7. Terrain-based flood susceptibility screening using HAND.
 
-8\. Physical drainage and coastal boundary validation.
+8. Physical drainage and coastal boundary validation.
 
-9\. Historical rainfall and extreme-event analysis.
+9. Historical rainfall and extreme-event analysis.
 
-10\. Rainfall-runoff modelling using HEC-HMS.
+10. Rainfall-runoff modelling using HEC-HMS.
 
-11\. Hydraulic flood modelling using HEC-RAS.
+11. Hydraulic flood modelling using HEC-RAS.
 
-12\. Historical flood validation.
+12. Historical flood validation.
 
-13\. Infrastructure and flood mitigation scenario analysis.
-
-
-
-The methodology is iterative. Findings from later stages may require revisions to earlier assumptions, computational boundaries, terrain conditioning or model parameterization.
+13. Infrastructure and flood mitigation scenario analysis.
 
 
 
-\## **Research Hypotheses**
 
+##Research Hypotheses
 
 
 The research will investigate the following hypotheses:
 
+H1  Changes in extreme rainfall characteristics contribute to persistent flooding, independently of annual rainfall totals. 
 
+H2  Low-gradient terrain and regional drainage connectivity influence flood accumulation and duration. 
 
-| Hypothesis | Proposed investigation |
+H3  Drainage infrastructure limitations contribute to localized flooding and upstream hydraulic restrictions. 
 
-|---|---|
+H4  Downstream water levels, tidal conditions and backwater effects influence flood severity. |
 
-| H1 | Changes in extreme rainfall characteristics contribute to persistent flooding, independently of annual rainfall totals. |
+H5  Land-use changes and increasing imperviousness influence surface runoff generation. |
 
-| H2 | Low-gradient terrain and regional drainage connectivity influence flood accumulation and duration. |
-
-| H3 | Drainage infrastructure limitations contribute to localized flooding and upstream hydraulic restrictions. |
-
-| H4 | Downstream water levels, tidal conditions and backwater effects influence flood severity. |
-
-| H5 | Land-use changes and increasing imperviousness influence surface runoff generation. |
-
-| H6 | Watershed delineation and terrain-based screening are sensitive to computational domain boundaries and drainage-network assumptions. |
+H6  Watershed delineation and terrain-based screening are sensitive to computational domain boundaries and drainage-network assumptions. |
 
 
 
 
-
-
-
-\## **Description of the Study Area**
-
+##Description of the Study Area
 
 
 The study focuses on Penal, Debe and surrounding communities within the wider South Oropouche region of Trinidad.
