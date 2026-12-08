@@ -51,3 +51,9 @@ will be documented in this file.
 - Documented regional growth from 350.8704 to 402.4890 km2 and the 11/11 V4-V5 numerical acceptance results.
 - Added 11-map gallery, source scripts, available diagnostic results and SHA-256 input manifests.
 - Coastal outlet, independent physical watershed and flood validation remain outstanding.
+
+## 2026-12-07 - Study area location map
+
+- Added Figure 00 ahead of the existing research atlas: Trial 09 and pilot catchments, topography, mapped roads, settlements, waterways and pilot locator inset.
+- Preserved all existing figures and recorded map provenance and context-coverage limitations.
+- Physical watershed, coastline and outlet validation remain outstanding.

@@ -68,6 +68,17 @@ Trial 04 delineation is numerically verified. Physical outlet validation remains
 
 ## Research Map Gallery
 
+### Figure 00 - Study area location: Penal and Debe
+
+The location map places the V5 fixed-junction contributing area (Trial 09, **402.4890 km2**) in southern Trinidad, with the Debe and Penal pilot catchments, mapped roads, settlements and rivers, and Copernicus 30 m surface elevation. The inset locates the pilot areas at a larger scale.
+
+![Penal-Debe study area location](checkpoints/2026-12-07-location-map/maps/00_Penal_Debe_Location_Map.png)
+
+[Map generation script](checkpoints/2026-12-07-location-map/scripts/Penal_Location_Map.py) | [Map audit](checkpoints/2026-12-07-location-map/results/location_map_audit.json)
+
+Context: [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Existing context layers may have limited coverage beyond the original study extent. Numerical catchment boundaries and surface elevations do not establish the physical watershed outlet or flood extent.
+
+
 ### Latest milestone: V5 regional numerical convergence
 
 At the fixed upstream junction, Trial 09 delineates **402.4890 km2**. All 11 numerical acceptance tests passed for V4-V5; only one cell was added (0.000224% area variation, 99.999776% Jaccard agreement). The pilot catchments retained 100% spatial agreement. This is not physical validation of the entire South Oropouche watershed or its coastal outlet.
@@ -233,6 +244,7 @@ system.
 The selected watershed outlet, model completeness,
 historical rainfall trends and flood mechanisms
 require further validation.
+
 
 
 

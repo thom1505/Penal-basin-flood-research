@@ -1,0 +1,44 @@
+{
+  "map": "00_Penal_Debe_Location_Map.png",
+  "dpi": 300,
+  "source_v5_run": "20261207_223242_732889",
+  "regional_cells": 447210,
+  "regional_area_km2": 402.489,
+  "debe_area_km2": 21.6711,
+  "penal_area_km2": 2.1627,
+  "context": {
+    "roads": {
+      "selected_layer": "Penal_Road_Network",
+      "feature_count": 3319,
+      "extent_utm20n": [
+        662538.2329,
+        1113853.2913,
+        685248.2329,
+        1132633.2913
+      ]
+    },
+    "waterways": {
+      "selected_layer": "Penal_Waterway_Network",
+      "feature_count": 90,
+      "extent_utm20n": [
+        662538.2329,
+        1113853.2913,
+        681742.4870945248,
+        1132197.259075979
+      ]
+    },
+    "settlements": {
+      "selected_layer": "Penal_Towns_Villages",
+      "feature_count": 630,
+      "extent_utm20n": [
+        -1562094.147848288,
+        1119459.247185665,
+        749683.7488669722,
+        2695938.54200447
+      ]
+    }
+  },
+  "context_completeness_verified": false,
+  "physical_outlet_validated": false,
+  "inset": "Penal\u2013Debe detail, not a national coastline locator"
+}
