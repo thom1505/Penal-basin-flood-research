@@ -1,4 +1,4 @@
-﻿# Penal Basin Flood Research Framework
+# Penal Basin Flood Research Framework
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![QGIS](https://img.shields.io/badge/QGIS-3.44-green)
@@ -268,10 +268,151 @@ The selected watershed outlet, model completeness,
 historical rainfall trends and flood mechanisms
 require further validation.
 
+<!-- RESEARCH_UPDATE_20261208_START -->
 
+## Latest Research Findings - 8 December 2026
 
+### Computational Watershed Convergence
 
+The V5 regional contributing area converged to
+402.4890 km2 at the fixed upstream junction.
 
+| Model | Regional area (km2) |
+|---|---:|
+| V2 | 350.8704 |
+| V3 | 398.0376 |
+| V4 | 402.4881 |
+| V5 | 402.4890 |
 
+The V4-V5 comparison passed all 11 numerical tests,
+with 99.999776% spatial agreement.
 
+### Historical Drainage Evidence
 
+Historical research by Sangster et al. (2020)
+was incorporated into the investigation.
+
+- 15 historical drainage maintenance locations.
+- 11 candidate locations matched by name.
+- Four locations remain unmatched.
+- Matching success: 73.33%.
+
+These matches require manual confirmation and do
+not constitute physical flood validation.
+
+### V6-A Coastal Boundary Sensitivity
+
+The Copernicus Water Body Mask was introduced
+to investigate artificial offshore drainage
+continuation.
+
+| Parameter | V5 | V6-A |
+|---|---:|---:|
+| Downstream route cells | 460 | 190 |
+| Route length (km) | 18.4175 | 6.9623 |
+| Ocean route vertices | 270 | 0 |
+| Terminal direction | -4 | -2 |
+
+The ocean-mask experiment reduced the downstream
+route length by approximately 62.2%.
+
+The pre-ocean drainage route was preserved.
+The corrected endpoint remains a candidate
+coastal outlet, not a physically verified mouth.
+
+### SWOT Satellite Observation Research
+
+NASA SWOT satellite data were incorporated to
+investigate potential water surface elevation
+constraints for future hydraulic modelling.
+
+| SWOT product | Catalogue granules |
+|---|---:|
+| Pixel Cloud | 373 |
+| 100 m Raster | 234 |
+| River Single Pass | 1440 |
+| Sea Surface Height | 114 |
+
+Catalogue counts do not represent confirmed
+local measurements or unique flood events.
+
+### Comparative Satellite Quality Assessment
+
+| Region | August 086F | September 068F | September 069F |
+|---|---:|---:|---:|
+| Domain nominal WSE | 0 | 12533 | 16335 |
+| Non-ocean nominal WSE | 0 | 84 | 482 |
+| Regional watershed | 0 | 0 | 116 |
+| Debe | 0 | 0 | 3 |
+| Penal | 0 | 0 | 0 |
+| Drainage corridor | 0 | 0 | 29 |
+
+August acquisition: 5 August 2023, pass 423.
+
+September acquisitions: 9 September 2023, pass 242.
+
+Granules are evaluated separately to avoid
+double-counting overlapping observations.
+
+### Satellite Footprint Screening
+
+| Indicator | Result |
+|---|---:|
+| Nominal corridor observations | 29 |
+| Footprints overlapping ocean | 2 |
+| Footprints overlapping river cells | 15 |
+| Strict exploratory candidates | 11 |
+| Strict screening retention | 37.93% |
+| Joint nominal WSE and water-area quality | 0 |
+| Median corridor WSE uncertainty | 0.114 m |
+
+The 11 retained observations are exploratory
+candidates, not validated hydraulic measurements.
+
+### Figure 15 - SWOT Observation Distribution
+
+![SWOT Observation Distribution](checkpoints/2026-12-08-swot-screening/maps/15_SWOT_Observation_Distribution.png)
+
+### Figure 16 - Longitudinal Water Surface Elevation
+
+![SWOT Longitudinal Profile](checkpoints/2026-12-08-swot-screening/maps/16_SWOT_Longitudinal_WSE_Profile.png)
+
+### Figure 17 - Satellite Footprint Screening
+
+![SWOT Footprint Screening](checkpoints/2026-12-08-swot-screening/maps/17_SWOT_Footprint_Screening.png)
+
+### Research Evidence
+
+- [SWOT research checkpoint](checkpoints/2026-12-08-swot-screening/README.md)
+- [Satellite footprint results](checkpoints/2026-12-08-swot-screening/results/SWOT_corridor_summary.json)
+- [September observation audit](checkpoints/2026-12-08-swot-screening/results/September_069F_Audit.json)
+- [Complete methodology](documentation/METHODOLOGY.md)
+
+### Updated Research Roadmap
+
+- [x] Computational watershed convergence
+- [x] Pilot HAND sensitivity investigation
+- [x] Historical drainage evidence screening
+- [x] Numerical ocean-mask sensitivity experiment
+- [x] SWOT satellite data acquisition
+- [x] Satellite quality-control verification
+- [x] Comparative satellite observation analysis
+- [x] Native pixel footprint screening
+- [x] Satellite research figures 15-17
+- [ ] Independent physical outlet validation
+- [ ] Vertical datum reconciliation
+- [ ] Higher-resolution SWOT PIXC investigation
+- [ ] Multi-date satellite observation analysis
+- [ ] Regional HAND modelling
+- [ ] Rainfall frequency and trend analysis
+- [ ] HEC-HMS rainfall-runoff modelling
+- [ ] HEC-RAS hydraulic modelling
+- [ ] Independent hydraulic calibration and validation
+- [ ] Ensemble data assimilation
+- [ ] Infrastructure mitigation scenarios
+
+Numerical verification does not establish physical
+accuracy. No flood-depth estimation or satellite
+data assimilation has yet been performed.
+
+<!-- RESEARCH_UPDATE_20261208_END -->

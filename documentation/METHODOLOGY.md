@@ -1382,3 +1382,318 @@ The resulting framework is expected to support evidence-based flood management, 
 
 7\. Thomas, R. (2026). \*Penal Basin Flood Research Framework\*. Research software repository. https://github.com/thom1505/Penal-basin-flood-research
 
+<!-- RESEARCH_UPDATE_20261208_START -->
+
+## 3.23 Historical Drainage Evidence Integration
+
+Historical research by Sangster, Bisnath, Maharajh
+and Sammy (2020) was incorporated as contextual
+evidence of drainage problems in Penal/Debe.
+
+Candidate name-based matches were identified
+for 11 of 15 historical maintenance locations.
+
+The matching rate was 73.33%.
+
+These records provide contextual infrastructure
+evidence, but require independent location and
+field verification.
+
+The historical monthly rainfall climatology
+cannot establish chronological rainfall trends.
+
+## 3.24 Coastal Boundary Sensitivity Analysis
+
+The V5 downstream route contained 460 cells
+and extended approximately 18.4175 km.
+
+The Copernicus Water Body Mask was aligned
+to the V5 terrain grid using nearest-neighbour
+resampling.
+
+Ocean-classified cells were excluded while
+preserving the remaining terrain elevations.
+
+Unweighted D8 drainage modelling was repeated
+as the V6-A experiment.
+
+The corrected downstream route contains
+190 cells and extends approximately 6.9623 km.
+
+The original route was shortened by 11.4551 km,
+equivalent to approximately 62.2%.
+
+The pre-ocean route remained spatially unchanged.
+
+The candidate endpoint is located at:
+
+- CRS: EPSG:32620
+- Easting: 661653.2329 m
+- Northing: 1131748.2913 m
+- WBM classification: river
+- DSM elevation: 0 m
+
+The endpoint is adjacent to an ocean-class cell.
+This is numerical coastal boundary correction,
+not physical verification of the river mouth.
+
+The WBM belongs to the same product family
+as the Copernicus DSM and is not independent
+coastline evidence.
+
+## 3.25 SWOT Satellite Data Acquisition
+
+The Surface Water and Ocean Topography
+(SWOT) mission was incorporated as an
+additional observational research component.
+
+The NASA Level 2 High Resolution Raster
+100 m Version D product was selected for
+initial water surface elevation screening.
+
+The catalogue search covered the V5 domain.
+
+| Product | Reported granules |
+|---|---:|
+| Pixel Cloud | 373 |
+| 100 m Raster | 234 |
+| River Single Pass | 1440 |
+| Sea Surface Height | 114 |
+
+These counts identify candidate datasets,
+not verified local water measurements.
+
+Three raster granules were downloaded
+and evaluated:
+
+- 5 August 2023, pass 423, tile 086F.
+- 9 September 2023, pass 242, tile 068F.
+- 9 September 2023, pass 242, tile 069F.
+
+## 3.26 Satellite Quality-Control Methodology
+
+Scientific variables evaluated include:
+
+- Water surface elevation (WSE).
+- WSE summary quality.
+- Bitwise quality flags.
+- Reported WSE uncertainty.
+- Water area and water-area quality.
+- Water fraction.
+- Number of contributing WSE pixels.
+- Geoid and geolocation metadata.
+
+The summary quality classifications are:
+
+| Flag | Classification |
+|---:|---|
+| 0 | Good |
+| 1 | Suspect |
+| 2 | Degraded |
+| 3 | Bad |
+
+Nominal WSE candidates require good quality,
+finite non-fill elevation, finite nonnegative
+reported uncertainty and positive contributing
+WSE pixel count.
+
+Water-area quality is evaluated separately.
+
+The native 100 m observations are preserved
+without interpolation to the 30 m terrain grid.
+
+Raster dimensions are determined dynamically.
+Spatial resolution, CRS and scientific variable
+alignment are checked before processing.
+
+## 3.27 Computational Verification
+
+The August satellite extraction was independently
+checked using 200 sampled observations.
+
+Results:
+
+- Water elevation mismatches: zero.
+- Summary quality mismatches: zero.
+- Maximum sampled coordinate discrepancy:
+  approximately 7.36e-10 m.
+
+All 80 suspect-quality corridor observations
+contained classification and geolocation
+uncertainty flags.
+
+The five degraded corridor observations
+contained low-coherence water flags.
+
+This establishes sampled computational
+consistency, not physical measurement accuracy.
+
+## 3.28 Comparative Satellite Observation Results
+
+| Region | August nominal | September 068F | September 069F |
+|---|---:|---:|---:|
+| Domain | 0 | 12533 | 16335 |
+| Non-ocean | 0 | 84 | 482 |
+| Regional catchment | 0 | 0 | 116 |
+| Debe | 0 | 0 | 3 |
+| Penal | 0 | 0 | 0 |
+| Drainage corridor | 0 | 0 | 29 |
+
+The September 069F granule produced 29 nominal
+WSE observations within 120 m of the corrected
+drainage route.
+
+Of these, 27 reported uncertainty of 0.25 m
+or less, and all 29 reported uncertainty
+of 0.50 m or less.
+
+The observed corridor WSE ranged from
+-0.349 m to 0.748 m, with a median of
+-0.035 m.
+
+Median reported uncertainty was 0.114 m.
+
+Differences between acquisitions cannot be
+attributed solely to satellite observation
+geometry because acquisition dates, coverage
+and environmental conditions also differ.
+
+## 3.29 Native Pixel Footprint Screening
+
+The full 100 m footprints were evaluated
+against the aligned Copernicus Water Body Mask.
+
+Strict exploratory selection required:
+
+1. Nominal WSE quality.
+2. Reported uncertainty not exceeding 0.25 m.
+3. Full footprint within the computational domain.
+4. No ocean-class overlap.
+5. Some river-class overlap.
+
+| Indicator | Count |
+|---|---:|
+| Nominal corridor candidates | 29 |
+| Ocean footprint overlap | 2 |
+| River footprint overlap | 15 |
+| Strict exploratory candidates | 11 |
+| Joint nominal WSE and water-area quality | 0 |
+
+The exploratory retention rate was 37.93%.
+
+The water-area quality result is an independent
+quality check rather than a sequential filter.
+
+The static WBM does not establish river conditions
+on the satellite acquisition date.
+
+The 11 observations are not yet accepted
+hydraulic calibration measurements.
+
+## 3.30 Longitudinal Water Elevation Analysis
+
+Satellite observations are projected onto the
+fixed 6.9623 km pre-ocean drainage route.
+
+Chainage represents the nearest point on
+the computational drainage route.
+
+Nearby tributaries or adjacent water bodies
+may result in incorrect reach attribution.
+
+Figures 15-17 document observation distribution,
+the longitudinal WSE profile and footprint
+screening.
+
+No independently verified water-surface slope,
+flood depth or discharge has been established.
+
+## 3.31 Vertical Datum Reconciliation - Planned
+
+Before integrating satellite observations with
+HEC-RAS, the vertical references must be
+reconciled.
+
+The investigation will evaluate:
+
+- Product-specific geoid reference.
+- Permanent-tide conventions.
+- Geophysical corrections already applied.
+- Local survey and tide-gauge datums.
+- Systematic vertical offsets.
+- Satellite observation representativeness.
+
+Corrections must not be applied twice.
+
+Satellite WSE must not be directly subtracted
+from DSM elevations to estimate flood depth
+without suitable terrain and datum validation.
+
+## 3.32 Satellite Data Assimilation - Planned
+
+Following development and calibration of a
+hydraulic baseline, ensemble data assimilation
+will be investigated.
+
+An Ensemble Kalman Filter is one candidate
+method for observation-informed state estimation.
+
+The experimental design will compare:
+
+- Baseline hydraulic simulation.
+- Observation-informed hydraulic simulation.
+- Independent withheld validation observations.
+- Water-level error and bias.
+- Flood extent agreement.
+- Parameter and boundary-condition uncertainty.
+
+Assimilation and independent validation
+datasets must be separated.
+
+Improvement in model performance must be
+demonstrated rather than assumed.
+
+No data assimilation has yet been performed.
+
+## 3.33 Updated Scientific Limitations
+
+The research remains subject to:
+
+- DSM terrain accuracy and vegetation effects.
+- Incomplete independent hydrography.
+- Unverified physical coastal outlet.
+- Static water-body classification.
+- Narrow river and mixed-pixel effects.
+- Sparse satellite observation timing.
+- Unresolved vertical reference differences.
+- Absence of joint nominal WSE and water-area
+  quality within the investigated corridor.
+- Outstanding river gauge and tidal records.
+- Outstanding hydraulic calibration.
+
+The research provides computationally screened
+observational evidence, not an operational
+flood forecasting system.
+
+## 3.34 Reproducibility and Research Evidence
+
+The SWOT checkpoint includes scientific results,
+Python processing scripts, observation profiles,
+research figures and SHA-256 file hashes.
+
+[SWOT research checkpoint](../checkpoints/2026-12-08-swot-screening/README.md)
+
+## Additional References
+
+SWOT. Level 2 Water Mask Raster Image 100m
+Data Product, Version D. NASA PO.DAAC.
+https://doi.org/10.5067/SWOT-RASTER-D
+
+Sangster, N., Bisnath, J., Maharajh, A.,
+and Sammy, A. (2020). Investigation of the
+watercourses and measures to alleviate flooding
+in the Penal/Debe region. IConETech-2020,
+pp. 441-452.
+https://doi.org/10.47412/CHIF9112
+
+<!-- RESEARCH_UPDATE_20261208_END -->
