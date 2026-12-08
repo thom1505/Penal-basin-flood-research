@@ -98,9 +98,8 @@ The location map places the V5 fixed-junction contributing area (Trial 09, **402
 
 ![Penal-Debe study area location](checkpoints/2026-12-07-location-map/maps/00_Penal_Debe_Location_Map.png)
 
-[Map generation script](checkpoints/2026-12-07-location-map/scripts/Penal_Location_Map.py) | [Map audit](checkpoints/2026-12-07-location-map/results/location_map_audit.json)
 
-Context: [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Existing context layers may have limited coverage beyond the original study extent. Numerical catchment boundaries and surface elevations do not establish the physical watershed outlet or flood extent.
+
 
 
 ### Latest milestone: V5 regional numerical convergence
@@ -268,6 +267,7 @@ system.
 The selected watershed outlet, model completeness,
 historical rainfall trends and flood mechanisms
 require further validation.
+
 
 
 
