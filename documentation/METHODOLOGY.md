@@ -371,108 +371,57 @@ Raster-derived catchments were compared against independently reconstructed catc
 
 
 Catchment Physical Characterization
-
-
-
 The pilot catchments were characterized using terrain, morphometric and drainage-network parameters.
 
 
 
-\### 3.11.1 Elevation and relief
-
-
+Elevation and relief
 
 Minimum, maximum and mean elevations were calculated from all valid terrain cells within each catchment.
-
-
-
 Catchment relief was determined as:
-
-
 
 R = Z\_max − Z\_min
 
 
+Terrain slope
 
-\### 3.11.2 Terrain slope
-
-
-
-Terrain slope was calculated using the GDAL Horn gradient algorithm and expressed in degrees.
+Terrain slope was calculated using the GDAL Horn gradient algorithm and expressed in degrees. Slope analysis included mean, median, maximum and 95th percentile slopes, together with proportions of low-gradient and steep terrain.The 2-degree and 15-degree thresholds were adopted as exploratory screening values rather than calibrated flood susceptibility thresholds.
 
 
 
-Slope analysis included mean, median, maximum and 95th percentile slopes, together with proportions of low-gradient and steep terrain.
-
-
-
-The 2-degree and 15-degree thresholds were adopted as exploratory screening values rather than calibrated flood susceptibility thresholds.
-
-
-
-\### 3.11.3 Drainage density
-
-
+Drainage density
 
 Drainage density was calculated using:
-
-
 
 D\_d = L\_t / A\_c
 
 
-
 Where:
 
+D\_d = drainage density, km/km².
 
+L\_t = total extracted drainage-segment length, km.
 
-\- D\_d = drainage density, km/km².
-
-\- L\_t = total extracted drainage-segment length, km.
-
-\- A\_c = catchment area, km².
-
-
+A\_c = catchment area, km².
 
 Drainage networks were evaluated using accumulation thresholds of 100, 500 and 1,000 cells to investigate sensitivity to stream-network representation.
 
 
 
-\### 3.11.4 Catchment shape and compactness
-
-
+Catchment shape and compactness
 
 The compactness coefficient was calculated using:
 
-
-
 K\_c = P / \[2√(πA\_c)]
 
+Where P is catchment perimeter. Raster-derived perimeter and compactness results are interpreted in relation to the 30 m grid resolution.
 
 
-Where P is catchment perimeter.
+Longest upstream flow path
 
-
-
-Raster-derived perimeter and compactness results are interpreted in relation to the 30 m grid resolution.
-
-
-
-\### 3.11.5 Longest upstream flow path
-
-
-
-The longest drainage path terminating at each pilot outlet was determined using D8 graph traversal and accumulated orthogonal and diagonal distances.
-
-
-
-The path gradient was calculated from the elevation difference between the upstream starting point and the outlet, divided by the path length.
-
-
+The longest drainage path terminating at each pilot outlet was determined using D8 graph traversal and accumulated orthogonal and diagonal distances.The path gradient was calculated from the elevation difference between the upstream starting point and the outlet, divided by the path length.
 
 | Parameter | Debe | Penal |
-
-|---|---:|---:|
 
 | Area (km²) | 21.6711 | 2.1627 |
 
@@ -493,82 +442,59 @@ The path gradient was calculated from the elevation difference between the upstr
 | Drainage density at 500 cells (km/km²) | 1.4055 | 1.3558 |
 
 
-
 These parameters provide preliminary inputs for subsequent hydrological modelling.
 
 
 
-\## 3.12 Computational Stress Testing and Model Convergence
+Computational Stress Testing and Model Convergence
+
+Stress-testing framework
+
+A computational stress-testing framework was developed to evaluate watershed model consistency before accepting the regional delineation.The framework examines:
+
+Raster alignment.
+
+Catchment area conservation.
+
+Accumulation agreement.
+
+Upstream and downstream connectivity.
+
+Drainage cycles.
+
+Catchment overlap.
+
+Pilot catchment containment.
+
+Boundary intersections.
+
+Boundary clearance.
+
+Negative accumulation.
+
+Sensitivity to computational domain expansion.
+
+Spatial convergence.
 
 
 
-\### 3.12.1 Stress-testing framework
-
-
-
-A computational stress-testing framework was developed to evaluate watershed model consistency before accepting the regional delineation.
-
-
-
-The framework examines:
-
-
-
-\- Raster alignment.
-
-\- Catchment area conservation.
-
-\- Accumulation agreement.
-
-\- Upstream and downstream connectivity.
-
-\- Drainage cycles.
-
-\- Catchment overlap.
-
-\- Pilot catchment containment.
-
-\- Boundary intersections.
-
-\- Boundary clearance.
-
-\- Negative accumulation.
-
-\- Sensitivity to computational domain expansion.
-
-\- Spatial convergence.
-
-
-
-\### 3.12.2 Spatial convergence
-
-
+Spatial convergence
 
 Successive watershed delineations were compared using percentage area change:
 
-
-
 ΔA% = 100 × (A\_new − A\_old) / A\_old
-
-
 
 Spatial agreement was evaluated using the Jaccard similarity coefficient:
 
-
-
 J = |B\_old ∩ B\_new| / |B\_old ∪ B\_new|
 
-
-
 Where B\_old and B\_new represent the contributing-cell sets from successive computational domains.
-
-
 
 The Jaccard coefficient was expressed as a percentage.
 
 
 
-\### 3.12.3 Numerical acceptance criteria
+Numerical acceptance criteria
 
 
 
@@ -608,14 +534,10 @@ These criteria constitute research-specific computational tolerances rather than
 
 
 
-\### 3.12.4 Domain convergence results
-
+Domain convergence results
 
 
 | Model | Regional area (km²) | Area change (%) | Jaccard agreement (%) |
-
-|---|---:|---:|---:|
-
 | V2 | 350.8704 | — | — |
 
 | V3 | 398.0376 | 13.4429 | 88.1501 |
@@ -626,87 +548,35 @@ These criteria constitute research-specific computational tolerances rather than
 
 
 
-The V5 model passed all 11 numerical acceptance checks for the V4–V5 comparison.
+The V5 model passed all 11 numerical acceptance checks for the V4–V5 comparison. Only one additional contributing raster cell was identified, representing 900 m². The two original pilot catchments retained complete spatial agreement. A particularly significant finding was that a watershed could contain no negative accumulation flags and no computational boundary intersections while remaining sensitive to further domain expansion. Consequently, watershed acceptance requires explicit spatial convergence testing rather than reliance on boundary-intersection checks alone. V5 was adopted as the provisional numerical baseline for subsequent physical validation.
 
 
 
-Only one additional contributing raster cell was identified, representing 900 m².
+Height Above the Nearest Drainage Modelling
+
+Theoretical basis
 
 
-
-The two original pilot catchments retained complete spatial agreement.
-
-
-
-A particularly significant finding was that a watershed could contain no negative accumulation flags and no computational boundary intersections while remaining sensitive to further domain expansion.
-
-
-
-Consequently, watershed acceptance requires explicit spatial convergence testing rather than reliance on boundary-intersection checks alone.
-
-
-
-V5 was adopted as the provisional numerical baseline for subsequent physical validation.
-
-
-
-\## 3.13 Height Above the Nearest Drainage Modelling
-
-
-
-\### 3.13.1 Theoretical basis
-
-
-
-HAND is a terrain-normalization technique that expresses local elevation relative to the drainage cell to which a location is hydrologically connected.
-
-
-
-The approach is based on the methodology developed by Nobre et al. (2011).
-
-
-
-For each contributing cell i:
-
-
+HAND is a terrain-normalization technique that expresses local elevation relative to the drainage cell to which a location is hydrologically connected. The approach is based on the methodology developed by Nobre et al. (2011). For each contributing cell i:
 
 HAND\_i = Z\_i − Z\_d(i)
 
-
-
 Where:
 
-
-
-\- Z\_i = surface elevation of cell i.
-
-\- Z\_d(i) = elevation of the first designated downstream drainage cell along the flow path.
+Z\_i = surface elevation of cell i.
+Z\_d(i) = elevation of the first designated downstream drainage cell along the flow path.
 
 
 
 HAND differs from absolute elevation because it incorporates the spatial relationship between terrain and its associated drainage network.
 
 
-
-\### 3.13.2 Computational implementation
-
+Computational implementation
 
 
-A custom Python algorithm was developed to propagate drainage reference elevations upstream through the D8 network.
-
-
-
-Designated drainage cells were identified using accumulation thresholds.
-
-
-
-Two pilot scenarios were evaluated:
-
-
+A custom Python algorithm was developed to propagate drainage reference elevations upstream through the D8 network. Designated drainage cells were identified using accumulation thresholds. Two pilot scenarios were evaluated:
 
 | Scenario | Threshold (cells) | Contributing area threshold (km²) |
-
-|---|---:|---:|
 
 | HAND 100 | 100 | 0.09 |
 
@@ -714,21 +584,10 @@ Two pilot scenarios were evaluated:
 
 
 
-All 26,482 pilot catchment cells were assigned a drainage reference elevation under both scenarios.
+All 26,482 pilot catchment cells were assigned a drainage reference elevation under both scenarios. Raw negative HAND values were retained for uncertainty investigation. Although the original screening rasters clipped negative values to zero, subsequent sensitivity analysis explicitly excluded these flagged cells from the low-relative-height agreement classes.
 
 
-
-Raw negative HAND values were retained for uncertainty investigation.
-
-
-
-Although the original screening rasters clipped negative values to zero, subsequent sensitivity analysis explicitly excluded these flagged cells from the low-relative-height agreement classes.
-
-
-
-\### 3.13.3 HAND sensitivity assessment
-
-
+HAND sensitivity assessment
 
 A 2 m relative-height threshold was adopted for exploratory sensitivity analysis.
 
@@ -750,65 +609,34 @@ A 2 m relative-height threshold was adopted for exploratory sensitivity analysis
 
 
 
-The mean absolute difference between scenarios was 1.7373 m across non-flagged cells, with a maximum absolute difference of approximately 14.9778 m.
+The mean absolute difference between scenarios was 1.7373 m across non-flagged cells, with a maximum absolute difference of approximately 14.9778 m. Independent computational reproduction successfully reproduced all six stored HAND and sensitivity rasters. The HAND outputs represent relative terrain-height screening rather than validated flood depths or inundation probabilities. Regional HAND development will follow physical drainage verification and terrain-conditioning experiments.
 
 
 
-Independent computational reproduction successfully reproduced all six stored HAND and sensitivity rasters.
+Physical Drainage and Coastal Boundary Validation
 
-
-
-The HAND outputs represent relative terrain-height screening rather than validated flood depths or inundation probabilities.
-
-
-
-Regional HAND development will follow physical drainage verification and terrain-conditioning experiments.
-
-
-
-\## 3.14 Physical Drainage and Coastal Boundary Validation
-
-
-
-Despite computational convergence, physical drainage validation remains necessary.
-
-
-
-The modelled route downstream of the common junction consists of 460 cells with a total length of approximately 18.4175 km.
-
-
-
-Of these cells, 281 have surface elevations at or below zero.
-
-
-
-The route terminates at the western computational boundary with a negative drainage direction code of −4.
-
-
-
-This termination represents a computational grid exit and is not evidence of a physically verified river mouth.
+Despite computational convergence, physical drainage validation remains necessary.The modelled route downstream of the common junction consists of 460 cells with a total length of approximately 18.4175 km.
+Of these cells, 281 have surface elevations at or below zero.The route terminates at the western computational boundary with a negative drainage direction code of −4.This termination represents a computational grid exit and is not evidence of a physically verified river mouth.
 
 
 
 The following procedures are proposed:
 
+1. Obtain independent coastline and water-body classification datasets.
 
+2. Identify marine cells without removing legitimate low-lying terrestrial terrain.
 
-1\. Obtain independent coastline and water-body classification datasets.
+3. Compare computed drainage paths with mapped and surveyed river channels.
 
-2\. Identify marine cells without removing legitimate low-lying terrestrial terrain.
+4. Establish the actual receiving channels and coastal discharge locations.
 
-3\. Compare computed drainage paths with mapped and surveyed river channels.
+5. Evaluate channel connectivity at roads, bridges and culverts.
 
-4\. Establish the actual receiving channels and coastal discharge locations.
+6. Compare raw and hydrologically conditioned terrain.
 
-5\. Evaluate channel connectivity at roads, bridges and culverts.
+7. Repeat watershed delineation and convergence testing following terrain corrections.
 
-6\. Compare raw and hydrologically conditioned terrain.
-
-7\. Repeat watershed delineation and convergence testing following terrain corrections.
-
-8\. Evaluate tidal and backwater effects separately within the hydraulic model.
+8. Evaluate tidal and backwater effects separately within the hydraulic model.
 
 
 
@@ -816,8 +644,7 @@ Land–ocean masking will be treated as a controlled sensitivity experiment rath
 
 
 
-\## 3.15 Historical Rainfall and Extreme-Event Analysis — Planned
-
+Historical Rainfall and Extreme-Event Analysis — Planned
 
 
 Historical rainfall observations will be acquired from relevant meteorological and water-resource authorities, supplemented where appropriate by independently evaluated gridded precipitation products.
@@ -826,20 +653,17 @@ Historical rainfall observations will be acquired from relevant meteorological a
 
 Quality-control procedures will include:
 
+Missing-data assessment.
 
+Record-length evaluation.
 
-\- Missing-data assessment.
+Temporal consistency checks.
 
-\- Record-length evaluation.
+Identification of potential station relocations and inhomogeneities.
 
-\- Temporal consistency checks.
+Comparison between neighboring stations.
 
-\- Identification of potential station relocations and inhomogeneities.
-
-\- Comparison between neighboring stations.
-
-\- Assessment of temporal and spatial representativeness.
-
+Assessment of temporal and spatial representativeness.
 
 
 Annual rainfall totals, seasonal rainfall, extreme daily rainfall, event duration, antecedent rainfall and rainfall intensity will be investigated.
@@ -848,87 +672,52 @@ Annual rainfall totals, seasonal rainfall, extreme daily rainfall, event duratio
 
 The proposed statistical analysis includes:
 
+Mann–Kendall trend testing.
 
+Sen's slope estimation.
 
-\- Mann–Kendall trend testing.
+Extreme precipitation indices.
 
-\- Sen's slope estimation.
+Annual maximum rainfall analysis.
 
-\- Extreme precipitation indices.
+Intensity–duration–frequency relationships.
 
-\- Annual maximum rainfall analysis.
+Generalized Extreme Value or other defensible probability distributions.
 
-\- Intensity–duration–frequency relationships.
-
-\- Generalized Extreme Value or other defensible probability distributions.
-
-\- Confidence intervals and uncertainty assessment.
-
-
-
-Temporal autocorrelation and record quality will be considered when interpreting trend significance.
+Confidence intervals and uncertainty assessment.
 
 
 
-The objective is to establish whether flood-producing rainfall characteristics have changed, independently of any observed change in annual rainfall totals.
+Temporal autocorrelation and record quality will be considered when interpreting trend significance. The objective is to establish whether flood-producing rainfall characteristics have changed, independently of any observed change in annual rainfall totals. Subdaily rainfall observations will be required for reliable short-duration intensity analysis.
 
 
+Hydrological Modelling Using HEC-HMS — Planned
 
-Subdaily rainfall observations will be required for reliable short-duration intensity analysis.
-
-
-
-\## 3.16 Hydrological Modelling Using HEC-HMS — Planned
-
-
-
-Following physical watershed validation, the regional contributing area will be subdivided into hydrologically meaningful modelling units.
-
-
-
-Sub-basins, reaches and junctions will be defined using drainage connectivity, terrain characteristics, land use, soil properties and available observations.
+Following physical watershed validation, the regional contributing area will be subdivided into hydrologically meaningful modelling units. Sub-basins, reaches and junctions will be defined using drainage connectivity, terrain characteristics, land use, soil properties and available observations.
 
 
 
 The HEC-HMS model will incorporate:
 
+Precipitation inputs.
 
+Rainfall losses and infiltration.
 
-\- Precipitation inputs.
+Surface runoff transformation.
 
-\- Rainfall losses and infiltration.
+Baseflow where relevant.
 
-\- Surface runoff transformation.
+Channel routing.
 
-\- Baseflow where relevant.
-
-\- Channel routing.
-
-\- Catchment storage.
-
-
-
-Candidate loss methods include SCS Curve Number and Green–Ampt infiltration, subject to data availability and suitability.
+Catchment storage.
 
 
 
-Candidate runoff transformation methods include SCS and Clark unit hydrographs.
+Candidate loss methods include SCS Curve Number and Green–Ampt infiltration, subject to data availability and suitability.Candidate runoff transformation methods include SCS and Clark unit hydrographs. Channel routing alternatives will be evaluated according to channel geometry, observed travel times and hydraulic characteristics. Model parameters will be calibrated using observed rainfall-runoff events and assessed using independent validation events where sufficient observations are available.The resulting discharge hydrographs will provide upstream and lateral inflow boundary conditions for HEC-RAS.
 
 
 
-Channel routing alternatives will be evaluated according to channel geometry, observed travel times and hydraulic characteristics.
-
-
-
-Model parameters will be calibrated using observed rainfall-runoff events and assessed using independent validation events where sufficient observations are available.
-
-
-
-The resulting discharge hydrographs will provide upstream and lateral inflow boundary conditions for HEC-RAS.
-
-
-
-\## 3.17 Hydraulic Modelling Using HEC-RAS — Planned
+Hydraulic Modelling Using HEC-RAS — Planned
 
 
 
@@ -1126,7 +915,7 @@ The repository is intended to support transparent scientific development and pro
 
 
 
-\## 3.21 Methodological Limitations
+Methodological Limitations
 
 
 
@@ -1134,11 +923,11 @@ The principal limitations identified at the current research stage are:
 
 
 
-\- The use of a 30 m digital surface model rather than high-resolution surveyed bare-earth terrain.
+The use of a 30 m digital surface model rather than high-resolution surveyed bare-earth terrain.
 
-\- Unverified physical drainage connectivity and coastal outlet locations.
+Unverified physical drainage connectivity and coastal outlet locations.
 
-\- Incomplete representation of small drains, culverts and other hydraulic structures.
+Incomplete representation of small drains, culverts and other hydraulic structures.
 
 \- Potential sensitivity to terrain conditioning and drainage initiation thresholds.
 
@@ -1158,27 +947,16 @@ These limitations will be addressed progressively through independent data acqui
 
 
 
-\## 3.22 Expected Research Contribution
+Expected Research Contribution
+
+
+The research aims to develop a reproducible computational framework that integrates terrain analysis, numerical watershed verification, hydrological modelling, hydraulic simulation and engineering scenario assessment.The primary methodological contribution is the systematic incorporation of computational stress testing and spatial convergence analysis into watershed development before flood simulation.
+
+This approach is intended to reduce the risk of accepting incomplete or boundary-sensitive catchment models and to provide a transparent foundation for investigating interacting flood mechanisms.The resulting framework is expected to support evidence-based flood management, drainage infrastructure assessment and future engineering interventions in the Penal–South Oropouche region.
 
 
 
-The research aims to develop a reproducible computational framework that integrates terrain analysis, numerical watershed verification, hydrological modelling, hydraulic simulation and engineering scenario assessment.
-
-
-
-The primary methodological contribution is the systematic incorporation of computational stress testing and spatial convergence analysis into watershed development before flood simulation.
-
-
-
-This approach is intended to reduce the risk of accepting incomplete or boundary-sensitive catchment models and to provide a transparent foundation for investigating interacting flood mechanisms.
-
-
-
-The resulting framework is expected to support evidence-based flood management, drainage infrastructure assessment and future engineering interventions in the Penal–South Oropouche region.
-
-
-
-\## References
+References
 
 
 
@@ -1210,7 +988,7 @@ The resulting framework is expected to support evidence-based flood management, 
 
 <!-- RESEARCH_UPDATE_20261208_START -->
 
-## 3.23 Historical Drainage Evidence Integration
+Historical Drainage Evidence Integration
 
 Historical research by Sangster, Bisnath, Maharajh
 and Sammy (2020) was incorporated as contextual
@@ -1228,7 +1006,7 @@ field verification.
 The historical monthly rainfall climatology
 cannot establish chronological rainfall trends.
 
-## 3.24 Coastal Boundary Sensitivity Analysis
+Coastal Boundary Sensitivity Analysis
 
 The V5 downstream route contained 460 cells
 and extended approximately 18.4175 km.
@@ -1267,7 +1045,7 @@ The WBM belongs to the same product family
 as the Copernicus DSM and is not independent
 coastline evidence.
 
-## 3.25 SWOT Satellite Data Acquisition
+SWOT Satellite Data Acquisition
 
 The Surface Water and Ocean Topography
 (SWOT) mission was incorporated as an
