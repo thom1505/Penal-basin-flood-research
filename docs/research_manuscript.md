@@ -5,67 +5,70 @@
 **Author:** Rheal Thomas  
 **Study Area:** Penal / South Oropouche Drainage Basin, Trinidad and Tobago  
 **Research Status:** Work in Progress  
-**Version:** 0.2.0\
+**Version:** 0.3.0\
 **Date:** 8 December 2026
 
 ---
 
 ## Abstract
 
-Flooding remains a recurring environmental and infrastructure
-challenge in the Penal-Debe region of southern Trinidad.
+Recurrent flooding in the Penal-Debe region of southern
+Trinidad presents persistent challenges for communities,
+agriculture, transportation and infrastructure resilience.
 
-This study develops a computational framework integrating
-watershed delineation, drainage-network sensitivity analysis,
-Height Above the Nearest Drainage (HAND) modelling,
-infrastructure exposure screening and satellite-derived
-flood candidate detection.
+This research develops an uncertainty-aware computational
+framework integrating watershed delineation, drainage
+sensitivity, Height Above the Nearest Drainage (HAND),
+infrastructure exposure and satellite radar observations.
 
 A regional contributing watershed of 402.489 km2 was
-computationally delineated using a 30 m digital surface model.
+computationally delineated using a 30 m digital surface
+model. HAND classifications were generated using drainage
+initiation thresholds of 100, 500 and 1000 contributing cells.
 
-HAND classifications were generated using drainage initiation
-thresholds of 100, 500 and 1000 contributing cells.
+The screening framework combines a strict 2 m
+three-threshold HAND consensus with an explicitly
+retained 1 m negative HAND uncertainty tolerance.
 
-Historical Sentinel-1A radar observations acquired on
-27 November 2022 were processed using orbit-specific reference
-composites, radar backscatter change detection and fixed-grid
-computational verification.
+The resulting investigation-priority footprint comprises
+81.2223 km2, or approximately 20.18% of the study watershed.
 
-Six HAND screening methods were compared against four
-satellite candidate definitions, producing 24 comparative
-experiments within a common eligible evaluation domain
-of 387.405 km2.
+Sentinel-1A observations from 27 November 2022 informed
+framework development. Observations acquired on
+16 November 2024 provided an independent temporal
+assessment without recalibration.
 
-Strict three-threshold HAND consensus identified 70.2927 km2
-of potentially susceptible terrain, representing approximately
-18.14% of the eligible domain.
+The proposed framework captured 100% of dual-orbit
+radar candidates in both events and 99.15% and 90.87%
+of either-orbit candidates in 2022 and 2024 respectively.
 
-This classification captured all 765 eligible dual-orbit
-radar candidate pixels and 98.69% of candidates detected
-in either observation.
+At the native 30 m terrain resolution, either-orbit
+candidate inclusion was 97.8% and 87.5%, respectively.
 
-Relative to HAND 100, strict consensus reduced the screened
-area by approximately 29.62% without losing eligible
-dual-orbit candidates.
+The independent event produced 19 missed satellite
+candidate pixels occupying five terrain cells and
+forming two spatial clusters.
 
-The findings support further investigation of multi-threshold
-terrain consensus as a preliminary flood susceptibility
-and infrastructure screening methodology.
+Only one identical candidate pixel and two common
+occupied native terrain cells occurred across events.
 
-Satellite classifications are exploratory flood candidates
-rather than independently verified inundation.
+These results provide preliminary evidence of temporal
+and spatial screening transferability within the
+study watershed and support further investigation of
+uncertainty-aware flood susceptibility screening.
 
-Additional historical events, physical observations and
-hydraulic validation are required to establish predictive
-reliability and transferability.
+Satellite radar candidates are not verified inundation
+observations. The methodology does not estimate validated
+flood depths, discharge, annual exceedance probability
+or operational flood risk.
 
-The wider hydroclimatic, rainfall-runoff and hydraulic
-modelling programme remains under development.
+Additional events, independent physical observations,
+hydroclimatic analysis and hydraulic calibration remain
+necessary.
 
 **Keywords:** HAND, Sentinel-1, flood susceptibility,
-watershed delineation, drainage sensitivity, Penal-Debe,
-remote sensing, infrastructure exposure.
+terrain uncertainty, spatial transferability,
+watershed modelling, Penal-Debe, infrastructure resilience.
 
 ---
 
@@ -974,7 +977,7 @@ model or independently validated flood prediction.
 ### Research limitations
 
 - The physical origin of elevation reversals requires investigation.
-- Only one historical event has been assessed.
+- At Phase 8C, only the 2022 event had been assessed.
 - Radar candidate detection is not independent flood ground truth.
 - The combined framework was developed using the evaluated event.
 - Negative HAND is retained as an uncertainty class.
@@ -1039,7 +1042,160 @@ retains its unresolved uncertainty classification.
 The selected parameters were informed by the same
 historical event used for evaluation.
 
-Independent historical event testing and physical
-validation remain outstanding.
+At this development stage, independent historical
+event testing was outstanding. Phase 9C subsequently
+completed one independent temporal assessment.
+Physical validation and additional events remain outstanding.
 
 [Phase 8D checkpoint](../checkpoints/2026-12-08-negative-hand-tolerance/README.md)
+
+
+<!-- INDEPENDENT_ASSESSMENT_9CD -->
+
+## Independent Historical Event Assessment - Phases 9C and 9D
+
+The uncertainty-aware HAND screening framework has now
+been evaluated against two historical Sentinel-1A events:
+27 November 2022 and 16 November 2024.
+
+The 2022 event informed framework development.
+The 2024 event was assessed without recalibration.
+
+### Frozen research configuration
+
+| Parameter | Retained configuration |
+|---|---:|
+| Terrain baseline | V6B00 |
+| Regional watershed | 402.489 km2 |
+| Native terrain resolution | 30 m |
+| Satellite export grid | 10 m |
+| HAND drainage thresholds | 100, 500, 1000 cells |
+| Strict HAND screening height | 2 m |
+| Negative HAND tolerance | 1 m |
+| Investigation-priority area | 81.2223 km2 |
+| Watershed prioritized | 20.18% |
+
+### Independent screening performance
+
+| Indicator | 2022 development | 2024 independent |
+|---|---:|---:|
+| Dual-orbit candidate pixels | 1310 | 84 |
+| Dual-orbit pixels captured | 1310 | 84 |
+| Dual-orbit inclusion | 100% | 100% |
+| Either-orbit candidate pixels | 2588 | 208 |
+| Either-orbit pixels captured | 2566 | 189 |
+| Either-orbit inclusion | 99.15% | 90.87% |
+| Dual-orbit spatial enrichment | 4.9554 | 4.9554 |
+| Either-orbit spatial enrichment | 4.9133 | 4.5027 |
+| Common watershed observation coverage | 100% | 100% |
+
+Phase 9C completed 112 comparative experimental records
+across seven screening methods, four radar references,
+two evaluation domains and two historical events.
+
+For the independent event, the proposed framework
+captured 189 either-orbit pixels compared with 188
+for conventional HAND 100, while reducing the
+screening footprint by approximately 22.35%.
+
+Strict consensus retained higher spatial enrichment,
+illustrating a trade-off between candidate inclusion
+and investigation area.
+
+### Native-resolution assessment
+
+| Indicator | 2022 | 2024 |
+|---|---:|---:|
+| Dual-orbit occupied terrain cells | 246 | 17 |
+| Dual-orbit cells captured | 246 | 17 |
+| Native dual-orbit inclusion | 100% | 100% |
+| Either-orbit occupied terrain cells | 500 | 40 |
+| Either-orbit cells captured | 489 | 35 |
+| Native either-orbit inclusion | 97.8% | 87.5% |
+| Missed native cells | 11 | 5 |
+
+Native-cell aggregation reduces the risk of interpreting
+multiple satellite pixels within the same terrain cell
+as independent observations.
+
+Spatial dependence nevertheless remains.
+
+### Spatial missed-candidate investigation
+
+Phase 9D examined all 41 missed historical candidate
+pixels using the original terrain and drainage information.
+
+All 19 independent-event missed pixels occurred in
+nonnegative HAND terrain and were evening-only detections.
+
+These pixels occupied five native terrain cells and
+formed two eight-neighbour spatial clusters.
+
+Three missed pixels occurred within 30 m of the
+priority footprint. The other 16 occurred more
+than 100 m away.
+
+The maximum independent-event distance to the
+priority footprint was approximately 207.81 m.
+
+These exceptions require further investigation.
+Potential explanations include local surface ponding,
+unrepresented drainage, terrain limitations and
+radar classification uncertainty.
+
+No causal mechanism has been established.
+
+### Cross-event spatial transferability
+
+Only one identical satellite candidate pixel and
+two common occupied native terrain cells occurred
+across the two historical events.
+
+The spatial overlap was therefore very limited.
+
+The retained screening framework demonstrated
+preliminary temporal and spatial transferability,
+despite the different candidate distributions.
+
+### Scientific significance and limitations
+
+The proposed methodology provides a computationally
+reproducible means of prioritizing areas for further
+engineering investigation.
+
+The 2024 event provides independent temporal testing,
+but it remains within the same regional watershed.
+
+Radar candidates are not field-verified flood labels.
+Radar non-detection does not establish flood absence.
+
+Neither the 2 m HAND height nor the 1 m negative
+HAND tolerance represents a validated flood-depth
+or DEM-accuracy threshold.
+
+Additional independent events, other watersheds,
+rainfall records, field surveys and hydraulic modelling
+are required before operational predictive reliability
+can be established.
+
+### Research evidence
+
+- [Phase 9C independent assessment](../checkpoints/2026-12-08-independent-event-assessment/README.md)
+- [Phase 9D missed-candidate investigation](../checkpoints/2026-12-08-missed-candidate-investigation/README.md)
+
+### Current development priorities
+
+- [x] Independent historical satellite assessment
+- [x] Native terrain-cell performance assessment
+- [x] Spatial missed-candidate investigation
+- [x] Cross-event spatial overlap assessment
+- [ ] Historical rainfall and acquisition timing analysis
+- [ ] Rainfall frequency and extreme-event analysis
+- [ ] Systematic scientific literature and novelty review
+- [ ] Independent physical terrain and outlet verification
+- [ ] HEC-HMS rainfall-runoff modelling
+- [ ] HEC-RAS hydraulic modelling
+- [ ] Hydraulic calibration and validation
+- [ ] Infrastructure mitigation scenarios
+
+<!-- INDEPENDENT_ASSESSMENT_9CD_END -->

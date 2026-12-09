@@ -86,6 +86,14 @@ The refined uncertainty-aware screening framework prioritizes
 while including all 1310 dual-orbit radar candidate pixels
 identified for the historical event of 27 November 2022.
 
+Independent assessment using Sentinel-1 observations
+acquired on 16 November 2024 retained the same
+screening configuration without recalibration.
+
+The framework included 100% of dual-orbit candidates
+and 90.87% of either-orbit candidates in the independent
+event, while prioritizing 20.18% of the study watershed.
+
 These findings demonstrate the potential to focus engineering
 investigations and limited technical and financial resources
 on priority areas.
@@ -134,6 +142,12 @@ Trinidad and Tobago and the wider Caribbean.
 | Watershed prioritized (Phase 8D) | 20.18% |
 | Dual-orbit radar candidates included | 1310 of 1310 |
 | Either-orbit radar candidates included | 2566 of 2588 |
+| Historical satellite events assessed | 2 |
+| Independent dual-orbit inclusion | 84 of 84 |
+| Independent either-orbit inclusion | 189 of 208 |
+| Independent native-cell inclusion (either orbit) | 87.5% |
+| Phase 9C comparative records | 112 |
+| Historical missed pixels investigated | 41 |
 | Computational verification | Passed |
 | Independent physical validation | Outstanding |
 
@@ -194,12 +208,165 @@ retains its unresolved uncertainty classification.
 The selected parameters were informed by the same
 historical event used for evaluation.
 
-Independent historical event testing and physical
-validation remain outstanding.
+At this development stage, independent historical
+event testing was outstanding. Phase 9C subsequently
+completed one independent temporal assessment.
+Physical validation and additional events remain outstanding.
 
 ![Tolerance sensitivity](checkpoints/2026-12-08-negative-hand-tolerance/figures/35_Negative_HAND_Tolerance_Tradeoff.png)
 
 [Phase 8D research checkpoint](checkpoints/2026-12-08-negative-hand-tolerance/README.md)
+
+
+<!-- INDEPENDENT_ASSESSMENT_9CD -->
+
+## Independent Historical Event Assessment - Phases 9C and 9D
+
+The uncertainty-aware HAND screening framework has now
+been evaluated against two historical Sentinel-1A events:
+27 November 2022 and 16 November 2024.
+
+The 2022 event informed framework development.
+The 2024 event was assessed without recalibration.
+
+### Frozen research configuration
+
+| Parameter | Retained configuration |
+|---|---:|
+| Terrain baseline | V6B00 |
+| Regional watershed | 402.489 km2 |
+| Native terrain resolution | 30 m |
+| Satellite export grid | 10 m |
+| HAND drainage thresholds | 100, 500, 1000 cells |
+| Strict HAND screening height | 2 m |
+| Negative HAND tolerance | 1 m |
+| Investigation-priority area | 81.2223 km2 |
+| Watershed prioritized | 20.18% |
+
+### Independent screening performance
+
+| Indicator | 2022 development | 2024 independent |
+|---|---:|---:|
+| Dual-orbit candidate pixels | 1310 | 84 |
+| Dual-orbit pixels captured | 1310 | 84 |
+| Dual-orbit inclusion | 100% | 100% |
+| Either-orbit candidate pixels | 2588 | 208 |
+| Either-orbit pixels captured | 2566 | 189 |
+| Either-orbit inclusion | 99.15% | 90.87% |
+| Dual-orbit spatial enrichment | 4.9554 | 4.9554 |
+| Either-orbit spatial enrichment | 4.9133 | 4.5027 |
+| Common watershed observation coverage | 100% | 100% |
+
+Phase 9C completed 112 comparative experimental records
+across seven screening methods, four radar references,
+two evaluation domains and two historical events.
+
+For the independent event, the proposed framework
+captured 189 either-orbit pixels compared with 188
+for conventional HAND 100, while reducing the
+screening footprint by approximately 22.35%.
+
+Strict consensus retained higher spatial enrichment,
+illustrating a trade-off between candidate inclusion
+and investigation area.
+
+### Native-resolution assessment
+
+| Indicator | 2022 | 2024 |
+|---|---:|---:|
+| Dual-orbit occupied terrain cells | 246 | 17 |
+| Dual-orbit cells captured | 246 | 17 |
+| Native dual-orbit inclusion | 100% | 100% |
+| Either-orbit occupied terrain cells | 500 | 40 |
+| Either-orbit cells captured | 489 | 35 |
+| Native either-orbit inclusion | 97.8% | 87.5% |
+| Missed native cells | 11 | 5 |
+
+Native-cell aggregation reduces the risk of interpreting
+multiple satellite pixels within the same terrain cell
+as independent observations.
+
+Spatial dependence nevertheless remains.
+
+### Spatial missed-candidate investigation
+
+Phase 9D examined all 41 missed historical candidate
+pixels using the original terrain and drainage information.
+
+All 19 independent-event missed pixels occurred in
+nonnegative HAND terrain and were evening-only detections.
+
+These pixels occupied five native terrain cells and
+formed two eight-neighbour spatial clusters.
+
+Three missed pixels occurred within 30 m of the
+priority footprint. The other 16 occurred more
+than 100 m away.
+
+The maximum independent-event distance to the
+priority footprint was approximately 207.81 m.
+
+These exceptions require further investigation.
+Potential explanations include local surface ponding,
+unrepresented drainage, terrain limitations and
+radar classification uncertainty.
+
+No causal mechanism has been established.
+
+### Cross-event spatial transferability
+
+Only one identical satellite candidate pixel and
+two common occupied native terrain cells occurred
+across the two historical events.
+
+The spatial overlap was therefore very limited.
+
+The retained screening framework demonstrated
+preliminary temporal and spatial transferability,
+despite the different candidate distributions.
+
+### Scientific significance and limitations
+
+The proposed methodology provides a computationally
+reproducible means of prioritizing areas for further
+engineering investigation.
+
+The 2024 event provides independent temporal testing,
+but it remains within the same regional watershed.
+
+Radar candidates are not field-verified flood labels.
+Radar non-detection does not establish flood absence.
+
+Neither the 2 m HAND height nor the 1 m negative
+HAND tolerance represents a validated flood-depth
+or DEM-accuracy threshold.
+
+Additional independent events, other watersheds,
+rainfall records, field surveys and hydraulic modelling
+are required before operational predictive reliability
+can be established.
+
+### Research evidence
+
+- [Phase 9C independent assessment](./checkpoints/2026-12-08-independent-event-assessment/README.md)
+- [Phase 9D missed-candidate investigation](./checkpoints/2026-12-08-missed-candidate-investigation/README.md)
+
+### Current development priorities
+
+- [x] Independent historical satellite assessment
+- [x] Native terrain-cell performance assessment
+- [x] Spatial missed-candidate investigation
+- [x] Cross-event spatial overlap assessment
+- [ ] Historical rainfall and acquisition timing analysis
+- [ ] Rainfall frequency and extreme-event analysis
+- [ ] Systematic scientific literature and novelty review
+- [ ] Independent physical terrain and outlet verification
+- [ ] HEC-HMS rainfall-runoff modelling
+- [ ] HEC-RAS hydraulic modelling
+- [ ] Hydraulic calibration and validation
+- [ ] Infrastructure mitigation scenarios
+
+<!-- INDEPENDENT_ASSESSMENT_9CD_END -->
 
 ## Latest Research Maps
 
@@ -219,9 +386,32 @@ validation remain outstanding.
 
 ![Infrastructure screening](checkpoints/2026-12-08-final-computational/maps/21_Regional_Infrastructure_Screening.png)
 
+
+### Independent November 2024 Screening Performance
+
+![Independent performance](checkpoints/2026-12-08-independent-event-assessment/figures/36_Independent_Event_Performance.png)
+
+### Independent Screening Efficiency
+
+![Screening efficiency](checkpoints/2026-12-08-independent-event-assessment/figures/37_Independent_Screening_Efficiency.png)
+
+### Independent Spatial Assessment
+
+![Independent spatial assessment](checkpoints/2026-12-08-independent-event-assessment/figures/38_Independent_Event_Spatial_Assessment.png)
+
+### Native Terrain-Cell Performance
+
+![Native cell performance](checkpoints/2026-12-08-missed-candidate-investigation/figures/40_Native_Cell_Performance.png)
+
+### Missed-Candidate Spatial Distribution
+
+![Missed candidate distribution](checkpoints/2026-12-08-missed-candidate-investigation/figures/41_Missed_Candidate_Spatial_Distribution.png)
+
 ## Scientific Documents and Results
 
 - [Research manuscript](docs/research_manuscript.md)
+- [Phase 9C independent assessment](checkpoints/2026-12-08-independent-event-assessment/README.md)
+- [Phase 9D spatial investigation](checkpoints/2026-12-08-missed-candidate-investigation/README.md)
 - [Detailed methodology](documentation/METHODOLOGY.md)
 - [Regional computational audit](checkpoints/2026-12-08-final-computational/README.md)
 - [Sentinel-1 satellite comparison](checkpoints/2026-12-08-sentinel1-hand-comparison/README.md)
@@ -653,8 +843,9 @@ candidates, not validated hydraulic measurements.
 - [ ] Independent physical outlet validation
 - [ ] Vertical datum reconciliation
 - [ ] Higher-resolution SWOT PIXC investigation
-- [ ] Multi-date satellite observation analysis
-- [ ] Regional HAND modelling
+- [x] Two historical Sentinel-1 event assessments
+- [ ] Additional independent events
+- [x] Regional multi-threshold HAND modelling
 - [ ] Rainfall frequency and trend analysis
 - [ ] HEC-HMS rainfall-runoff modelling
 - [ ] HEC-RAS hydraulic modelling
