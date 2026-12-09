@@ -1,5 +1,113 @@
 # Penal Basin Flood Research Framework
 
+### Integrated Geospatial, Hydrological and Uncertainty-Aware Flood Susceptibility Research
+
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![QGIS](https://img.shields.io/badge/QGIS-3.44-green)
+![GRASS GIS](https://img.shields.io/badge/GRASS_GIS-8.5-green)
+![Sentinel-1](https://img.shields.io/badge/Satellite-Sentinel--1-blue)
+![Status](https://img.shields.io/badge/Computational_Audit-Passed-green)
+
+**Principal Researcher:** Rheal Thomas
+
+**Study Area:** Penal-Debe, Trinidad and Tobago
+
+**Last Updated:** 8 December 2026
+
+## Introduction
+
+The Penal Basin Flood Research Framework has progressed
+from initial watershed delineation into an integrated
+computational research programme investigating drainage
+connectivity, flood susceptibility, satellite observations
+and infrastructure exposure.
+
+Recent developments include regional watershed verification,
+120 comparative HAND sensitivity experiments, historical
+Sentinel-1 radar analysis, NASA SWOT observations and the
+development of an uncertainty-aware terrain screening
+methodology.
+
+A significant finding is that negative HAND terrain
+represents only 3.75% of the regional watershed but
+contains 41.60% of the historical dual-orbit radar candidates.
+
+The combined investigation-priority framework incorporates
+all 1310 dual-orbit radar candidates from the investigated
+event while prioritizing 21.21% of the regional watershed.
+
+The research aims to support flood mitigation, climate
+resilience, engineering decision-making and evidence-based
+capital infrastructure investment in Trinidad and Tobago.
+
+## Research at a Glance
+
+| Research Indicator | Current Result |
+|---|---:|
+| Regional watershed | 402.489 km2 |
+| Native terrain cells | 447210 |
+| HAND assignments verified | 1341630 |
+| Comparative sensitivity experiments | 120 |
+| Mapped road-way length | 1189.40 km |
+| Road-way length in strict HAND class | 277.70 km |
+| Negative HAND terrain | 15.084 km2 |
+| Combined investigation area | 85.3767 km2 |
+| Watershed prioritized | 21.21% |
+| Dual-orbit radar candidates included | 1310 of 1310 |
+| Either-orbit radar candidates included | 2566 of 2588 |
+| Computational verification | Passed |
+| Independent physical validation | Outstanding |
+
+## Latest Research Maps
+
+### Regional Study Area
+
+![Study area](checkpoints/2026-12-07-location-map/maps/00_Penal_Debe_Location_Map.png)
+
+### Uncertainty-Aware Flood Susceptibility Screening
+
+![Negative HAND investigation](checkpoints/2026-12-08-negative-hand-investigation/figures/33_Negative_HAND_Radar_Overlap.png)
+
+### Whole-Watershed Investigation Priority
+
+![Whole watershed assessment](checkpoints/2026-12-08-negative-hand-investigation/figures/34_Whole_Watershed_Priority.png)
+
+### Infrastructure Exposure Screening
+
+![Infrastructure screening](checkpoints/2026-12-08-final-computational/maps/21_Regional_Infrastructure_Screening.png)
+
+## Scientific Documents and Results
+
+- [Research manuscript](docs/research_manuscript.md)
+- [Detailed methodology](documentation/METHODOLOGY.md)
+- [Regional computational audit](checkpoints/2026-12-08-final-computational/README.md)
+- [Sentinel-1 satellite comparison](checkpoints/2026-12-08-sentinel1-hand-comparison/README.md)
+- [120 HAND sensitivity experiments](checkpoints/2026-12-08-hand-height-sensitivity/README.md)
+- [Negative HAND investigation](checkpoints/2026-12-08-negative-hand-investigation/README.md)
+- [NASA SWOT investigation](checkpoints/2026-12-08-swot-screening/README.md)
+
+## Scientific Integrity
+
+The research is computationally audited but remains
+exploratory. Satellite radar candidates are not
+independently verified flood inundation.
+
+The uncertainty-aware framework was developed using
+the evaluated historical event. Additional events,
+physical observations and hydraulic calibration
+are required to establish predictive reliability.
+
+This repository is not an operational flood forecasting
+or validated flood-risk assessment system.
+
+---
+
+## Earlier Research Development and Technical History
+
+The following material documents earlier research stages.
+Some historical milestones have since been superseded.
+
+
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![QGIS](https://img.shields.io/badge/QGIS-3.44-green)
 ![GRASS GIS](https://img.shields.io/badge/GRASS_GIS-8.5-green)
@@ -205,7 +313,7 @@ Clone the repository:
 git clone https://github.com/thom1505/Penal-basin-flood-research.git
 ```
 
-The repository is currently private and requires
+The repository is public and does not require
 authorized access.
 
 Open the available GIS datasets in QGIS.
