@@ -14,31 +14,109 @@
 
 **Last Updated:** 8 December 2026
 
-## Introduction
+## Introduction - Addressing Recurrent Flooding in Southern Trinidad
 
-The Penal Basin Flood Research Framework has progressed
-from initial watershed delineation into an integrated
-computational research programme investigating drainage
-connectivity, flood susceptibility, satellite observations
-and infrastructure exposure.
+For many years, communities within Penal, Debe and the wider
+South Oropouche River Basin have experienced recurrent flooding,
+resulting in damage to homes, loss of personal possessions,
+destruction of agricultural crops, business disruption and
+restricted access to essential public services.
 
-Recent developments include regional watershed verification,
-120 comparative HAND sensitivity experiments, historical
-Sentinel-1 radar analysis, NASA SWOT observations and the
-development of an uncertainty-aware terrain screening
-methodology.
+For affected families, flooding represents a recurring financial
+burden, a threat to livelihoods and personal safety, and an
+obstacle to sustainable community development.
 
-A significant finding is that negative HAND terrain
-represents only 3.75% of the regional watershed but
-contains 41.60% of the historical dual-orbit radar candidates.
+Flood events documented in 2022, 2024, 2025 and January 2026
+demonstrate the continuing relevance of this problem.
 
-The combined investigation-priority framework incorporates
-all 1310 dual-orbit radar candidates from the investigated
-event while prioritizing 21.21% of the regional watershed.
+Despite ongoing drainage maintenance and mitigation interventions,
+there remains a need for a comprehensive understanding of the
+watershed and the interacting factors contributing to flooding.
 
-The research aims to support flood mitigation, climate
-resilience, engineering decision-making and evidence-based
-capital infrastructure investment in Trinidad and Tobago.
+Rainfall intensity, upstream runoff, terrain characteristics,
+river connectivity, drainage infrastructure, land-use changes
+and downstream hydraulic conditions may collectively influence
+the extent and severity of flooding.
+
+### Purpose of the Research
+
+The Penal Basin Flood Research Framework was developed to
+address this challenge through an integrated, scientifically
+informed and reproducible engineering approach.
+
+The framework combines geospatial analysis, computational
+hydrology, digital terrain modelling, satellite observations,
+infrastructure mapping and uncertainty assessment.
+
+The research examines a regional contributing watershed of
+402.489 square kilometres, extending the investigation beyond
+individual communities and isolated drainage channels.
+
+### How the Framework Can Assist
+
+The framework is intended to support engineers, planners,
+regional corporations, disaster management agencies and
+infrastructure authorities in:
+
+- Identifying potentially flood-susceptible communities.
+- Understanding upstream and downstream drainage connectivity.
+- Screening roads and other infrastructure for potential exposure.
+- Prioritizing rivers, drains, culverts and bridges for investigation.
+- Supporting rainfall-runoff and hydraulic model development.
+- Evaluating proposed flood mitigation interventions.
+- Prioritizing field surveys and monitoring investments.
+- Supporting long-term capital infrastructure planning.
+- Strengthening climate adaptation and disaster preparedness.
+
+The objective is to provide an evidence-based foundation for
+coordinated watershed management rather than relying exclusively
+on reactive interventions following flood events.
+
+### Current Research Achievements
+
+The research has completed 120 HAND screening-height comparisons
+and 16 negative HAND tolerance experiments.
+
+A significant finding was that negative HAND terrain represents
+only 3.75% of the regional watershed but contains approximately
+41.60% of the historical dual-orbit radar candidates.
+
+The refined uncertainty-aware screening framework prioritizes
+81.2223 square kilometres, approximately 20.18% of the watershed,
+while including all 1310 dual-orbit radar candidate pixels
+identified for the historical event of 27 November 2022.
+
+These findings demonstrate the potential to focus engineering
+investigations and limited technical and financial resources
+on priority areas.
+
+The results are exploratory and event-informed. Independent
+physical validation, additional historical event testing and
+hydraulic calibration remain necessary.
+
+### Long-Term Vision
+
+The ultimate objective is not simply to produce flood maps.
+
+It is to develop a practical engineering decision-support
+framework that contributes to reducing recurring flood losses,
+protecting vulnerable communities, strengthening infrastructure
+resilience and supporting more effective public investment.
+
+Although the initial case study focuses on Penal-Debe,
+the methodology is being developed with the longer-term
+ambition of supporting other flood-prone watersheds throughout
+Trinidad and Tobago and the wider Caribbean.
+
+### Documented Flooding and Community Impacts
+
+- [ODPM - November 2022 flood response](https://odpm.gov.tt/2022/12/18/odpms-riverine-flood-adverse-weather-coordination-report/)
+- [November 2022 - Agricultural flood losses](https://newsday.co.tt/2022/11/12/penal-farmer-warns-of-high-produce-prices-after-flooding/)
+- [November 2024 - Flood impacts in Penal](https://newsday.co.tt/2024/11/14/flood-stress-in-penal/)
+- [June 2025 - Flash flooding in Penal](https://newsday.co.tt/2025/06/11/penal-hit-by-street-flash-flooding/)
+- [November 2025 - Recurring flooding and mitigation](https://newsday.co.tt/2025/11/20/flash-flooding-in-penal-corporation-says-mitigation-works-coming/)
+- [January 2026 - Further reported flooding](https://newsday.co.tt/2026/01/23/no-major-damage-after-jan-22-flash-flooding/)
+
 
 ## Research at a Glance
 
