@@ -1,0 +1,879 @@
+{
+  "author": "Rheal Thomas",
+  "phase": "8C",
+  "event_date": "2022-11-27",
+  "terrain_baseline": "V6B00",
+  "satellite_version": "V4",
+  "watershed_area_km2": 402.489,
+  "negative_hand_cells": 16760,
+  "negative_hand_area_km2": 15.084,
+  "strict_consensus_area_km2": 70.2927,
+  "graph_summary": {
+    "watershed_cells": 447210,
+    "directed_edges": 447209,
+    "uphill_edges": 26676,
+    "uphill_edge_pct": 5.96499623218674,
+    "maximum_uphill_step_m": 10.513618469238281
+  },
+  "threshold_diagnostics": {
+    "100": {
+      "all_negative": {
+        "native_cells": 10761,
+        "raw_hand_m": {
+          "min": -12.831136703491211,
+          "median": -0.3019561767578125,
+          "mean": -0.745237410068512,
+          "p95": -0.01707315444946289,
+          "max": -2.288818359375e-05
+        },
+        "flow_path_distance_m": {
+          "min": 30.0,
+          "median": 42.42640687119285,
+          "mean": 78.22420765067254,
+          "p95": 234.8528137423857,
+          "max": 501.8376618407357
+        },
+        "flow_path_steps": {
+          "min": 1.0,
+          "median": 1.0,
+          "mean": 2.18548462038844,
+          "p95": 7.0,
+          "max": 14.0
+        },
+        "uphill_steps": {
+          "min": 1.0,
+          "median": 1.0,
+          "mean": 1.5277390577083914,
+          "p95": 4.0,
+          "max": 9.0
+        },
+        "cumulative_uphill_gain_m": {
+          "min": 7.05718994140625e-05,
+          "median": 0.489044189453125,
+          "mean": 1.2717013779919273,
+          "p95": 5.679313659667969,
+          "max": 15.92507553100586
+        },
+        "maximum_uphill_step_m": {
+          "min": 7.05718994140625e-05,
+          "median": 0.42018890380859375,
+          "mean": 0.9454255996902197,
+          "p95": 3.712535858154297,
+          "max": 7.874244689941406
+        }
+      },
+      "negative_with_dual_orbit_candidate": {
+        "native_cells": 24,
+        "raw_hand_m": {
+          "min": -0.6014564633369446,
+          "median": -0.050734519958496094,
+          "mean": -0.10746174305677414,
+          "p95": -0.0020723342895507812,
+          "max": -0.0006303787231445312
+        },
+        "flow_path_distance_m": {
+          "min": 30.0,
+          "median": 72.42640687119285,
+          "mean": 99.80077554195744,
+          "p95": 225.9777054234135,
+          "max": 367.27922061357856
+        },
+        "flow_path_steps": {
+          "min": 1.0,
+          "median": 2.0,
+          "mean": 2.7916666666666665,
+          "p95": 6.0,
+          "max": 11.0
+        },
+        "uphill_steps": {
+          "min": 1.0,
+          "median": 1.0,
+          "mean": 1.75,
+          "p95": 3.849999999999998,
+          "max": 6.0
+        },
+        "cumulative_uphill_gain_m": {
+          "min": 0.0144883394241333,
+          "median": 0.15802887082099915,
+          "mean": 0.2176325904826323,
+          "p95": 0.7767756253480904,
+          "max": 0.9363492727279663
+        },
+        "maximum_uphill_step_m": {
+          "min": 0.0144883394241333,
+          "median": 0.13663749396800995,
+          "mean": 0.17430604373415312,
+          "p95": 0.5836189180612562,
+          "max": 0.5997331738471985
+        }
+      },
+      "nonnegative": {
+        "native_cells": 436449,
+        "raw_hand_m": {
+          "min": 0.0,
+          "median": 6.372100830078125,
+          "mean": 8.536921501159668,
+          "p95": 23.860654830932617,
+          "max": 71.5141830444336
+        },
+        "flow_path_distance_m": {
+          "min": 0.0,
+          "median": 144.8528137423857,
+          "mean": 173.76525065757892,
+          "p95": 416.98484809834997,
+          "max": 879.4112549695428
+        },
+        "flow_path_steps": {
+          "min": 0.0,
+          "median": 4.0,
+          "mean": 4.993140091969509,
+          "p95": 12.0,
+          "max": 26.0
+        },
+        "uphill_steps": {
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.7532953449314811,
+          "p95": 3.0,
+          "max": 10.0
+        },
+        "cumulative_uphill_gain_m": {
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.5347736402194287,
+          "p95": 3.0808944702148438,
+          "max": 15.92507553100586
+        },
+        "maximum_uphill_step_m": {
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.36988058232849685,
+          "p95": 2.0946044921875,
+          "max": 7.874244689941406
+        }
+      }
+    },
+    "500": {
+      "all_negative": {
+        "native_cells": 9740,
+        "raw_hand_m": {
+          "min": -11.80788803100586,
+          "median": -0.27847957611083984,
+          "mean": -0.6792123317718506,
+          "p95": -0.01599304750561714,
+          "max": -2.288818359375e-05
+        },
+        "flow_path_distance_m": {
+          "min": 30.0,
+          "median": 72.42640687119285,
+          "mean": 153.06480361784702,
+          "p95": 531.8376618407357,
+          "max": 1218.8225099390852
+        },
+        "flow_path_steps": {
+          "min": 1.0,
+          "median": 2.0,
+          "mean": 4.275051334702258,
+          "p95": 15.0,
+          "max": 34.0
+        },
+        "uphill_steps": {
+          "min": 1.0,
+          "median": 1.0,
+          "mean": 2.5222792607802873,
+          "p95": 8.0,
+          "max": 18.0
+        },
+        "cumulative_uphill_gain_m": {
+          "min": 0.000339508056640625,
+          "median": 0.5989456176757812,
+          "mean": 1.9991734471837599,
+          "p95": 9.272005081176758,
+          "max": 28.929821014404297
+        },
+        "maximum_uphill_step_m": {
+          "min": 0.000339508056640625,
+          "median": 0.44533777236938477,
+          "mean": 1.0471645725397603,
+          "p95": 3.9708023071289062,
+          "max": 10.513618469238281
+        }
+      },
+      "negative_with_dual_orbit_candidate": {
+        "native_cells": 59,
+        "raw_hand_m": {
+          "min": -0.754176139831543,
+          "median": -0.3339881896972656,
+          "mean": -0.3435806930065155,
+          "p95": -0.04731593281030655,
+          "max": -0.003935813903808594
+        },
+        "flow_path_distance_m": {
+          "min": 30.0,
+          "median": 229.7056274847714,
+          "mean": 260.1031254155444,
+          "p95": 563.7199128346439,
+          "max": 801.8376618407357
+        },
+        "flow_path_steps": {
+          "min": 1.0,
+          "median": 6.0,
+          "mean": 6.627118644067797,
+          "p95": 14.399999999999977,
+          "max": 23.0
+        },
+        "uphill_steps": {
+          "min": 1.0,
+          "median": 4.0,
+          "mean": 4.372881355932203,
+          "p95": 9.0,
+          "max": 13.0
+        },
+        "cumulative_uphill_gain_m": {
+          "min": 0.0144883394241333,
+          "median": 0.678797721862793,
+          "mean": 0.7079347654924555,
+          "p95": 1.2573223114013672,
+          "max": 1.2573223114013672
+        },
+        "maximum_uphill_step_m": {
+          "min": 0.0144883394241333,
+          "median": 0.3855705261230469,
+          "mean": 0.33436965437258703,
+          "p95": 0.3855705261230469,
+          "max": 0.5997331738471985
+        }
+      },
+      "nonnegative": {
+        "native_cells": 437470,
+        "raw_hand_m": {
+          "min": 0.0,
+          "median": 8.6189546585083,
+          "mean": 11.096052169799805,
+          "p95": 29.704402923583984,
+          "max": 115.30148315429688
+        },
+        "flow_path_distance_m": {
+          "min": 0.0,
+          "median": 349.7056274847714,
+          "mean": 423.79089718918084,
+          "p95": 1064.5584412271571,
+          "max": 1951.2489168102775
+        },
+        "flow_path_steps": {
+          "min": 0.0,
+          "median": 10.0,
+          "mean": 12.067360047546117,
+          "p95": 30.0,
+          "max": 58.0
+        },
+        "uphill_steps": {
+          "min": 0.0,
+          "median": 2.0,
+          "mean": 3.165757651953277,
+          "p95": 10.0,
+          "max": 23.0
+        },
+        "cumulative_uphill_gain_m": {
+          "min": 0.0,
+          "median": 0.5712003707885742,
+          "mean": 2.4101872634763506,
+          "p95": 11.320201873779297,
+          "max": 36.761146545410156
+        },
+        "maximum_uphill_step_m": {
+          "min": 0.0,
+          "median": 0.3498802185058594,
+          "mean": 0.9788294778862109,
+          "p95": 4.113437652587891,
+          "max": 10.513618469238281
+        }
+      }
+    },
+    "1000": {
+      "all_negative": {
+        "native_cells": 10065,
+        "raw_hand_m": {
+          "min": -14.081920623779297,
+          "median": -0.2989387512207031,
+          "mean": -0.7871358394622803,
+          "p95": -0.016993308439850807,
+          "max": -2.288818359375e-05
+        },
+        "flow_path_distance_m": {
+          "min": 30.0,
+          "median": 132.42640687119285,
+          "mean": 270.2935914641662,
+          "p95": 965.9696961966984,
+          "max": 1988.5281374238562
+        },
+        "flow_path_steps": {
+          "min": 1.0,
+          "median": 4.0,
+          "mean": 7.583805265772479,
+          "p95": 27.0,
+          "max": 58.0
+        },
+        "uphill_steps": {
+          "min": 1.0,
+          "median": 2.0,
+          "mean": 4.257029309488326,
+          "p95": 14.0,
+          "max": 30.0
+        },
+        "cumulative_uphill_gain_m": {
+          "min": 0.000492095947265625,
+          "median": 0.8212966918945312,
+          "mean": 3.2872135281977344,
+          "p95": 17.211383819580078,
+          "max": 45.19439697265625
+        },
+        "maximum_uphill_step_m": {
+          "min": 0.000492095947265625,
+          "median": 0.5196876525878906,
+          "mean": 1.1821193241075207,
+          "p95": 4.8593597412109375,
+          "max": 10.513618469238281
+        }
+      },
+      "negative_with_dual_orbit_candidate": {
+        "native_cells": 82,
+        "raw_hand_m": {
+          "min": -0.7604485154151917,
+          "median": -0.28311967849731445,
+          "mean": -0.31053683161735535,
+          "p95": -0.0420285239815712,
+          "max": -0.003935813903808594
+        },
+        "flow_path_distance_m": {
+          "min": 30.0,
+          "median": 265.91883092036784,
+          "mean": 391.40740117928965,
+          "p95": 1144.896103067893,
+          "max": 1351.2489168102784
+        },
+        "flow_path_steps": {
+          "min": 1.0,
+          "median": 7.0,
+          "mean": 10.329268292682928,
+          "p95": 31.950000000000003,
+          "max": 38.0
+        },
+        "uphill_steps": {
+          "min": 1.0,
+          "median": 4.0,
+          "mean": 6.463414634146342,
+          "p95": 18.950000000000003,
+          "max": 22.0
+        },
+        "cumulative_uphill_gain_m": {
+          "min": 0.08767509460449219,
+          "median": 0.6770877838134766,
+          "mean": 0.7448877895750651,
+          "p95": 1.6134081572294245,
+          "max": 1.7415224313735962
+        },
+        "maximum_uphill_step_m": {
+          "min": 0.04746544361114502,
+          "median": 0.3855705261230469,
+          "mean": 0.3045600223832014,
+          "p95": 0.5943617552518847,
+          "max": 0.5997331738471985
+        }
+      },
+      "nonnegative": {
+        "native_cells": 437145,
+        "raw_hand_m": {
+          "min": 0.0,
+          "median": 9.830429077148438,
+          "mean": 12.425435066223145,
+          "p95": 32.68490982055664,
+          "max": 118.82276153564453
+        },
+        "flow_path_distance_m": {
+          "min": 0.0,
+          "median": 524.5584412271571,
+          "mean": 636.9145967130839,
+          "p95": 1610.954544295049,
+          "max": 2885.5129855222053
+        },
+        "flow_path_steps": {
+          "min": 0.0,
+          "median": 15.0,
+          "mean": 18.059190886319186,
+          "p95": 46.0,
+          "max": 85.0
+        },
+        "uphill_steps": {
+          "min": 0.0,
+          "median": 4.0,
+          "mean": 5.503334133983003,
+          "p95": 16.0,
+          "max": 32.0
+        },
+        "cumulative_uphill_gain_m": {
+          "min": 0.0,
+          "median": 1.333857536315918,
+          "mean": 4.029343685111678,
+          "p95": 17.649478912353516,
+          "max": 53.060561180114746
+        },
+        "maximum_uphill_step_m": {
+          "min": 0.0,
+          "median": 0.5999755859375,
+          "mean": 1.2484181664529326,
+          "p95": 4.652809143066406,
+          "max": 10.513618469238281
+        }
+      }
+    }
+  },
+  "negative_patterns": [
+    {
+      "pattern_code": 0,
+      "negative_thresholds": "None",
+      "native_cells": 430450,
+      "area_km2": 387.405,
+      "observed_area_km2": 387.40500000000003,
+      "dual_orbit_candidates": 765,
+      "either_orbit_candidates": 1679
+    },
+    {
+      "pattern_code": 1,
+      "negative_thresholds": "100",
+      "native_cells": 4148,
+      "area_km2": 3.7332,
+      "observed_area_km2": 3.7332,
+      "dual_orbit_candidates": 36,
+      "either_orbit_candidates": 63
+    },
+    {
+      "pattern_code": 2,
+      "negative_thresholds": "500",
+      "native_cells": 1401,
+      "area_km2": 1.2609,
+      "observed_area_km2": 1.2609000000000001,
+      "dual_orbit_candidates": 0,
+      "either_orbit_candidates": 0
+    },
+    {
+      "pattern_code": 3,
+      "negative_thresholds": "100+500",
+      "native_cells": 1146,
+      "area_km2": 1.0313999999999999,
+      "observed_area_km2": 1.0314,
+      "dual_orbit_candidates": 0,
+      "either_orbit_candidates": 5
+    },
+    {
+      "pattern_code": 4,
+      "negative_thresholds": "1000",
+      "native_cells": 2727,
+      "area_km2": 2.4543,
+      "observed_area_km2": 2.4543,
+      "dual_orbit_candidates": 108,
+      "either_orbit_candidates": 275
+    },
+    {
+      "pattern_code": 5,
+      "negative_thresholds": "100+1000",
+      "native_cells": 145,
+      "area_km2": 0.1305,
+      "observed_area_km2": 0.1305,
+      "dual_orbit_candidates": 6,
+      "either_orbit_candidates": 38
+    },
+    {
+      "pattern_code": 6,
+      "negative_thresholds": "500+1000",
+      "native_cells": 1871,
+      "area_km2": 1.6839,
+      "observed_area_km2": 1.6839000000000002,
+      "dual_orbit_candidates": 300,
+      "either_orbit_candidates": 376
+    },
+    {
+      "pattern_code": 7,
+      "negative_thresholds": "100+500+1000",
+      "native_cells": 5322,
+      "area_km2": 4.7898,
+      "observed_area_km2": 4.7898000000000005,
+      "dual_orbit_candidates": 95,
+      "either_orbit_candidates": 152
+    }
+  ],
+  "magnitude_statistics": [
+    {
+      "threshold": 100,
+      "lower_m_exclusive": 0,
+      "upper_m_inclusive": 0.1,
+      "native_cells": 2681,
+      "area_km2": 2.4129,
+      "dual_orbit_candidate_pixels": 93,
+      "either_orbit_candidate_pixels": 168
+    },
+    {
+      "threshold": 100,
+      "lower_m_exclusive": 0.1,
+      "upper_m_inclusive": 0.5,
+      "native_cells": 3991,
+      "area_km2": 3.5919,
+      "dual_orbit_candidate_pixels": 41,
+      "either_orbit_candidate_pixels": 79
+    },
+    {
+      "threshold": 100,
+      "lower_m_exclusive": 0.5,
+      "upper_m_inclusive": 1,
+      "native_cells": 1642,
+      "area_km2": 1.4778,
+      "dual_orbit_candidate_pixels": 3,
+      "either_orbit_candidate_pixels": 11
+    },
+    {
+      "threshold": 100,
+      "lower_m_exclusive": 1,
+      "upper_m_inclusive": 2,
+      "native_cells": 1372,
+      "area_km2": 1.2348,
+      "dual_orbit_candidate_pixels": 0,
+      "either_orbit_candidate_pixels": 0
+    },
+    {
+      "threshold": 100,
+      "lower_m_exclusive": 2,
+      "upper_m_inclusive": 5,
+      "native_cells": 921,
+      "area_km2": 0.8289,
+      "dual_orbit_candidate_pixels": 0,
+      "either_orbit_candidate_pixels": 0
+    },
+    {
+      "threshold": 100,
+      "lower_m_exclusive": 5,
+      "upper_m_inclusive": null,
+      "native_cells": 154,
+      "area_km2": 0.1386,
+      "dual_orbit_candidate_pixels": 0,
+      "either_orbit_candidate_pixels": 0
+    },
+    {
+      "threshold": 500,
+      "lower_m_exclusive": 0,
+      "upper_m_inclusive": 0.1,
+      "native_cells": 2470,
+      "area_km2": 2.223,
+      "dual_orbit_candidate_pixels": 39,
+      "either_orbit_candidate_pixels": 77
+    },
+    {
+      "threshold": 500,
+      "lower_m_exclusive": 0.1,
+      "upper_m_inclusive": 0.5,
+      "native_cells": 3814,
+      "area_km2": 3.4326,
+      "dual_orbit_candidate_pixels": 240,
+      "either_orbit_candidate_pixels": 321
+    },
+    {
+      "threshold": 500,
+      "lower_m_exclusive": 0.5,
+      "upper_m_inclusive": 1,
+      "native_cells": 1463,
+      "area_km2": 1.3167,
+      "dual_orbit_candidate_pixels": 116,
+      "either_orbit_candidate_pixels": 135
+    },
+    {
+      "threshold": 500,
+      "lower_m_exclusive": 1,
+      "upper_m_inclusive": 2,
+      "native_cells": 1132,
+      "area_km2": 1.0188,
+      "dual_orbit_candidate_pixels": 0,
+      "either_orbit_candidate_pixels": 0
+    },
+    {
+      "threshold": 500,
+      "lower_m_exclusive": 2,
+      "upper_m_inclusive": 5,
+      "native_cells": 761,
+      "area_km2": 0.6849,
+      "dual_orbit_candidate_pixels": 0,
+      "either_orbit_candidate_pixels": 0
+    },
+    {
+      "threshold": 500,
+      "lower_m_exclusive": 5,
+      "upper_m_inclusive": null,
+      "native_cells": 100,
+      "area_km2": 0.09,
+      "dual_orbit_candidate_pixels": 0,
+      "either_orbit_candidate_pixels": 0
+    },
+    {
+      "threshold": 1000,
+      "lower_m_exclusive": 0,
+      "upper_m_inclusive": 0.1,
+      "native_cells": 2484,
+      "area_km2": 2.2356,
+      "dual_orbit_candidate_pixels": 42,
+      "either_orbit_candidate_pixels": 138
+    },
+    {
+      "threshold": 1000,
+      "lower_m_exclusive": 0.1,
+      "upper_m_inclusive": 0.5,
+      "native_cells": 3766,
+      "area_km2": 3.3893999999999997,
+      "dual_orbit_candidate_pixels": 348,
+      "either_orbit_candidate_pixels": 552
+    },
+    {
+      "threshold": 1000,
+      "lower_m_exclusive": 0.5,
+      "upper_m_inclusive": 1,
+      "native_cells": 1535,
+      "area_km2": 1.3815,
+      "dual_orbit_candidate_pixels": 119,
+      "either_orbit_candidate_pixels": 151
+    },
+    {
+      "threshold": 1000,
+      "lower_m_exclusive": 1,
+      "upper_m_inclusive": 2,
+      "native_cells": 1201,
+      "area_km2": 1.0809,
+      "dual_orbit_candidate_pixels": 0,
+      "either_orbit_candidate_pixels": 0
+    },
+    {
+      "threshold": 1000,
+      "lower_m_exclusive": 2,
+      "upper_m_inclusive": 5,
+      "native_cells": 856,
+      "area_km2": 0.7704,
+      "dual_orbit_candidate_pixels": 0,
+      "either_orbit_candidate_pixels": 0
+    },
+    {
+      "threshold": 1000,
+      "lower_m_exclusive": 5,
+      "upper_m_inclusive": null,
+      "native_cells": 223,
+      "area_km2": 0.2007,
+      "dual_orbit_candidate_pixels": 0,
+      "either_orbit_candidate_pixels": 0
+    }
+  ],
+  "candidate_summary": {
+    "Morning": {
+      "total_candidates": 1696,
+      "eligible_candidates": 1089,
+      "negative_hand_candidates": 607,
+      "excluded_candidate_pct": 35.79009433962264,
+      "native_candidate_cells": 333,
+      "negative_native_candidate_cells": 104
+    },
+    "Evening": {
+      "total_candidates": 2202,
+      "eligible_candidates": 1355,
+      "negative_hand_candidates": 847,
+      "excluded_candidate_pct": 38.46503178928247,
+      "native_candidate_cells": 416,
+      "negative_native_candidate_cells": 149
+    },
+    "Both": {
+      "total_candidates": 1310,
+      "eligible_candidates": 765,
+      "negative_hand_candidates": 545,
+      "excluded_candidate_pct": 41.603053435114504,
+      "native_candidate_cells": 246,
+      "negative_native_candidate_cells": 90
+    },
+    "Either": {
+      "total_candidates": 2588,
+      "eligible_candidates": 1679,
+      "negative_hand_candidates": 909,
+      "excluded_candidate_pct": 35.123647604327665,
+      "native_candidate_cells": 500,
+      "negative_native_candidate_cells": 163
+    }
+  },
+  "screening_policies": [
+    {
+      "policy": "Strict_2m",
+      "reference": "Morning",
+      "terrain_screened_km2": 70.2927,
+      "observed_screened_km2": 70.2927,
+      "watershed_screened_pct": 17.464502135462087,
+      "total_observed_candidate_pixels": 1696,
+      "captured_candidate_pixels": 1069,
+      "candidate_capture_pct": 63.030660377358494
+    },
+    {
+      "policy": "Strict_2m",
+      "reference": "Evening",
+      "terrain_screened_km2": 70.2927,
+      "observed_screened_km2": 70.2927,
+      "watershed_screened_pct": 17.464502135462087,
+      "total_observed_candidate_pixels": 2202,
+      "captured_candidate_pixels": 1353,
+      "candidate_capture_pct": 61.444141689373296
+    },
+    {
+      "policy": "Strict_2m",
+      "reference": "Both",
+      "terrain_screened_km2": 70.2927,
+      "observed_screened_km2": 70.2927,
+      "watershed_screened_pct": 17.464502135462087,
+      "total_observed_candidate_pixels": 1310,
+      "captured_candidate_pixels": 765,
+      "candidate_capture_pct": 58.396946564885496
+    },
+    {
+      "policy": "Strict_2m",
+      "reference": "Either",
+      "terrain_screened_km2": 70.2927,
+      "observed_screened_km2": 70.2927,
+      "watershed_screened_pct": 17.464502135462087,
+      "total_observed_candidate_pixels": 2588,
+      "captured_candidate_pixels": 1657,
+      "candidate_capture_pct": 64.02627511591963
+    },
+    {
+      "policy": "Negative_Uncertainty_Only",
+      "reference": "Morning",
+      "terrain_screened_km2": 15.084,
+      "observed_screened_km2": 15.084000000000001,
+      "watershed_screened_pct": 3.747680060821538,
+      "total_observed_candidate_pixels": 1696,
+      "captured_candidate_pixels": 607,
+      "candidate_capture_pct": 35.79009433962264
+    },
+    {
+      "policy": "Negative_Uncertainty_Only",
+      "reference": "Evening",
+      "terrain_screened_km2": 15.084,
+      "observed_screened_km2": 15.084000000000001,
+      "watershed_screened_pct": 3.747680060821538,
+      "total_observed_candidate_pixels": 2202,
+      "captured_candidate_pixels": 847,
+      "candidate_capture_pct": 38.46503178928247
+    },
+    {
+      "policy": "Negative_Uncertainty_Only",
+      "reference": "Both",
+      "terrain_screened_km2": 15.084,
+      "observed_screened_km2": 15.084000000000001,
+      "watershed_screened_pct": 3.747680060821538,
+      "total_observed_candidate_pixels": 1310,
+      "captured_candidate_pixels": 545,
+      "candidate_capture_pct": 41.603053435114504
+    },
+    {
+      "policy": "Negative_Uncertainty_Only",
+      "reference": "Either",
+      "terrain_screened_km2": 15.084,
+      "observed_screened_km2": 15.084000000000001,
+      "watershed_screened_pct": 3.747680060821538,
+      "total_observed_candidate_pixels": 2588,
+      "captured_candidate_pixels": 909,
+      "candidate_capture_pct": 35.123647604327665
+    },
+    {
+      "policy": "Combined_Investigation_Priority",
+      "reference": "Morning",
+      "terrain_screened_km2": 85.3767,
+      "observed_screened_km2": 85.3767,
+      "watershed_screened_pct": 21.212182196283624,
+      "total_observed_candidate_pixels": 1696,
+      "captured_candidate_pixels": 1676,
+      "candidate_capture_pct": 98.82075471698113
+    },
+    {
+      "policy": "Combined_Investigation_Priority",
+      "reference": "Evening",
+      "terrain_screened_km2": 85.3767,
+      "observed_screened_km2": 85.3767,
+      "watershed_screened_pct": 21.212182196283624,
+      "total_observed_candidate_pixels": 2202,
+      "captured_candidate_pixels": 2200,
+      "candidate_capture_pct": 99.90917347865577
+    },
+    {
+      "policy": "Combined_Investigation_Priority",
+      "reference": "Both",
+      "terrain_screened_km2": 85.3767,
+      "observed_screened_km2": 85.3767,
+      "watershed_screened_pct": 21.212182196283624,
+      "total_observed_candidate_pixels": 1310,
+      "captured_candidate_pixels": 1310,
+      "candidate_capture_pct": 100.0
+    },
+    {
+      "policy": "Combined_Investigation_Priority",
+      "reference": "Either",
+      "terrain_screened_km2": 85.3767,
+      "observed_screened_km2": 85.3767,
+      "watershed_screened_pct": 21.212182196283624,
+      "total_observed_candidate_pixels": 2588,
+      "captured_candidate_pixels": 2566,
+      "candidate_capture_pct": 99.14992272024729
+    }
+  ],
+  "reference_reconstruction_passed": true,
+  "flow_accumulation_reproduced": true,
+  "raw_hand_reproduced": true,
+  "previous_evaluation_domain_reproduced": true,
+  "original_data_modified": false,
+  "negative_hand_corrected": false,
+  "computational_audit_passed": true,
+  "physical_validation_completed": false,
+  "input_sha256": {
+    "HAND_Height_Sensitivity_Report.json": "4b96cf5779c6f0c80da2af8902ab66c86634b1547d80ed3cc6e1cb99e470cea1",
+    "Regional_HAND_Report.json": "f3db93179fe6774d7f0afbc98ffc2489072ed3a90f041044dcf65558de73f649",
+    "Terrain.tif": "048882230cdf01982228889f5b225e01f25d69b4d26624a33cc931dd72797b9f",
+    "Direction.tif": "3552dc808e0101d4b0514dff0b6e2be8212bdf2c9fe824c23cf95956cd2013bf",
+    "Accumulation.tif": "64329408ec40ca2f8e22c491d7d5997a840c0805d89709ca8453a8527919926c",
+    "Regional_Catchment.tif": "764e3442329d27f76b57718ea896a5e9cf55eb79ffe99ae2baf2f2236b5b8102",
+    "Debe_Catchment.tif": "f4461bd3c386d7d2bb9c2c31d5fe9351eaf172efa22ab4b7a1d89aff7c5e922f",
+    "Penal_Catchment.tif": "da544578dc61b21b63598ec2e7a0861470604e63ffd89b26c9f6fb213d115349",
+    "Penal_Sentinel1_Classification_V4.tif": "c64dc13ce9cd7999ad5ab6062b1e4de1f422bcbda5b96fa9179d821593b66d1d",
+    "Evaluation_Domain_V4.tif": "32476b364b534f1abb5028570060f10b5e07c38794a336a1ce8a1390a13d87df",
+    "Regional_HAND_100_Raw.tif": "bf6dce016f0bf809a8024965903ef04b88f8deb82fcd61564b396e2302e91e9c",
+    "Regional_HAND_100_ReferenceID.tif": "ef21e9ebdcea7ab1779d663b18eaa9ac6458e1ad7358f98f28f55f97b4c6cc0a",
+    "Regional_Drainage_100.tif": "5f9f5895e013e4d9685e4ee21ea46cdde4093381714ba2307ab97bfee5cd6d8e",
+    "Regional_HAND_100_NegativeFlag.tif": "1eeb44364041948bed1de6cfa08904df5f568cd1d2569d77c40480e71c832e75",
+    "Regional_HAND_500_Raw.tif": "faf9edce846170593a8be2a786a34563f77c53b50ed27f3eee85afa566db4e5e",
+    "Regional_HAND_500_ReferenceID.tif": "ddea57037d538c4224a1e82c8c1e10325a734e31ea1fe6f39dbda4e2b3c08c0d",
+    "Regional_Drainage_500.tif": "30ebbd36dee37c44aa94aa8982e272d6660da2d08a64f9be6a4ad26bc1846d5d",
+    "Regional_HAND_500_NegativeFlag.tif": "25c6480c4c065a655e8b12d09a88d797f3985e11df1ff2d3f19cd5be6d9a95d0",
+    "Regional_HAND_1000_Raw.tif": "4d9b73c2763b28db3b64442eee2f73500a906ffa149eb5b89003e1f63e71bb1d",
+    "Regional_HAND_1000_ReferenceID.tif": "a0905f9ddfa109fe38f296033b8803825c0a15f0e9997641100c2a52f89e3030",
+    "Regional_Drainage_1000.tif": "859a795cefa78b2faa7e0c43733b0b43aecedc2b91f9f6c706226b195c9eb057",
+    "Regional_HAND_1000_NegativeFlag.tif": "751f8f3fcbc94163035ad1e12d61939f61493ad7442ed59240608d632c479dde"
+  },
+  "output_sha256": {
+    "Negative_HAND_Magnitude.csv": "52a545a47ad8e319b740e6c4b9a8d4da97fd2647d9846f9194f4caa2240decb2",
+    "Negative_HAND_Patterns.csv": "6c098201d85a46de2c483a314c8771428aa757103d7957f6addd0c68c56fd209",
+    "Negative_HAND_Drainage_References.csv": "bf1c60534598dbdc6658445ffd4414c03131a35007cf3ee8a822a6f77ada6be2",
+    "Whole_Watershed_Screening.csv": "69c6911357aacb254394462746225a94aa908eed70f137673e105bd83491ae53",
+    "Negative_HAND_Cell_Inventory.csv": "b1fb1de6b7a87d41954b8a7aa9298a012c09f702dab973f66e742d6196604a77",
+    "Negative_HAND_Patterns.tif": "fbde31c683b681ac07ccb5b6ff5fd49b9f35d909d65f561a4611b8122e0c6c4b",
+    "Negative_HAND_Maximum_Magnitude.tif": "aad5d0ade61d27f565c3d5d030e154001a0f6548baa8cceccebc1b77967afb20",
+    "Combined_Investigation_Priority.tif": "44d86a369f0e5b55e026c54908704b3dbb72f57f1a94e69f40233f57a833ce98",
+    "Dual_Orbit_Candidate_Count_30m.tif": "69de49df8d7f62ba828007822ceb19fc2fa381d6b09f6b31851e9b5f63914a2d",
+    "figures\\32_Negative_HAND_Magnitude.png": "8463f2317577e4624ab690ae9095a535eb7e077fd44ac3ccce38cb27bd15b4af",
+    "figures\\33_Negative_HAND_Radar_Overlap.png": "1cd8de75ba2be26c856a1255c584599658f1d22a546cbec37074be4a2592f975",
+    "figures\\34_Whole_Watershed_Priority.png": "a77fd0a237385262a920a2c5d2800cde89176719a6dd4a084a668fd6a3337bb1"
+  },
+  "limitations": [
+    "Uphill D8 edges are diagnosed relative to the existing terrain raster.",
+    "The physical cause of elevation reversals is not established.",
+    "Negative HAND remains an explicit uncertainty class.",
+    "Combined priority screening is exploratory and event-informed.",
+    "Satellite candidates are not independent ground truth.",
+    "No terrain conditioning or hydraulic simulation was performed."
+  ]
+}
