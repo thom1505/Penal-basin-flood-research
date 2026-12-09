@@ -439,3 +439,18 @@ See [the final computational checkpoint](checkpoints/2026-12-08-final-computatio
 The seven-check final audit passed. Accumulation and raw HAND reconstruction residuals were zero. Numerical reproducibility does not establish actual terrain, water-level or flood accuracy.
 
 <!-- FINAL_COMPUTATIONAL_20261208_END -->
+
+## Historical Sentinel-1 Comparison
+
+The 27 November 2022 Sentinel-1A event comparison
+was computationally completed on 8 December 2026.
+
+The strict three-threshold HAND consensus captured
+100% of eligible dual-orbit radar candidates while
+screening approximately 18.14% of eligible terrain.
+
+This is an exploratory satellite comparison and not
+independently validated flood prediction accuracy.
+
+[View the satellite research checkpoint, results and maps](checkpoints/2026-12-08-sentinel1-hand-comparison/README.md)
+
