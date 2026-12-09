@@ -1,32 +1,71 @@
-﻿# Rainfall Variability, Flood Dynamics and Hydrological Resilience in the Penal Basin, South Trinidad
+# Rainfall Variability, Flood Dynamics and Hydrological Resilience in the Penal Basin, South Trinidad
 
 ## An Integrated Geospatial, Hydroclimatic and Hydrological Modelling Framework
 
 **Author:** Rheal Thomas  
 **Study Area:** Penal / South Oropouche Drainage Basin, Trinidad and Tobago  
 **Research Status:** Work in Progress  
-**Version:** 0.1.0  
-**Date:** 6 December 2026  
+**Version:** 0.2.0\
+**Date:** 8 December 2026
 
 ---
 
 ## Abstract
 
-Flooding represents a recurring environmental, economic and infrastructure challenge in the Penal-Debe region of southern Trinidad.
+Flooding remains a recurring environmental and infrastructure
+challenge in the Penal-Debe region of southern Trinidad.
 
-Preliminary research suggests an apparent paradox between a reported decreasing trend in annual rainfall in Penal and recurring severe flooding throughout the region.
+This study develops a computational framework integrating
+watershed delineation, drainage-network sensitivity analysis,
+Height Above the Nearest Drainage (HAND) modelling,
+infrastructure exposure screening and satellite-derived
+flood candidate detection.
 
-This research proposes an integrated framework combining digital elevation model-based watershed delineation, historical flood event reconstruction, satellite-derived rainfall analysis, statistical hydroclimatic trend assessment, hydrological modelling and hydraulic simulation.
+A regional contributing watershed of 402.489 km2 was
+computationally delineated using a 30 m digital surface model.
 
-A preliminary inventory comprising 16 reported flood events between 2016 and 2026 has been assembled. These records provide an initial basis for examining the relationships between precipitation, antecedent catchment conditions, river capacity, drainage infrastructure and downstream boundary conditions.
+HAND classifications were generated using drainage initiation
+thresholds of 100, 500 and 1000 contributing cells.
 
-The central hypothesis is that flood severity cannot be adequately explained by annual or daily rainfall totals alone. Rainfall intensity, antecedent soil moisture, catchment characteristics, river water levels, tidal backwater and drainage capacity may interact to produce nonlinear flood responses.
+Historical Sentinel-1A radar observations acquired on
+27 November 2022 were processed using orbit-specific reference
+composites, radar backscatter change detection and fixed-grid
+computational verification.
 
-The research will develop a reproducible computational framework for investigating these relationships and supporting evidence-based flood mitigation, climate adaptation and infrastructure investment.
+Six HAND screening methods were compared against four
+satellite candidate definitions, producing 24 comparative
+experiments within a common eligible evaluation domain
+of 387.405 km2.
 
-The current findings remain preliminary and require independent source verification, statistical analysis and model validation.
+Strict three-threshold HAND consensus identified 70.2927 km2
+of potentially susceptible terrain, representing approximately
+18.14% of the eligible domain.
 
-**Keywords:** Flood resilience, CHIRPS, Penal Basin, South Oropouche, rainfall variability, HEC-HMS, HEC-RAS, climate change, compound flooding.
+This classification captured all 765 eligible dual-orbit
+radar candidate pixels and 98.69% of candidates detected
+in either observation.
+
+Relative to HAND 100, strict consensus reduced the screened
+area by approximately 29.62% without losing eligible
+dual-orbit candidates.
+
+The findings support further investigation of multi-threshold
+terrain consensus as a preliminary flood susceptibility
+and infrastructure screening methodology.
+
+Satellite classifications are exploratory flood candidates
+rather than independently verified inundation.
+
+Additional historical events, physical observations and
+hydraulic validation are required to establish predictive
+reliability and transferability.
+
+The wider hydroclimatic, rainfall-runoff and hydraulic
+modelling programme remains under development.
+
+**Keywords:** HAND, Sentinel-1, flood susceptibility,
+watershed delineation, drainage sensitivity, Penal-Debe,
+remote sensing, infrastructure exposure.
 
 ---
 
@@ -196,7 +235,7 @@ An initial extraction of a watershed polygon with DN = 1 produced an area of app
 
 This polygon represents a preliminary sub-catchment and must not be interpreted as the complete Penal Basin.
 
-The full contributing watershed remains to be delineated.
+The initial pilot work was subsequently extended to a computational regional watershed of 402.489 km2 using baseline V6B00. Physical boundary and outlet verification remain outstanding.
 
 An earlier working estimate suggested a basin area exceeding 100 square kilometres. This estimate remains unverified.
 
@@ -584,9 +623,144 @@ They do not yet demonstrate causation or statistically significant temporal tren
 
 ---
 
-## 18. Limitations
 
-- The complete watershed boundary is not yet established.
+<!-- SENTINEL1_HAND_20261208_START -->
+
+### 17.1 Completed Regional Terrain and Satellite Comparison
+
+The regional computational watershed baseline V6B00
+contains 447210 terrain cells and covers 402.489 km2.
+
+The strict 2 m HAND consensus identifies 70.2927 km2
+of consistently low terrain across the three drainage
+initiation thresholds.
+
+A historical Sentinel-1 comparison was completed for
+27 November 2022.
+
+The common eligible domain was 387.405 km2 after
+excluding 15.084 km2 of negative HAND terrain.
+
+### 17.2 Satellite Candidate Distribution
+
+| Observation | Candidate pixels | Candidate area (ha) |
+|---|---:|---:|
+| Morning / descending | 1089 | 10.89 |
+| Evening / ascending | 1355 | 13.55 |
+| Both | 765 | 7.65 |
+| Either | 1679 | 16.79 |
+
+The comparison results concern the eligible evaluation
+domain rather than the entire rectangular satellite export.
+
+### 17.3 Comparative HAND Results
+
+| Method | Screened area (km2) | Both capture | Either capture | Both enrichment |
+|---|---:|---:|---:|---:|
+
+| HAND_100 | 99.8811 | 100.00% | 98.81% | 3.8787 |
+| HAND_500 | 79.7490 | 100.00% | 99.05% | 4.8578 |
+| HAND_1000 | 72.2799 | 100.00% | 99.05% | 5.3598 |
+| Consensus_All | 70.2927 | 100.00% | 98.69% | 5.5113 |
+| Consensus_Majority | 79.6707 | 100.00% | 99.05% | 4.8626 |
+| Consensus_Any | 101.9466 | 100.00% | 99.17% | 3.8001 |
+
+
+All six methods captured every eligible dual-orbit
+candidate.
+
+Strict consensus achieved this using the smallest
+screened area.
+
+It captured 1657 of 1679 either-orbit candidate
+pixels and achieved approximately 5.51 times the
+area-proportional dual-orbit capture expectation.
+
+Compared with HAND 100, it reduced the screened
+area by approximately 29.62%.
+
+Compared with HAND 1000, its screened area was
+approximately 2.75% smaller, while capturing six
+fewer either-orbit candidate pixels.
+
+The strict-consensus dual-orbit precision proxy was
+approximately 0.109%.
+
+This small value illustrates the difference between
+a broad susceptibility screen and sparse event-specific
+radar observations.
+
+The results must not be interpreted as demonstrating
+100% flood prediction accuracy.
+
+### 17.4 Research Figures
+
+![Historical satellite candidates](../checkpoints/2026-12-08-sentinel1-hand-comparison/maps/23_Regional_Sentinel1_Agreement_V4.png)
+
+**Figure:** Historical Sentinel-1 candidate agreement.
+
+![HAND comparison](../checkpoints/2026-12-08-sentinel1-hand-comparison/maps/24_HAND_Sentinel1_Comparison_V4.png)
+
+**Figure:** Strict HAND consensus and dual-orbit candidates.
+
+![Regional HAND alignment](../checkpoints/2026-12-08-sentinel1-hand-comparison/maps/25_Regional_HAND_Aligned_V4.png)
+
+**Figure:** Multi-threshold regional HAND consensus.
+
+![Comparative performance](../checkpoints/2026-12-08-sentinel1-hand-comparison/maps/26_HAND_Comparative_Performance_V4.png)
+
+**Figure:** Candidate capture versus terrain screened.
+
+### 17.5 Discussion
+
+The results suggest that agreement across multiple
+drainage initiation thresholds may support more
+selective terrain-based flood susceptibility screening.
+
+The strongest evidence concerns spatial concentration
+and reduction of screened area, not greater
+dual-orbit recall.
+
+The individual HAND 1000 result was already close
+to strict consensus performance.
+
+Additional experiments are required to establish
+whether the incremental improvement is practically
+important and transferable across other flood events.
+
+### 17.6 Publication and Validation Requirements
+
+Further investigation should include:
+
+- Independent georeferenced flood observations.
+- Additional historical flood events.
+- HAND screening-height sensitivity.
+- Satellite classification uncertainty.
+- Investigation of negative HAND exclusions.
+- Spatial clustering and dependence.
+- Comparison with existing HAND methodologies.
+- Independent testing rather than repeated tuning
+  against the same historical event.
+
+### 17.7 Research Data Availability
+
+[Complete satellite comparison checkpoint](../checkpoints/2026-12-08-sentinel1-hand-comparison/README.md)
+
+The checkpoint contains comparative statistics,
+satellite inputs, computational rasters and figures.
+
+The study remains an exploratory susceptibility
+screening investigation.
+
+Physical validation and hydraulic calibration
+remain outstanding.
+
+<!-- SENTINEL1_HAND_20261208_END -->
+
+---
+
+## 18. Limitations
+- The computational regional watershed is established; independent physical boundary and outlet verification remain outstanding.
 - Individual flood event references remain unverified.
 - Newspaper reporting may introduce selection and reporting bias.
 - Satellite rainfall may underestimate local convective extremes.
@@ -594,7 +768,7 @@ They do not yet demonstrate causation or statistically significant temporal tren
 - No discharge observations have been supplied.
 - River cross-sections and bathymetry remain unavailable.
 - Tidal boundary records must be obtained.
-- Infrastructure and land-use datasets require compilation.
+- Preliminary mapped road and settlement exposure screening is complete; source completeness, land use and infrastructure characteristics require further verification.
 - Model calibration and validation remain outstanding.
 - Daily rainfall data cannot directly resolve sub-daily rainfall intensity.
 
@@ -645,7 +819,7 @@ Individual article references pending verification.
 |---|---|---|
 | 1 | Repository development | Established |
 | 2 | Historical flood inventory | Preliminary |
-| 3 | Watershed delineation | In progress |
+| 3 | Watershed delineation | Computational baseline established |
 | 4 | Rainfall extraction | Pending |
 | 5 | Rainfall validation | Pending |
 | 6 | Hydroclimatic trend analysis | Pending |
@@ -655,8 +829,8 @@ Individual article references pending verification.
 | 10 | Compound flooding assessment | Pending |
 | 11 | Climate resilience assessment | Pending |
 | 12 | Capital improvement prioritisation | Pending |
-| 13 | Sensitivity and uncertainty analysis | Pending |
-| 14 | Scientific manuscript preparation | Pending |
+| 13 | Sensitivity and uncertainty analysis | Terrain and radar sensitivity completed; further testing required |
+| 14 | Scientific manuscript preparation | Draft updated; physical validation and literature review outstanding |
 
 ---
 

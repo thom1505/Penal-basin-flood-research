@@ -1261,3 +1261,220 @@ See [final checkpoint](../checkpoints/2026-12-08-final-computational/README.md) 
 - Final audit: verify original PBF, HAND, consensus and infrastructure hashes; check all 15 catchment masks and Jaccard results, ocean exclusion and pilot partition; verify every regional D8 edge and local accumulation conservation; independently check 1,341,630 reference assignments and elevations; reconstruct all five consensus rasters; reconcile 74,011 exported road segments and place locations. No fresh GRASS simulation, independent PBF re-extraction or independent geoid recomputation in this final audit. Visual map review, source completeness, vertical datum reconciliation and physical flood validation remain outstanding.
 
 <!-- FINAL_COMPUTATIONAL_20261208_END -->
+
+<!-- SENTINEL1_HAND_20261208_START -->
+
+## Historical Sentinel-1 and HAND Comparative Methodology
+
+### Research purpose
+
+The experiment evaluates whether multi-threshold HAND
+consensus concentrates event-specific radar candidates
+within a smaller terrain-screening domain.
+
+It does not constitute a hydraulic flood simulation.
+
+### Satellite acquisition
+
+- Platform: Sentinel-1A
+- Product: COPERNICUS/S1_GRD
+- Acquisition mode: IW
+- Polarizations: VV and VH
+- Event date: 27 November 2022
+- Descending relative orbit: 156
+- Ascending relative orbit: 164
+
+The event acquisitions began at approximately 09:52 UTC
+and 22:18 UTC, corresponding to approximately 05:52
+and 18:18 in Trinidad and Tobago.
+
+The two viewing geometries were processed separately.
+
+Seven reference acquisition dates were available for each
+orbit between September and November 2022.
+
+A minimum of four valid reference observations per pixel
+was required.
+
+The reference conditions were not independently confirmed
+to be flood-free.
+
+### Radar preprocessing
+
+Daily mosaics were constructed independently by orbit.
+
+Backscatter was transformed from logarithmic decibel
+values into linear radar power before applying spatial
+mean smoothing with a 30 m radius.
+
+Filtered power was converted back to decibels.
+
+The median of the smoothed reference observations
+provided the reference backscatter.
+
+The central classification rule required both:
+
+- Event VV minus reference VV <= -3 dB.
+- Event VV backscatter <= -15 dB.
+
+VH was retained for observation-quality screening and
+supporting change analysis but was not a separate
+positive classification criterion.
+
+Radar change thresholds of -2, -3, -4 and -5 dB
+were investigated.
+
+Historical permanent water was excluded using
+JRC Global Surface Water occurrence >= 90%.
+
+### Fixed-grid export
+
+The Version 4 export used WGS 84 / UTM Zone 20N,
+EPSG:32620, with 10 m projected pixel spacing.
+
+- West: 658000 m
+- East: 695500 m
+- South: 1114000 m
+- North: 1137500 m
+- Raster width: 3750 pixels
+- Raster height: 2350 pixels
+- Total raster cells: 8812500
+
+The export contained nine byte-encoded bands.
+
+Invalid classifications were explicitly represented
+by the value 255.
+
+The two orbit classifications were combined into
+four mutually exclusive classes:
+
+- 0: Neither observation detected a candidate.
+- 1: Descending observation only.
+- 2: Ascending observation only.
+- 3: Both observations.
+
+Version 3 was retained as an earlier development
+stage but superseded by Version 4 because the
+former export exhibited pixel reconciliation
+and watershed coverage discrepancies.
+
+The Version 4 processing domain differs from Version 3;
+their regional candidate areas are not directly comparable.
+
+### Computational export verification
+
+The cloud computational audit and local QGIS
+verification reconciled the exported raster counts.
+
+| Audit parameter | Result |
+|---|---:|
+| Total raster cells | 8812500 |
+| Common eligible cells | 8236171 |
+| Neither observation | 8233338 |
+| Descending only | 524 |
+| Ascending only | 986 |
+| Both observations | 1323 |
+| Reconciliation residual | 0 |
+| Total integrity errors | 0 |
+
+The common classification area across the rectangular
+export was 823.6171 km2.
+
+The orbit agreement Jaccard index was approximately
+0.467 across this export domain.
+
+Orbit agreement is not a measure of independent
+classification accuracy.
+
+### Integration with HAND
+
+The original V6B00 regional watershed contained
+447210 cells at 30 m spacing.
+
+Each terrain cell was represented by nine 10 m
+comparison pixels using pixel-centre assignment.
+
+The original 402.489 km2 watershed area was preserved.
+
+This alignment does not increase the native resolution
+or accuracy of the original terrain observations.
+
+Negative HAND values in any of the three drainage
+thresholds were excluded from every comparative method.
+
+The common eligible evaluation area was 387.405 km2,
+representing approximately 96.25% of the watershed.
+
+### Comparative classifications
+
+The HAND screening height was 0 to 2 m inclusive.
+
+Six terrain-screening methods were evaluated:
+
+1. HAND 100.
+2. HAND 500.
+3. HAND 1000.
+4. Strict consensus: all three classifications.
+5. Majority consensus: at least two classifications.
+6. Inclusive consensus: at least one classification.
+
+Four satellite candidate definitions were evaluated:
+
+1. Descending observation.
+2. Ascending observation.
+3. Candidates detected in both observations.
+4. Candidates detected in either observation.
+
+The factorial comparison produced 24 experiments.
+
+### Comparative metrics
+
+Candidate capture fraction:
+
+Number of overlapping candidate pixels divided by
+the total number of eligible satellite candidate pixels.
+
+Screened fraction:
+
+Number of HAND-screened pixels divided by the total
+number of eligible evaluation pixels.
+
+Candidate capture enrichment:
+
+Candidate capture fraction divided by screened fraction.
+
+Precision proxy, F1 proxy and Intersection over Union
+were also calculated.
+
+These metrics quantify spatial correspondence against
+exploratory satellite classifications, not ground-truth
+flood prediction performance.
+
+### Reproducibility and limitations
+
+The Version 4 checkpoint includes satellite input files,
+computational audit statistics, comparison rasters,
+24 comparative experiments, four research figures
+and a SHA256 manifest.
+
+Exact executed Earth Engine and QGIS source scripts
+require separate preservation if not yet archived.
+
+No independent physical flood validation was performed.
+
+Only one historical event was investigated.
+
+Vegetation, urban radar scattering, acquisition timing,
+antecedent wetness and unresolved classification
+uncertainty may influence satellite candidate detection.
+
+Negative HAND terrain is excluded from the comparison.
+
+The 10 m comparison pixels are not independent
+statistical terrain samples.
+
+See the complete research checkpoint:
+
+[Sentinel-1 and HAND comparison](../checkpoints/2026-12-08-sentinel1-hand-comparison/README.md)
+
+<!-- SENTINEL1_HAND_20261208_END -->
