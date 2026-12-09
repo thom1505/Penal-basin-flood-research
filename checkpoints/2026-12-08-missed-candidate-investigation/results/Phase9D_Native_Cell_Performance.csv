@@ -1,0 +1,5 @@
+event,reference,radar_candidate_pixels,occupied_native_cells,captured_native_cells,missed_native_cells,native_cell_inclusion_pct
+2022,both,1310,246,246,0,100.0
+2022,either,2588,500,489,11,97.8
+2024,both,84,17,17,0,100.0
+2024,either,208,40,35,5,87.5

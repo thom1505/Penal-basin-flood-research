@@ -1,0 +1,215 @@
+{
+  "phase": "9D",
+  "author": "Rheal Thomas",
+  "terrain_baseline": "V6B00",
+  "watershed_km2": 402.489,
+  "priority_km2": 81.2223,
+  "hand_thresholds": [
+    100,
+    500,
+    1000
+  ],
+  "hand_height_m": 2.0,
+  "negative_tolerance_m": 1.0,
+  "model_recalibrated": false,
+  "published_phase9c_reproduced": true,
+  "physical_validation_completed": false,
+  "event_summaries": [
+    {
+      "event": 2022,
+      "candidate_pixels": 2588,
+      "captured_pixels": 2566,
+      "missed_pixels": 22,
+      "missed_area_m2": 2200,
+      "distinct_missed_native_cells": 11,
+      "all_candidate_clusters_10m": 62,
+      "missed_clusters_10m": 8,
+      "missed_clusters_30m": 7,
+      "largest_missed_cluster_pixels": 6,
+      "morning_only_missed": 20,
+      "evening_only_missed": 2,
+      "dual_orbit_missed": 0,
+      "negative_hand_missed": 0,
+      "within_30m_of_priority": 22,
+      "within_60m_of_priority": 22,
+      "within_100m_of_priority": 22,
+      "within_250m_of_priority": 22,
+      "priority_distance_statistics_m": {
+        "count": 22,
+        "min": 1.7087152427993715,
+        "median": 6.767067532171495,
+        "mean": 6.820435872571331,
+        "p95": 16.514149917702884,
+        "max": 18.29128475720063
+      },
+      "hand_100_statistics_m": {
+        "count": 11,
+        "min": 0.733332633972168,
+        "median": 2.391852378845215,
+        "mean": 3.0138085972179067,
+        "p95": 6.329626560211182,
+        "max": 7.970318794250488
+      },
+      "hand_500_statistics_m": {
+        "count": 11,
+        "min": 1.5546646118164062,
+        "median": 2.398397445678711,
+        "mean": 3.132242592898282,
+        "p95": 6.012559413909912,
+        "max": 7.336184501647949
+      },
+      "hand_1000_statistics_m": {
+        "count": 11,
+        "min": 1.5546646118164062,
+        "median": 2.398397445678711,
+        "mean": 3.097548571499911,
+        "p95": 6.012559413909912,
+        "max": 7.336184501647949
+      },
+      "exact_pixel_overlap_with_other_event": 0,
+      "same_native_cell_overlap_with_other_event": 0
+    },
+    {
+      "event": 2024,
+      "candidate_pixels": 208,
+      "captured_pixels": 189,
+      "missed_pixels": 19,
+      "missed_area_m2": 1900,
+      "distinct_missed_native_cells": 5,
+      "all_candidate_clusters_10m": 9,
+      "missed_clusters_10m": 2,
+      "missed_clusters_30m": 2,
+      "largest_missed_cluster_pixels": 16,
+      "morning_only_missed": 0,
+      "evening_only_missed": 19,
+      "dual_orbit_missed": 0,
+      "negative_hand_missed": 0,
+      "within_30m_of_priority": 3,
+      "within_60m_of_priority": 3,
+      "within_100m_of_priority": 3,
+      "within_250m_of_priority": 19,
+      "priority_distance_statistics_m": {
+        "count": 19,
+        "min": 1.7087152427993715,
+        "median": 175.92416970835518,
+        "mean": 151.55765556998867,
+        "p95": 200.15299956994352,
+        "max": 207.8147947808155
+      },
+      "hand_100_statistics_m": {
+        "count": 5,
+        "min": 1.1781415939331055,
+        "median": 2.3817405700683594,
+        "mean": 3.271836280822754,
+        "p95": 6.523103713989258,
+        "max": 7.08537483215332
+      },
+      "hand_500_statistics_m": {
+        "count": 5,
+        "min": 2.680112838745117,
+        "median": 6.071012496948242,
+        "mean": 6.133881759643555,
+        "p95": 10.00439872741699,
+        "max": 10.774646759033203
+      },
+      "hand_1000_statistics_m": {
+        "count": 5,
+        "min": 2.680112838745117,
+        "median": 6.071012496948242,
+        "mean": 6.133881759643555,
+        "p95": 10.00439872741699,
+        "max": 10.774646759033203
+      },
+      "exact_pixel_overlap_with_other_event": 0,
+      "same_native_cell_overlap_with_other_event": 0
+    }
+  ],
+  "native_cell_performance": [
+    {
+      "event": 2022,
+      "reference": "both",
+      "radar_candidate_pixels": 1310,
+      "occupied_native_cells": 246,
+      "captured_native_cells": 246,
+      "missed_native_cells": 0,
+      "native_cell_inclusion_pct": 100.0
+    },
+    {
+      "event": 2022,
+      "reference": "either",
+      "radar_candidate_pixels": 2588,
+      "occupied_native_cells": 500,
+      "captured_native_cells": 489,
+      "missed_native_cells": 11,
+      "native_cell_inclusion_pct": 97.8
+    },
+    {
+      "event": 2024,
+      "reference": "both",
+      "radar_candidate_pixels": 84,
+      "occupied_native_cells": 17,
+      "captured_native_cells": 17,
+      "missed_native_cells": 0,
+      "native_cell_inclusion_pct": 100.0
+    },
+    {
+      "event": 2024,
+      "reference": "either",
+      "radar_candidate_pixels": 208,
+      "occupied_native_cells": 40,
+      "captured_native_cells": 35,
+      "missed_native_cells": 5,
+      "native_cell_inclusion_pct": 87.5
+    }
+  ],
+  "cross_event_spatial_overlap": {
+    "exact_pixel_overlap": 1,
+    "exact_pixel_union": 2795,
+    "exact_pixel_jaccard": 0.00035778175313059033,
+    "native_cell_overlap": 2,
+    "native_cell_union": 538,
+    "native_cell_jaccard": 0.0037174721189591076,
+    "independent_candidate_pixels_in_2022_locations_pct": 0.4807692307692308,
+    "independent_occupied_cells_in_2022_locations_pct": 5.0,
+    "missed_pixel_overlap": 0
+  },
+  "figure_generation_error": null,
+  "limitations": [
+    "Radar candidates are not confirmed flood observations.",
+    "Spatial clusters use eight-neighbour connectivity.",
+    "Nearby detections are not independent statistical samples.",
+    "Priority distances are planar geometric distances.",
+    "Drainage reference distances are straight-line distances, not flow-path lengths.",
+    "HAND elevations originate from the retained terrain surface.",
+    "Flow accumulation is retained in original raster units.",
+    "Missed candidates require independent physical investigation.",
+    "The frozen framework has not been modified."
+  ],
+  "input_sha256": {
+    "C:\\Penal-basin-flood-research\\checkpoints\\2026-12-08-independent-event-assessment\\results\\Phase9C_Independent_Assessment_Report.json": "e3ee6332357016e9be2554673e3a18d0c1f00f74cf382ab1c3222200433ab293",
+    "C:\\Users\\Rheal Thomas\\Downloads\\Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B00\\Regional_Catchment.tif": "764e3442329d27f76b57718ea896a5e9cf55eb79ffe99ae2baf2f2236b5b8102",
+    "C:\\Users\\Rheal Thomas\\Downloads\\Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B00\\Terrain.tif": "048882230cdf01982228889f5b225e01f25d69b4d26624a33cc931dd72797b9f",
+    "C:\\Users\\Rheal Thomas\\Downloads\\Penal_V6B_Channel_Sensitivity\\20261208_095003_124059\\V6B00\\Accumulation.tif": "64329408ec40ca2f8e22c491d7d5997a840c0805d89709ca8453a8527919926c",
+    "C:\\Users\\Rheal Thomas\\Downloads\\Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_100_Raw.tif": "bf6dce016f0bf809a8024965903ef04b88f8deb82fcd61564b396e2302e91e9c",
+    "C:\\Users\\Rheal Thomas\\Downloads\\Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_500_Raw.tif": "faf9edce846170593a8be2a786a34563f77c53b50ed27f3eee85afa566db4e5e",
+    "C:\\Users\\Rheal Thomas\\Downloads\\Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_1000_Raw.tif": "4d9b73c2763b28db3b64442eee2f73500a906ffa149eb5b89003e1f63e71bb1d",
+    "C:\\Users\\Rheal Thomas\\Downloads\\Penal_Negative_HAND_Tolerance\\20261208_212944_974232\\Negative_HAND_Tolerance_Classes.tif": "36026f62f54defa2d05ce14bb1b1ee1f41ffd3a112cd93ec5b4aada0918b5007",
+    "C:\\Penal-basin-flood-research\\checkpoints\\2026-12-08-independent-event-assessment\\results\\Phase9C_Frozen_Priority_10m.tif": "ccf9aeb703bac49e14b654d6dca4d5b12d0edf6a639cfa627057075bf8584d04",
+    "C:\\Penal-basin-flood-research\\checkpoints\\2026-12-08-independent-event-assessment\\results\\Phase9C_Satellite_Agreement_20221127.tif": "cee2a9263b5cb841eee683dd8dcd6979e2980091b69a5a9678431b7cda3d1425",
+    "C:\\Penal-basin-flood-research\\checkpoints\\2026-12-08-independent-event-assessment\\results\\Phase9C_Satellite_Agreement_20241116.tif": "e78bb40917b5f941b21bb1ef21fc029636a5cb204ab7f51c288dd9c7d7e1c2dc",
+    "C:\\Users\\Rheal Thomas\\Downloads\\Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_100_ReferenceID.tif": "ef21e9ebdcea7ab1779d663b18eaa9ac6458e1ad7358f98f28f55f97b4c6cc0a",
+    "C:\\Users\\Rheal Thomas\\Downloads\\Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_500_ReferenceID.tif": "ddea57037d538c4224a1e82c8c1e10325a734e31ea1fe6f39dbda4e2b3c08c0d",
+    "C:\\Users\\Rheal Thomas\\Downloads\\Penal_Regional_HAND\\20261208_095707_426716\\Regional_HAND_1000_ReferenceID.tif": "a0905f9ddfa109fe38f296033b8803825c0a15f0e9997641100c2a52f89e3030"
+  },
+  "output_sha256": {
+    "figures\\39_Missed_Candidate_Distances.png": "5f4c5f7c03a6c89e36a48b75fabf2058d1385821a99027d2d0e2cc0d2fce8f21",
+    "figures\\40_Native_Cell_Performance.png": "eb3ed5e757b6ca889cc3186a13ddc96d6a616709bfad8489d5aa2663c7a172c2",
+    "figures\\41_Missed_Candidate_Spatial_Distribution.png": "81740a3de65aee24fdb8ee9bdbf7a447e2fb8202b6f313e8bb98dc5fce65b16d",
+    "results\\Phase9D_Candidate_Diagnostics_2022.tif": "73155594012360cd8a747ad4857e964d1bda7b0ba71e944f54cca678224a8804",
+    "results\\Phase9D_Candidate_Diagnostics_2024.tif": "8329dd2b2fafb8c34c6cfc91c62a35668320b78b6cf11c7bb58bd67566112c56",
+    "results\\Phase9D_Missed_Pixel_Inventory.csv": "5ffa3060ac854a90ba268a897f71f36edd2f2ff035d732dbc7ae9adb49522313",
+    "results\\Phase9D_Native_Cell_Inventory.csv": "492c819cf066039c1073158ed4bcb04113a38d60f2b38b24f3d4865e4f9791f0",
+    "results\\Phase9D_Native_Cell_Performance.csv": "d370704c26a994e451695f3f2b53dbdb76350237d0e77c1d9b154890a83a60d5",
+    "results\\Phase9D_Spatial_Clusters.csv": "8c5482817f2c72dd854592110fadea2fbbf5735532c23062e76388ea130735a2"
+  }
+}
